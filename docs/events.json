@@ -1,6 +1,6 @@
 {
-  "count": 1493,
-  "generated_at": "2026-11-29T18:18:43.750620+00:00",
+  "count": 1491,
+  "generated_at": "2026-11-29T21:17:16.126697+00:00",
   "source_health": [
     {
       "source": "https://clawdaddy504.github.io/wwoz-livewire-rss/events.json",
@@ -15,37 +15,10 @@
     {
       "source": "https://nola.show/events.json",
       "status": "ok",
-      "count": 1378
+      "count": 1376
     }
   ],
   "events": [
-    {
-      "id": "nola-show-60895",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Bamboula's",
-      "event_url": "https://nola.show/",
-      "start": "2026-11-28T11:00:00-06:00",
-      "description": "Venue: Bamboula's | Starts: 2026-11-28T11:00:00-06:00"
-    },
-    {
-      "id": "nola-show-60785",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Paulie's",
-      "event_url": "https://nola.show/",
-      "start": "2026-11-28T11:30:00-06:00",
-      "description": "Venue: Paulie's | Starts: 2026-11-28T11:30:00-06:00"
-    },
-    {
-      "id": "nola-show-62161",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Music Box Village",
-      "event_url": "https://nola.show/",
-      "start": "2026-11-28T12:00:00-06:00",
-      "description": "Venue: Music Box Village | Starts: 2026-11-28T12:00:00-06:00"
-    },
     {
       "id": "nola-show-59229",
       "source": "nola_show",
@@ -108,6 +81,15 @@
       "event_url": "https://nola.show/",
       "start": "2026-11-28T14:00:00-06:00",
       "description": "Venue: Carousel Bar at the Hotel Monteleone | Starts: 2026-11-28T14:00:00-06:00"
+    },
+    {
+      "id": "nola-show-60896",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Bamboula's",
+      "event_url": "https://nola.show/",
+      "start": "2026-11-28T14:15:00-06:00",
+      "description": "Venue: Bamboula's | Starts: 2026-11-28T14:15:00-06:00"
     },
     {
       "id": "nola-show-58736",
@@ -3188,7 +3170,7 @@
       "description": "Venue: Saturn Bar | Starts: 2026-12-04T22:00:00-06:00"
     },
     {
-      "id": "nola-show-61499",
+      "id": "nola-show-61765",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
       "venue": "Blue Nile",
@@ -4850,7 +4832,7 @@
       "description": "Venue: Siberia | Starts: 2026-12-10T19:00:00-06:00"
     },
     {
-      "id": "nola-show-52517",
+      "id": "nola-show-52518",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
       "venue": "Allways Lounge & Cabaret",
@@ -7360,7 +7342,7 @@
       "description": "Venue: The Jazz Playhouse at the Royal Sonesta | Starts: 2026-12-19T20:00:00-06:00"
     },
     {
-      "id": "nola-show-62694",
+      "id": "nola-show-62693",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
       "venue": "Gasa Gasa",
@@ -9332,7 +9314,7 @@
       "pubDate": "Sat, 14 Mar 2026 11:55:14 -0400"
     },
     {
-      "id": "nola-show-54088",
+      "id": "nola-show-54087",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
       "venue": "Allways Lounge & Cabaret",
