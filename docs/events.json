@@ -1,11 +1,11 @@
 {
-  "count": 1665,
-  "generated_at": "2026-12-08T11:17:46.076459+00:00",
+  "count": 1687,
+  "generated_at": "2026-12-08T23:47:21.263097+00:00",
   "source_health": [
     {
       "source": "https://clawdaddy504.github.io/wwoz-livewire-rss/events.json",
       "status": "ok",
-      "count": 51
+      "count": 50
     },
     {
       "source": "https://clawdaddy504.github.io/offbeat-calendar-rss/events.json",
@@ -15,181 +15,10 @@
     {
       "source": "https://nola.show/events.json",
       "status": "ok",
-      "count": 1579
+      "count": 1602
     }
   ],
   "events": [
-    {
-      "id": "90d7b7eadcac7eebbe2aea9239af020008bba5a5",
-      "source": "wwoz",
-      "title": "See It, Sing It! (for New Mothers & Babies)",
-      "venue": "Contemporary Arts Center",
-      "venue_url": "https://www.wwoz.org/organizations/contemporary-arts-center",
-      "event_url": "https://www.wwoz.org/events/1414541",
-      "date_text": "Monday, December 7",
-      "time_text": "10:00am",
-      "start": "2026-12-07T10:00:00+00:00",
-      "description": "Venue: Contemporary Arts Center | Date: Monday, December 7 | Time: 10:00am"
-    },
-    {
-      "id": "edb47ef2a65546ffbb02f0d291dae61161dc15cc",
-      "source": "wwoz",
-      "title": "Steamboat Stompers",
-      "venue": "Steamboat Natchez",
-      "venue_url": "https://www.wwoz.org/organizations/steamboat-natchez",
-      "event_url": "https://www.wwoz.org/events/1415491",
-      "date_text": "Monday, December 7",
-      "time_text": "11:00am",
-      "start": "2026-12-07T11:00:00+00:00",
-      "description": "Venue: Steamboat Natchez | Date: Monday, December 7 | Time: 11:00am"
-    },
-    {
-      "id": "4e6692acab9465558e76e96d75abf2f6dac5075c",
-      "source": "wwoz",
-      "title": "The New Orleans Rug Cutters",
-      "venue": "Bamboula's",
-      "venue_url": "https://www.wwoz.org/organizations/bamboulas",
-      "event_url": "https://www.wwoz.org/events/1421866",
-      "date_text": "Monday, December 7",
-      "time_text": "12:00pm",
-      "start": "2026-12-07T12:00:00+00:00",
-      "description": "Venue: Bamboula's | Date: Monday, December 7 | Time: 12:00pm"
-    },
-    {
-      "id": "474490238927c83ef4d81006ac754a134ce7849a",
-      "source": "wwoz",
-      "title": "The New Orleans Rug Cutters",
-      "venue": "Bamboula's",
-      "venue_url": "https://www.wwoz.org/organizations/bamboulas",
-      "event_url": "https://www.wwoz.org/events/1422436",
-      "date_text": "Monday, December 7",
-      "time_text": "12:00pm",
-      "start": "2026-12-07T12:00:00+00:00",
-      "description": "Venue: Bamboula's | Date: Monday, December 7 | Time: 12:00pm"
-    },
-    {
-      "id": "nola-show-56658",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Bacchanal",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-07T12:00:00-06:00",
-      "description": "Venue: Bacchanal | Starts: 2026-12-07T12:00:00-06:00"
-    },
-    {
-      "id": "nola-show-63312",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Bamboula's",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-07T12:00:00-06:00",
-      "description": "Venue: Bamboula's | Starts: 2026-12-07T12:00:00-06:00"
-    },
-    {
-      "id": "00d8d65c37b2153a96081c4feab89c57287cb452",
-      "source": "wwoz",
-      "title": "Open Jazz Jam Session with the Matinee All Stars Band",
-      "venue": "Fritzel's Jazz Club",
-      "venue_url": "https://www.wwoz.org/organizations/fritzels-jazz-club",
-      "event_url": "https://www.wwoz.org/events/1419286",
-      "date_text": "Monday, December 7",
-      "time_text": "1:00pm",
-      "start": "2026-12-07T13:00:00+00:00",
-      "description": "Venue: Fritzel's Jazz Club | Date: Monday, December 7 | Time: 1:00pm"
-    },
-    {
-      "id": "d7705fbf864bd133f80e715ddfeaa55682237aa5",
-      "source": "wwoz",
-      "title": "Jenavieve Cooke & the Winding Boys",
-      "venue": "Spotted Cat",
-      "venue_url": "https://www.wwoz.org/organizations/spotted-cat",
-      "event_url": "https://www.wwoz.org/events/1421096",
-      "date_text": "Monday, December 7",
-      "time_text": "2:00pm",
-      "start": "2026-12-07T14:00:00+00:00",
-      "description": "Venue: Spotted Cat | Date: Monday, December 7 | Time: 2:00pm"
-    },
-    {
-      "id": "91d26158ecb3969d98cb884e0c53aecdc1ddf73c",
-      "source": "wwoz",
-      "title": "Steamboat Stompers",
-      "venue": "Steamboat Natchez",
-      "venue_url": "https://www.wwoz.org/organizations/steamboat-natchez",
-      "event_url": "https://www.wwoz.org/events/1415721",
-      "date_text": "Monday, December 7",
-      "time_text": "2:00pm",
-      "start": "2026-12-07T14:00:00+00:00",
-      "description": "Venue: Steamboat Natchez | Date: Monday, December 7 | Time: 2:00pm"
-    },
-    {
-      "id": "nola-show-58916",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Spotted Cat Music Club",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-07T14:00:00-06:00",
-      "description": "Venue: Spotted Cat Music Club | Starts: 2026-12-07T14:00:00-06:00"
-    },
-    {
-      "id": "2ac09c99f4730673a79e023af676d8285462434e",
-      "source": "wwoz",
-      "title": "Solo Piano Barbecue Party with Mike Jones",
-      "venue": "Kermit's Trem\u00e9 Mother-in-Law Lounge",
-      "venue_url": "https://www.wwoz.org/organizations/kermits-treme-mother-law-lounge",
-      "event_url": "https://www.wwoz.org/events/1410491",
-      "date_text": "Monday, December 7",
-      "time_text": "3:00pm",
-      "start": "2026-12-07T15:00:00+00:00",
-      "description": "Venue: Kermit's Trem\u00e9 Mother-in-Law Lounge | Date: Monday, December 7 | Time: 3:00pm"
-    },
-    {
-      "id": "720912397463a3590bcbe30908145e4cb55c539f",
-      "source": "wwoz",
-      "title": "Les Getrex",
-      "venue": "Cajun Boil House",
-      "venue_url": "https://www.wwoz.org/organizations/cajun-boil-house",
-      "event_url": "https://www.wwoz.org/events/1414601",
-      "date_text": "Monday, December 7",
-      "time_text": "4:00pm",
-      "start": "2026-12-07T16:00:00+00:00",
-      "description": "Venue: Cajun Boil House | Date: Monday, December 7 | Time: 4:00pm"
-    },
-    {
-      "id": "c8d6a3caa361c0419a8769d4edc466dee952b3ed",
-      "source": "wwoz",
-      "title": "Jon Roniger & The Good for Nothin\u2019 Band",
-      "venue": "Bamboula's",
-      "venue_url": "https://www.wwoz.org/organizations/bamboulas",
-      "event_url": "https://www.wwoz.org/events/1421871",
-      "date_text": "Monday, December 7",
-      "time_text": "4:30pm",
-      "start": "2026-12-07T16:30:00+00:00",
-      "description": "Venue: Bamboula's | Date: Monday, December 7 | Time: 4:30pm"
-    },
-    {
-      "id": "8ee473c9b7d1041b96b528a13a61eac10647d756",
-      "source": "wwoz",
-      "title": "Tin Men",
-      "venue": "Fritzel's Jazz Club",
-      "venue_url": "https://www.wwoz.org/organizations/fritzels-jazz-club",
-      "event_url": "https://www.wwoz.org/events/1419271",
-      "date_text": "Monday, December 7",
-      "time_text": "5:00pm",
-      "start": "2026-12-07T17:00:00+00:00",
-      "description": "Venue: Fritzel's Jazz Club | Date: Monday, December 7 | Time: 5:00pm"
-    },
-    {
-      "id": "3a5be4e36a32c00d94b626256cd2960a6e0fb2d5",
-      "source": "wwoz",
-      "title": "Preservation Brass",
-      "venue": "Preservation Hall",
-      "venue_url": "https://www.wwoz.org/organizations/preservation-hall",
-      "event_url": "https://www.wwoz.org/events/1416421",
-      "date_text": "Monday, December 7",
-      "time_text": "5:00pm",
-      "start": "2026-12-07T17:00:00+00:00",
-      "description": "Venue: Preservation Hall | Date: Monday, December 7 | Time: 5:00pm"
-    },
     {
       "id": "nola-show-63388",
       "source": "nola_show",
@@ -218,88 +47,13 @@
       "description": "Venue: House of Blues | Starts: 2026-12-07T17:30:00-06:00"
     },
     {
-      "id": "938646fbf34739b7696c4917bbabc566b8f5b28e",
-      "source": "wwoz",
-      "title": "Orphaned in Storyville",
-      "venue": "Caf\u00e9 Negril",
-      "venue_url": "https://www.wwoz.org/organizations/cafe-negril",
-      "event_url": "https://www.wwoz.org/events/1419891",
-      "date_text": "Monday, December 7",
-      "time_text": "6:00pm",
-      "start": "2026-12-07T18:00:00+00:00",
-      "description": "Venue: Caf\u00e9 Negril | Date: Monday, December 7 | Time: 6:00pm"
-    },
-    {
-      "id": "6acec13afc7204fffaea634a93357aa1fb291df4",
-      "source": "wwoz",
-      "title": "The Ben Flood Jazz Trio",
-      "venue": "Crescent City Brewhouse",
-      "venue_url": "https://www.wwoz.org/organizations/crescent-city-brewhouse",
-      "event_url": "https://www.wwoz.org/events/1416911",
-      "date_text": "Monday, December 7",
-      "time_text": "6:00pm",
-      "start": "2026-12-07T18:00:00+00:00",
-      "description": "Venue: Crescent City Brewhouse | Date: Monday, December 7 | Time: 6:00pm"
-    },
-    {
-      "id": "25fe57ec5afbbfb7ae552cb6e880610878153b78",
-      "source": "wwoz",
-      "title": "Secret Six Jazz Band",
-      "venue": "d.b.a.",
-      "venue_url": "https://www.wwoz.org/organizations/dba",
-      "event_url": "https://www.wwoz.org/events/1420761",
-      "date_text": "Monday, December 7",
-      "time_text": "6:00pm",
-      "start": "2026-12-07T18:00:00+00:00",
-      "description": "Venue: d.b.a. | Date: Monday, December 7 | Time: 6:00pm"
-    },
-    {
-      "id": "c4a5b1d8ca6bcca11fee845a4eb237cfb6be43d6",
-      "source": "wwoz",
-      "title": "Tom Hook",
-      "venue": "Mahogany Jazz Hall",
-      "venue_url": "https://www.wwoz.org/organizations/mahogany-jazz-hall",
-      "event_url": "https://www.wwoz.org/events/1417901",
-      "date_text": "Monday, December 7",
-      "time_text": "6:00pm",
-      "start": "2026-12-07T18:00:00+00:00",
-      "description": "Venue: Mahogany Jazz Hall | Date: Monday, December 7 | Time: 6:00pm"
-    },
-    {
-      "id": "a7a00e6b0766a4697a3e5fc7ad624ff18b3bd391",
-      "source": "wwoz",
-      "title": "Hannah Kreiger-Benson & Jim Lockwood",
-      "venue": "Pat O'Brien's",
-      "venue_url": "https://www.wwoz.org/organizations/pat-obriens",
-      "event_url": "https://www.wwoz.org/events/1421336",
-      "date_text": "Monday, December 7",
-      "time_text": "6:00pm",
-      "start": "2026-12-07T18:00:00+00:00",
-      "description": "Venue: Pat O'Brien's | Date: Monday, December 7 | Time: 6:00pm"
-    },
-    {
-      "id": "65353015604055a0825b754c95060c6cea3cdbf5",
-      "source": "wwoz",
-      "title": "Dominick Grillo & The Frenchmen Street All-Stars",
-      "venue": "Spotted Cat",
-      "venue_url": "https://www.wwoz.org/organizations/spotted-cat",
-      "event_url": "https://www.wwoz.org/events/1421091",
-      "date_text": "Monday, December 7",
-      "time_text": "6:00pm",
-      "start": "2026-12-07T18:00:00+00:00",
-      "description": "Venue: Spotted Cat | Date: Monday, December 7 | Time: 6:00pm"
-    },
-    {
-      "id": "2de18b46a67153ea4d1dde86f1f2faacb0a1273e",
-      "source": "wwoz",
-      "title": "Dukes of Dixieland",
-      "venue": "Steamboat Natchez",
-      "venue_url": "https://www.wwoz.org/organizations/steamboat-natchez",
-      "event_url": "https://www.wwoz.org/events/1415376",
-      "date_text": "Monday, December 7",
-      "time_text": "6:00pm",
-      "start": "2026-12-07T18:00:00+00:00",
-      "description": "Venue: Steamboat Natchez | Date: Monday, December 7 | Time: 6:00pm"
+      "id": "nola-show-63097",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Bacchanal",
+      "event_url": "https://nola.show/",
+      "start": "2026-12-07T18:00:00-06:00",
+      "description": "Venue: Bacchanal | Starts: 2026-12-07T18:00:00-06:00"
     },
     {
       "id": "nola-show-61644",
@@ -320,7 +74,16 @@
       "description": "Venue: d.b.a. | Starts: 2026-12-07T18:00:00-06:00"
     },
     {
-      "id": "nola-show-62322",
+      "id": "nola-show-58917",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Spotted Cat Music Club",
+      "event_url": "https://nola.show/",
+      "start": "2026-12-07T18:00:00-06:00",
+      "description": "Venue: Spotted Cat Music Club | Starts: 2026-12-07T18:00:00-06:00"
+    },
+    {
+      "id": "nola-show-62321",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
       "venue": "Apple Barrel",
@@ -347,30 +110,6 @@
       "description": "Venue: Mayfield's 208 | Starts: 2026-12-07T18:00:00-06:00"
     },
     {
-      "id": "99b74c84de2bcb3614acb0f2404485c168847c05",
-      "source": "wwoz",
-      "title": "Preservation Brass",
-      "venue": "Preservation Hall",
-      "venue_url": "https://www.wwoz.org/organizations/preservation-hall",
-      "event_url": "https://www.wwoz.org/events/1416426",
-      "date_text": "Monday, December 7",
-      "time_text": "6:15pm",
-      "start": "2026-12-07T18:15:00+00:00",
-      "description": "Venue: Preservation Hall | Date: Monday, December 7 | Time: 6:15pm"
-    },
-    {
-      "id": "f8d04e2d3e4e6c933c00131e72e306e213b867f3",
-      "source": "wwoz",
-      "title": "Beartooth + Don Broco + Magnolia Park + Windwaker",
-      "venue": "House of Blues",
-      "venue_url": "https://www.wwoz.org/organizations/house-blues",
-      "event_url": "https://www.wwoz.org/events/1414891",
-      "date_text": "Monday, December 7",
-      "time_text": "6:30pm",
-      "start": "2026-12-07T18:30:00+00:00",
-      "description": "Venue: House of Blues | Date: Monday, December 7 | Time: 6:30pm"
-    },
-    {
       "id": "nola-show-63188",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -378,78 +117,6 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-07T18:30:00-06:00",
       "description": "Venue: Cafe Negril | Starts: 2026-12-07T18:30:00-06:00"
-    },
-    {
-      "id": "7998f27aa99dd91536faca5463c0dd74f458711a",
-      "source": "wwoz",
-      "title": "David Doucet",
-      "venue": "Buffa's",
-      "venue_url": "https://www.wwoz.org/organizations/buffas",
-      "event_url": "https://www.wwoz.org/events/1419951",
-      "date_text": "Monday, December 7",
-      "time_text": "7:00pm",
-      "start": "2026-12-07T19:00:00+00:00",
-      "description": "Venue: Buffa's | Date: Monday, December 7 | Time: 7:00pm"
-    },
-    {
-      "id": "75d369b34f680c5f69019cf7b2c7c7de01faac78",
-      "source": "wwoz",
-      "title": "VetJams",
-      "venue": "Le Bon Temps Roul\u00e9",
-      "venue_url": "https://www.wwoz.org/organizations/le-bon-temps-roule",
-      "event_url": "https://www.wwoz.org/events/1414006",
-      "date_text": "Monday, December 7",
-      "time_text": "7:00pm",
-      "start": "2026-12-07T19:00:00+00:00",
-      "description": "Venue: Le Bon Temps Roul\u00e9 | Date: Monday, December 7 | Time: 7:00pm"
-    },
-    {
-      "id": "85248e865dd4e784733dce108f4b36e539cf4e66",
-      "source": "wwoz",
-      "title": "George Porter Jr. Trio ft. Chris Adkins",
-      "venue": "Maple Leaf",
-      "venue_url": "https://www.wwoz.org/organizations/maple-leaf",
-      "event_url": "https://www.wwoz.org/events/1418616",
-      "date_text": "Monday, December 7",
-      "time_text": "7:00pm",
-      "start": "2026-12-07T19:00:00+00:00",
-      "description": "Venue: Maple Leaf | Date: Monday, December 7 | Time: 7:00pm"
-    },
-    {
-      "id": "c3b67ce20be1765e9b611efbdbb75be774a465cc",
-      "source": "wwoz",
-      "title": "NOLA Pickin\u2019 Party Bluegrass Jam",
-      "venue": "NOLA Brewing",
-      "venue_url": "https://www.wwoz.org/organizations/nola-brewing",
-      "event_url": "https://www.wwoz.org/events/1312946",
-      "date_text": "Monday, December 7",
-      "time_text": "7:00pm",
-      "start": "2026-12-07T19:00:00+00:00",
-      "description": "Venue: NOLA Brewing | Date: Monday, December 7 | Time: 7:00pm"
-    },
-    {
-      "id": "b0a4488046c611993f0fa11c7e2bde5f11a0499f",
-      "source": "wwoz",
-      "title": "The Charmaine Neville Band",
-      "venue": "Snug Harbor",
-      "venue_url": "https://www.wwoz.org/organizations/snug-harbor",
-      "event_url": "https://www.wwoz.org/events/1420091",
-      "date_text": "Monday, December 7",
-      "time_text": "7:00pm",
-      "start": "2026-12-07T19:00:00+00:00",
-      "description": "Venue: Snug Harbor | Date: Monday, December 7 | Time: 7:00pm"
-    },
-    {
-      "id": "867ba6538b4063701717acb138f6e5d1c9f6bf84",
-      "source": "wwoz",
-      "title": "Dave Ferrato",
-      "venue": "Tropical Isle Original",
-      "venue_url": "https://www.wwoz.org/organizations/tropical-isle-original",
-      "event_url": "https://www.wwoz.org/events/1421126",
-      "date_text": "Monday, December 7",
-      "time_text": "7:00pm",
-      "start": "2026-12-07T19:00:00+00:00",
-      "description": "Venue: Tropical Isle Original | Date: Monday, December 7 | Time: 7:00pm"
     },
     {
       "id": "nola-show-63399",
@@ -497,42 +164,6 @@
       "description": "Venue: NOLA Brewing | Starts: 2026-12-07T19:00:00-06:00"
     },
     {
-      "id": "877fa9f10054fe7156eb227bc1a5d17247a2d299",
-      "source": "wwoz",
-      "title": "BWalker Entertainment presents Cosmic Kannection Band",
-      "venue": "Fat Catz",
-      "venue_url": "https://www.wwoz.org/organizations/fat-catz",
-      "event_url": "https://www.wwoz.org/events/1408986",
-      "date_text": "Monday, December 7",
-      "time_text": "7:15pm",
-      "start": "2026-12-07T19:15:00+00:00",
-      "description": "Venue: Fat Catz | Date: Monday, December 7 | Time: 7:15pm"
-    },
-    {
-      "id": "d6e7f67100c8ad5aafaba1d00a451282b341f97b",
-      "source": "wwoz",
-      "title": "Django Jazz + Red Beans, with hosts Bayou Manouche",
-      "venue": "Okay Bar",
-      "venue_url": "https://www.wwoz.org/organizations/okay-bar",
-      "event_url": "https://www.wwoz.org/events/1416956",
-      "date_text": "Monday, December 7",
-      "time_text": "7:30pm",
-      "start": "2026-12-07T19:30:00+00:00",
-      "description": "Venue: Okay Bar | Date: Monday, December 7 | Time: 7:30pm"
-    },
-    {
-      "id": "396c5170fa1e4958ddf466ab154fc985ac7c161e",
-      "source": "wwoz",
-      "title": "Preservation Brass",
-      "venue": "Preservation Hall",
-      "venue_url": "https://www.wwoz.org/organizations/preservation-hall",
-      "event_url": "https://www.wwoz.org/events/1416431",
-      "date_text": "Monday, December 7",
-      "time_text": "7:30pm",
-      "start": "2026-12-07T19:30:00+00:00",
-      "description": "Venue: Preservation Hall | Date: Monday, December 7 | Time: 7:30pm"
-    },
-    {
       "id": "nola-show-45829",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -549,90 +180,6 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-07T19:30:00-06:00",
       "description": "Venue: Gasa Gasa | Starts: 2026-12-07T19:30:00-06:00"
-    },
-    {
-      "id": "6706ad14ee68e9b897de46286aa9f0ad98133054",
-      "source": "wwoz",
-      "title": "James Beaumont & Coyote Duo",
-      "venue": "21st Amendment",
-      "venue_url": "https://www.wwoz.org/organizations/21st-amendment",
-      "event_url": "https://www.wwoz.org/events/1418786",
-      "date_text": "Monday, December 7",
-      "time_text": "8:00pm",
-      "start": "2026-12-07T20:00:00+00:00",
-      "description": "Venue: 21st Amendment | Date: Monday, December 7 | Time: 8:00pm"
-    },
-    {
-      "id": "0549f3c3c8b470afa78e292d793c850cbd721736",
-      "source": "wwoz",
-      "title": "Kid Merv",
-      "venue": "Bourbon O Bar at The Bourbon Orleans Hotel",
-      "venue_url": "https://www.wwoz.org/organizations/bourbon-o-bar-bourbon-orleans-hotel",
-      "event_url": "https://www.wwoz.org/events/1419341",
-      "date_text": "Monday, December 7",
-      "time_text": "8:00pm",
-      "start": "2026-12-07T20:00:00+00:00",
-      "description": "Venue: Bourbon O Bar at The Bourbon Orleans Hotel | Date: Monday, December 7 | Time: 8:00pm"
-    },
-    {
-      "id": "18d48d5154d159ae8e8284af9daf5b918130b989",
-      "source": "wwoz",
-      "title": "Gio\u2019s Jazz Jam ft. Gio Blackmon, Chip Wilson, Carol C & More!",
-      "venue": "Caf\u00e9 Istanbul",
-      "venue_url": "https://www.wwoz.org/organizations/cafe-istanbul",
-      "event_url": "https://www.wwoz.org/events/1414846",
-      "date_text": "Monday, December 7",
-      "time_text": "8:00pm",
-      "start": "2026-12-07T20:00:00+00:00",
-      "description": "Venue: Caf\u00e9 Istanbul | Date: Monday, December 7 | Time: 8:00pm"
-    },
-    {
-      "id": "b093888bd0fef8e4dbff3c97e4a651a10c268c66",
-      "source": "wwoz",
-      "title": "Richard Scott & Friends",
-      "venue": "Fritzel's Jazz Club",
-      "venue_url": "https://www.wwoz.org/organizations/fritzels-jazz-club",
-      "event_url": "https://www.wwoz.org/events/1419251",
-      "date_text": "Monday, December 7",
-      "time_text": "8:00pm",
-      "start": "2026-12-07T20:00:00+00:00",
-      "description": "Venue: Fritzel's Jazz Club | Date: Monday, December 7 | Time: 8:00pm"
-    },
-    {
-      "id": "528fd9a8e20975859ab0bb243f4e97943600e5c0",
-      "source": "wwoz",
-      "title": "The Original Tuxedo Jazz Band",
-      "venue": "Mahogany Jazz Hall",
-      "venue_url": "https://www.wwoz.org/organizations/mahogany-jazz-hall",
-      "event_url": "https://www.wwoz.org/events/1417921",
-      "date_text": "Monday, December 7",
-      "time_text": "8:00pm",
-      "start": "2026-12-07T20:00:00+00:00",
-      "description": "Venue: Mahogany Jazz Hall | Date: Monday, December 7 | Time: 8:00pm"
-    },
-    {
-      "id": "48f5ff2bfa33151267863d315455461aa964d94e",
-      "source": "wwoz",
-      "title": "Danny Rubio & the Catahoula Music Company ft. Jack Pritchett",
-      "venue": "Maison Bourbon Jazz Club",
-      "venue_url": "https://www.wwoz.org/organizations/maison-bourbon-jazz-club",
-      "event_url": "https://www.wwoz.org/events/1404496",
-      "date_text": "Monday, December 7",
-      "time_text": "8:00pm",
-      "start": "2026-12-07T20:00:00+00:00",
-      "description": "Venue: Maison Bourbon Jazz Club | Date: Monday, December 7 | Time: 8:00pm"
-    },
-    {
-      "id": "5cb92989d1b61f06be88eb7380b659ca905deb25",
-      "source": "wwoz",
-      "title": "The Danny Alexander Blues Jam",
-      "venue": "True South",
-      "venue_url": "https://www.wwoz.org/organizations/true-south",
-      "event_url": "https://www.wwoz.org/events/1422106",
-      "date_text": "Monday, December 7",
-      "time_text": "8:00pm",
-      "start": "2026-12-07T20:00:00+00:00",
-      "description": "Venue: True South | Date: Monday, December 7 | Time: 8:00pm"
     },
     {
       "id": "nola-show-58018",
@@ -689,18 +236,6 @@
       "description": "Venue: 21st Amendment Bar at La Louisiane | Starts: 2026-12-07T20:00:00-06:00"
     },
     {
-      "id": "016837b4e8e8f9b1d6180471cf5b1a34fe8785f5",
-      "source": "wwoz",
-      "title": "John Fohl",
-      "venue": "Dos Jefes",
-      "venue_url": "https://www.wwoz.org/organizations/dos-jefes",
-      "event_url": "https://www.wwoz.org/events/1417016",
-      "date_text": "Monday, December 7",
-      "time_text": "8:30pm",
-      "start": "2026-12-07T20:30:00+00:00",
-      "description": "Venue: Dos Jefes | Date: Monday, December 7 | Time: 8:30pm"
-    },
-    {
       "id": "nola-show-61431",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -717,90 +252,6 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-07T20:30:00-06:00",
       "description": "Venue: Dos Jefes | Starts: 2026-12-07T20:30:00-06:00"
-    },
-    {
-      "id": "780116f71c17b1837059dad7e9cc7d1fbb612914",
-      "source": "wwoz",
-      "title": "Preservation Brass",
-      "venue": "Preservation Hall",
-      "venue_url": "https://www.wwoz.org/organizations/preservation-hall",
-      "event_url": "https://www.wwoz.org/events/1416436",
-      "date_text": "Monday, December 7",
-      "time_text": "8:45pm",
-      "start": "2026-12-07T20:45:00+00:00",
-      "description": "Venue: Preservation Hall | Date: Monday, December 7 | Time: 8:45pm"
-    },
-    {
-      "id": "6aade5ede4e785293256b3e2d338d787b079ea1c",
-      "source": "wwoz",
-      "title": "Ted Hefko & the Thousandaires",
-      "venue": "Bamboula's",
-      "venue_url": "https://www.wwoz.org/organizations/bamboulas",
-      "event_url": "https://www.wwoz.org/events/1421456",
-      "date_text": "Monday, December 7",
-      "time_text": "9:00pm",
-      "start": "2026-12-07T21:00:00+00:00",
-      "description": "Venue: Bamboula's | Date: Monday, December 7 | Time: 9:00pm"
-    },
-    {
-      "id": "db933e557e29c37b5d49829a1a0bb1f2fdcbca69",
-      "source": "wwoz",
-      "title": "Red Beans & Blues with Washboard Chaz & Jonathan Freilich",
-      "venue": "BJ's Lounge",
-      "venue_url": "https://www.wwoz.org/organizations/bjs-lounge",
-      "event_url": "https://www.wwoz.org/events/1417446",
-      "date_text": "Monday, December 7",
-      "time_text": "9:00pm",
-      "start": "2026-12-07T21:00:00+00:00",
-      "description": "Venue: BJ's Lounge | Date: Monday, December 7 | Time: 9:00pm"
-    },
-    {
-      "id": "6de23923916cb66ff4e22050be08d320f74f5b83",
-      "source": "wwoz",
-      "title": "HKFY + Fiend + By Any Means + Moral Disorder",
-      "venue": "Holy Diver",
-      "venue_url": "https://www.wwoz.org/organizations/holy-diver",
-      "event_url": "https://www.wwoz.org/events/1419406",
-      "date_text": "Monday, December 7",
-      "time_text": "9:00pm",
-      "start": "2026-12-07T21:00:00+00:00",
-      "description": "Venue: Holy Diver | Date: Monday, December 7 | Time: 9:00pm"
-    },
-    {
-      "id": "2fe4b4fa3933da7c2e0af8b7c3a7c2e763221f60",
-      "source": "wwoz",
-      "title": "2 Mics ft. Just Schwandering",
-      "venue": "Santos Bar",
-      "venue_url": "https://www.wwoz.org/organizations/santos-bar",
-      "event_url": "https://www.wwoz.org/events/1419566",
-      "date_text": "Monday, December 7",
-      "time_text": "9:00pm",
-      "start": "2026-12-07T21:00:00+00:00",
-      "description": "Venue: Santos Bar | Date: Monday, December 7 | Time: 9:00pm"
-    },
-    {
-      "id": "6433391468d4ae7195b84e64c481153451a9ded5",
-      "source": "wwoz",
-      "title": "The Charmaine Neville Band",
-      "venue": "Snug Harbor",
-      "venue_url": "https://www.wwoz.org/organizations/snug-harbor",
-      "event_url": "https://www.wwoz.org/events/1420111",
-      "date_text": "Monday, December 7",
-      "time_text": "9:00pm",
-      "start": "2026-12-07T21:00:00+00:00",
-      "description": "Venue: Snug Harbor | Date: Monday, December 7 | Time: 9:00pm"
-    },
-    {
-      "id": "58a655c6bd339e0071c013ff7b6837f629935d0d",
-      "source": "wwoz",
-      "title": "Max Bien Kahn + Rose Vaughn",
-      "venue": "St. Roch Tavern",
-      "venue_url": "https://www.wwoz.org/organizations/st-roch-tavern",
-      "event_url": "https://www.wwoz.org/events/1422326",
-      "date_text": "Monday, December 7",
-      "time_text": "9:00pm",
-      "start": "2026-12-07T21:00:00+00:00",
-      "description": "Venue: St. Roch Tavern | Date: Monday, December 7 | Time: 9:00pm"
     },
     {
       "id": "nola-show-63529",
@@ -821,64 +272,13 @@
       "description": "Venue: Holy Diver | Starts: 2026-12-07T21:00:00-06:00"
     },
     {
-      "id": "d5fa1ecae6302f817c5d6092e435a0befb6e7366",
-      "source": "wwoz",
-      "title": "Corey Henry & the Treme Funktet : Red Beans & Ricely Yours",
-      "venue": "d.b.a.",
-      "venue_url": "https://www.wwoz.org/organizations/dba",
-      "event_url": "https://www.wwoz.org/events/1420781",
-      "date_text": "Monday, December 7",
-      "time_text": "9:30pm",
-      "start": "2026-12-07T21:30:00+00:00",
-      "description": "Venue: d.b.a. | Date: Monday, December 7 | Time: 9:30pm"
-    },
-    {
-      "id": "3ad84ba1a79694f491c43e9924cb1e1f21c9af92",
-      "source": "wwoz",
-      "title": "Sporty's Brass Band",
-      "venue": "Da Jump Off Lounge",
-      "venue_url": "https://www.wwoz.org/organizations/da-jump-lounge",
-      "event_url": "https://www.wwoz.org/events/1412241",
-      "date_text": "Monday, December 7",
-      "time_text": "9:30pm",
-      "start": "2026-12-07T21:30:00+00:00",
-      "description": "Venue: Da Jump Off Lounge | Date: Monday, December 7 | Time: 9:30pm"
-    },
-    {
-      "id": "d5856636601bf44b3765e825ce973d6defc433be",
-      "source": "wwoz",
-      "title": "Aurora Nealand & the Inquiry Quintet",
-      "venue": "Spotted Cat",
-      "venue_url": "https://www.wwoz.org/organizations/spotted-cat",
-      "event_url": "https://www.wwoz.org/events/1421086",
-      "date_text": "Monday, December 7",
-      "time_text": "9:30pm",
-      "start": "2026-12-07T21:30:00+00:00",
-      "description": "Venue: Spotted Cat | Date: Monday, December 7 | Time: 9:30pm"
-    },
-    {
-      "id": "c9a4a45849349bd4d784b0886bf43b7f701a93e8",
-      "source": "wwoz",
-      "title": "Biscuits n\u2019 Jam with Meryl Zimmerman & Friends",
-      "venue": "Carrollton Station",
-      "venue_url": "https://www.wwoz.org/organizations/carrollton-station",
-      "event_url": "https://www.wwoz.org/events/1421966",
-      "date_text": "Monday, December 7",
-      "time_text": "10:00pm",
-      "start": "2026-12-07T22:00:00+00:00",
-      "description": "Venue: Carrollton Station | Date: Monday, December 7 | Time: 10:00pm"
-    },
-    {
-      "id": "5ac172cf2969a066c2fbd6f2694cd386d6b7922e",
-      "source": "wwoz",
-      "title": "George Porter Jr. Trio ft. Chris Adkins",
-      "venue": "Maple Leaf",
-      "venue_url": "https://www.wwoz.org/organizations/maple-leaf",
-      "event_url": "https://www.wwoz.org/events/1418636",
-      "date_text": "Monday, December 7",
-      "time_text": "10:00pm",
-      "start": "2026-12-07T22:00:00+00:00",
-      "description": "Venue: Maple Leaf | Date: Monday, December 7 | Time: 10:00pm"
+      "id": "nola-show-63314",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Bamboula's",
+      "event_url": "https://nola.show/",
+      "start": "2026-12-07T21:00:00-06:00",
+      "description": "Venue: Bamboula's | Starts: 2026-12-07T21:00:00-06:00"
     },
     {
       "id": "nola-show-63648",
@@ -890,16 +290,28 @@
       "description": "Venue: Carrollton Station | Starts: 2026-12-07T22:00:00-06:00"
     },
     {
-      "id": "00944d29527341ac213f4c99f4a3f0abef702d62",
+      "id": "f644cb470523f797b0e46aebe3e40dfd39a6d907",
       "source": "wwoz",
-      "title": "Decaturadio",
-      "venue": "Apple Barrel",
-      "venue_url": "https://www.wwoz.org/organizations/apple-barrel",
-      "event_url": "https://www.wwoz.org/events/1415071",
-      "date_text": "Monday, December 7",
-      "time_text": "10:30pm",
-      "start": "2026-12-07T22:30:00+00:00",
-      "description": "Venue: Apple Barrel | Date: Monday, December 7 | Time: 10:30pm"
+      "title": "Steamboat Stompers",
+      "venue": "Steamboat Natchez",
+      "venue_url": "https://www.wwoz.org/organizations/steamboat-natchez",
+      "event_url": "https://www.wwoz.org/events/1415471",
+      "date_text": "Tuesday, December 8",
+      "time_text": "11:00am",
+      "start": "2026-12-08T11:00:00+00:00",
+      "description": "Venue: Steamboat Natchez | Date: Tuesday, December 8 | Time: 11:00am"
+    },
+    {
+      "id": "01e41052dd9406463c1eaae4f3e63dd80a9bebb4",
+      "source": "wwoz",
+      "title": "F K-rrera Music Group",
+      "venue": "Bamboula's",
+      "venue_url": "https://www.wwoz.org/organizations/bamboulas",
+      "event_url": "https://www.wwoz.org/events/1421881",
+      "date_text": "Tuesday, December 8",
+      "time_text": "12:00pm",
+      "start": "2026-12-08T12:00:00+00:00",
+      "description": "Venue: Bamboula's | Date: Tuesday, December 8 | Time: 12:00pm"
     },
     {
       "id": "nola-show-56703",
@@ -920,6 +332,30 @@
       "description": "Venue: Bamboula's | Starts: 2026-12-08T12:00:00-06:00"
     },
     {
+      "id": "895bd577930a436573039227ab88dcca11bf58e3",
+      "source": "wwoz",
+      "title": "Richard \"Piano\" Scott",
+      "venue": "Fritzel's Jazz Club",
+      "venue_url": "https://www.wwoz.org/organizations/fritzels-jazz-club",
+      "event_url": "https://www.wwoz.org/events/1418271",
+      "date_text": "Tuesday, December 8",
+      "time_text": "1:00pm",
+      "start": "2026-12-08T13:00:00+00:00",
+      "description": "Venue: Fritzel's Jazz Club | Date: Tuesday, December 8 | Time: 1:00pm"
+    },
+    {
+      "id": "72ca5e17c5ad91e8154837c0fa497651ac3974fc",
+      "source": "wwoz",
+      "title": "Steamboat Stompers",
+      "venue": "Steamboat Natchez",
+      "venue_url": "https://www.wwoz.org/organizations/steamboat-natchez",
+      "event_url": "https://www.wwoz.org/events/1415686",
+      "date_text": "Tuesday, December 8",
+      "time_text": "2:00pm",
+      "start": "2026-12-08T14:00:00+00:00",
+      "description": "Venue: Steamboat Natchez | Date: Tuesday, December 8 | Time: 2:00pm"
+    },
+    {
       "id": "nola-show-62573",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -927,6 +363,30 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-08T14:00:00-06:00",
       "description": "Venue: Spotted Cat Music Club | Starts: 2026-12-08T14:00:00-06:00"
+    },
+    {
+      "id": "0c3c92b410af81df6f8ac1dc60b6585e92aa35b6",
+      "source": "wwoz",
+      "title": "Solo Piano Barbecue Party with Mike Jones",
+      "venue": "Kermit's Trem\u00e9 Mother-in-Law Lounge",
+      "venue_url": "https://www.wwoz.org/organizations/kermits-treme-mother-law-lounge",
+      "event_url": "https://www.wwoz.org/events/1410526",
+      "date_text": "Tuesday, December 8",
+      "time_text": "3:00pm",
+      "start": "2026-12-08T15:00:00+00:00",
+      "description": "Venue: Kermit's Trem\u00e9 Mother-in-Law Lounge | Date: Tuesday, December 8 | Time: 3:00pm"
+    },
+    {
+      "id": "7c1028601784b373bbc349891d0d9088df17322e",
+      "source": "wwoz",
+      "title": "Arrowhead Jazz Band with Haruka Kikuchi & Herman LeBeaux",
+      "venue": "New Orleans Jazz National Historical Park",
+      "venue_url": "https://www.wwoz.org/organizations/new-orleans-jazz-national-historical-park",
+      "event_url": "https://www.wwoz.org/events/1418111",
+      "date_text": "Tuesday, December 8",
+      "time_text": "3:00pm",
+      "start": "2026-12-08T15:00:00+00:00",
+      "description": "Venue: New Orleans Jazz National Historical Park | Date: Tuesday, December 8 | Time: 3:00pm"
     },
     {
       "id": "nola-show-62780",
@@ -938,6 +398,30 @@
       "description": "Venue: New Orleans Jazz National Historic Park | Starts: 2026-12-08T15:00:00-06:00"
     },
     {
+      "id": "1603e9d69e0d0a5a9e90a1fa4a37f10b60b503ce",
+      "source": "wwoz",
+      "title": "Nina Hungerland",
+      "venue": "Bourbon O Bar at The Bourbon Orleans Hotel",
+      "venue_url": "https://www.wwoz.org/organizations/bourbon-o-bar-bourbon-orleans-hotel",
+      "event_url": "https://www.wwoz.org/events/1421571",
+      "date_text": "Tuesday, December 8",
+      "time_text": "4:00pm",
+      "start": "2026-12-08T16:00:00+00:00",
+      "description": "Venue: Bourbon O Bar at The Bourbon Orleans Hotel | Date: Tuesday, December 8 | Time: 4:00pm"
+    },
+    {
+      "id": "aa974ac75774f74d63464d906f341e2b8b1a53fc",
+      "source": "wwoz",
+      "title": "Les Getrex",
+      "venue": "Cajun Boil House",
+      "venue_url": "https://www.wwoz.org/organizations/cajun-boil-house",
+      "event_url": "https://www.wwoz.org/events/1414606",
+      "date_text": "Tuesday, December 8",
+      "time_text": "4:00pm",
+      "start": "2026-12-08T16:00:00+00:00",
+      "description": "Venue: Cajun Boil House | Date: Tuesday, December 8 | Time: 4:00pm"
+    },
+    {
       "id": "nola-show-63108",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -945,6 +429,66 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-08T16:00:00-06:00",
       "description": "Venue: Bourbon O Bar | Starts: 2026-12-08T16:00:00-06:00"
+    },
+    {
+      "id": "c73e06a4eb370ab5706afdec272968b8e217d5e9",
+      "source": "wwoz",
+      "title": "Blake Amos",
+      "venue": "Audubon Clubhouse by Dickie Brennan",
+      "venue_url": "https://www.wwoz.org/organizations/audubon-clubhouse-dickie-brennan",
+      "event_url": "https://www.wwoz.org/events/1389796",
+      "date_text": "Tuesday, December 8",
+      "time_text": "4:30pm",
+      "start": "2026-12-08T16:30:00+00:00",
+      "description": "Venue: Audubon Clubhouse by Dickie Brennan | Date: Tuesday, December 8 | Time: 4:30pm"
+    },
+    {
+      "id": "788d42fd1fc68a871b2be011fefb4fc082612a76",
+      "source": "wwoz",
+      "title": "Giselle Anguizola Quartet",
+      "venue": "Bamboula's",
+      "venue_url": "https://www.wwoz.org/organizations/bamboulas",
+      "event_url": "https://www.wwoz.org/events/1421876",
+      "date_text": "Tuesday, December 8",
+      "time_text": "4:30pm",
+      "start": "2026-12-08T16:30:00+00:00",
+      "description": "Venue: Bamboula's | Date: Tuesday, December 8 | Time: 4:30pm"
+    },
+    {
+      "id": "36f07b2904dbf73481343786b60033b3af33fd42",
+      "source": "wwoz",
+      "title": "The Colin Myers Orchestra",
+      "venue": "Fritzel's Jazz Club",
+      "venue_url": "https://www.wwoz.org/organizations/fritzels-jazz-club",
+      "event_url": "https://www.wwoz.org/events/1418291",
+      "date_text": "Tuesday, December 8",
+      "time_text": "5:00pm",
+      "start": "2026-12-08T17:00:00+00:00",
+      "description": "Venue: Fritzel's Jazz Club | Date: Tuesday, December 8 | Time: 5:00pm"
+    },
+    {
+      "id": "d187c4caace70cc0e9aaa63d63e3e2e0d1e7e926",
+      "source": "wwoz",
+      "title": "Kiddos Save Jazz 2: George Corey\u2019s Book Event with Live Music by Tuba Skinny",
+      "venue": "New Orleans Jazz Museum",
+      "venue_url": "https://www.wwoz.org/organizations/new-orleans-jazz-museum",
+      "event_url": "https://www.wwoz.org/events/1421266",
+      "date_text": "Tuesday, December 8",
+      "time_text": "5:00pm",
+      "start": "2026-12-08T17:00:00+00:00",
+      "description": "Venue: New Orleans Jazz Museum | Date: Tuesday, December 8 | Time: 5:00pm"
+    },
+    {
+      "id": "cd71ec07af770009b8217008a8d89fc4e757b419",
+      "source": "wwoz",
+      "title": "Preservation All-Stars ft. Aur\u00e9lien Barnes",
+      "venue": "Preservation Hall",
+      "venue_url": "https://www.wwoz.org/organizations/preservation-hall",
+      "event_url": "https://www.wwoz.org/events/1416041",
+      "date_text": "Tuesday, December 8",
+      "time_text": "5:00pm",
+      "start": "2026-12-08T17:00:00+00:00",
+      "description": "Venue: Preservation Hall | Date: Tuesday, December 8 | Time: 5:00pm"
     },
     {
       "id": "nola-show-61880",
@@ -963,6 +507,90 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-08T17:00:00-06:00",
       "description": "Venue: New Orleans Jazz Museum | Starts: 2026-12-08T17:00:00-06:00"
+    },
+    {
+      "id": "17cc2c942882391977bb992c4772068ad3909cce",
+      "source": "wwoz",
+      "title": "I.S.L.A. Benefit : PRIMAL ft. Sally Baby Trio",
+      "venue": "Bacchanal (OUTDOORS)",
+      "venue_url": "https://www.wwoz.org/organizations/bacchanal-outdoors",
+      "event_url": "https://www.wwoz.org/events/1422851",
+      "date_text": "Tuesday, December 8",
+      "time_text": "6:00pm",
+      "start": "2026-12-08T18:00:00+00:00",
+      "description": "Venue: Bacchanal (OUTDOORS) | Date: Tuesday, December 8 | Time: 6:00pm"
+    },
+    {
+      "id": "0a589ab55a17eac84ac5483513f63aee83572b0b",
+      "source": "wwoz",
+      "title": "The Ricky Knight Jazz Trio",
+      "venue": "Crescent City Brewhouse",
+      "venue_url": "https://www.wwoz.org/organizations/crescent-city-brewhouse",
+      "event_url": "https://www.wwoz.org/events/1416751",
+      "date_text": "Tuesday, December 8",
+      "time_text": "6:00pm",
+      "start": "2026-12-08T18:00:00+00:00",
+      "description": "Venue: Crescent City Brewhouse | Date: Tuesday, December 8 | Time: 6:00pm"
+    },
+    {
+      "id": "fd32263b40ce8b5b3ff3e59cd0242e918e4578a9",
+      "source": "wwoz",
+      "title": "Les Femmes Farouches",
+      "venue": "d.b.a.",
+      "venue_url": "https://www.wwoz.org/organizations/dba",
+      "event_url": "https://www.wwoz.org/events/1420751",
+      "date_text": "Tuesday, December 8",
+      "time_text": "6:00pm",
+      "start": "2026-12-08T18:00:00+00:00",
+      "description": "Venue: d.b.a. | Date: Tuesday, December 8 | Time: 6:00pm"
+    },
+    {
+      "id": "dfa3ba727857cdfdd7ae38954e9b0ec62d548881",
+      "source": "wwoz",
+      "title": "Big Joe Kennedy",
+      "venue": "Mahogany Jazz Hall",
+      "venue_url": "https://www.wwoz.org/organizations/mahogany-jazz-hall",
+      "event_url": "https://www.wwoz.org/events/1417631",
+      "date_text": "Tuesday, December 8",
+      "time_text": "6:00pm",
+      "start": "2026-12-08T18:00:00+00:00",
+      "description": "Venue: Mahogany Jazz Hall | Date: Tuesday, December 8 | Time: 6:00pm"
+    },
+    {
+      "id": "f21b48f4bc7f6322f3af230f6705acdce1ab8544",
+      "source": "wwoz",
+      "title": "Irvin Mayfield ft. Kermit Ruffins",
+      "venue": "Mayfield's 208 Bourbon presented by Felix's",
+      "venue_url": "https://www.wwoz.org/organizations/mayfields-208-bourbon-presented-felixs",
+      "event_url": "https://www.wwoz.org/events/1422801",
+      "date_text": "Tuesday, December 8",
+      "time_text": "6:00pm",
+      "start": "2026-12-08T18:00:00+00:00",
+      "description": "Venue: Mayfield's 208 Bourbon presented by Felix's | Date: Tuesday, December 8 | Time: 6:00pm"
+    },
+    {
+      "id": "5a29db977c6ce051ef5cce0e944c48b8e0a86eef",
+      "source": "wwoz",
+      "title": "\u201cName Dat Tune\u201d Trivia with Electric Yat Quartet",
+      "venue": "Oak & Ale",
+      "venue_url": "https://www.wwoz.org/organizations/oak-ale",
+      "event_url": "https://www.wwoz.org/events/1383341",
+      "date_text": "Tuesday, December 8",
+      "time_text": "6:00pm",
+      "start": "2026-12-08T18:00:00+00:00",
+      "description": "Venue: Oak & Ale | Date: Tuesday, December 8 | Time: 6:00pm"
+    },
+    {
+      "id": "acf1f7205f67dd74e4bf5a47ffe225c653990bca",
+      "source": "wwoz",
+      "title": "Dukes of Dixieland",
+      "venue": "Steamboat Natchez",
+      "venue_url": "https://www.wwoz.org/organizations/steamboat-natchez",
+      "event_url": "https://www.wwoz.org/events/1415356",
+      "date_text": "Tuesday, December 8",
+      "time_text": "6:00pm",
+      "start": "2026-12-08T18:00:00+00:00",
+      "description": "Venue: Steamboat Natchez | Date: Tuesday, December 8 | Time: 6:00pm"
     },
     {
       "id": "nola-show-61642",
@@ -1028,6 +656,90 @@
       "description": "Venue: Mayfield's 208 | Starts: 2026-12-08T18:00:00-06:00"
     },
     {
+      "id": "64d7d81fd86f30d8073aa9f479acec6e8f108571",
+      "source": "wwoz",
+      "title": "Preservation All-Stars ft. Aur\u00e9lien Barnes",
+      "venue": "Preservation Hall",
+      "venue_url": "https://www.wwoz.org/organizations/preservation-hall",
+      "event_url": "https://www.wwoz.org/events/1416046",
+      "date_text": "Tuesday, December 8",
+      "time_text": "6:15pm",
+      "start": "2026-12-08T18:15:00+00:00",
+      "description": "Venue: Preservation Hall | Date: Tuesday, December 8 | Time: 6:15pm"
+    },
+    {
+      "id": "ad25cbd952519c550c7813d9377e9eb529d8331c",
+      "source": "wwoz",
+      "title": "VetJams",
+      "venue": "Banks Street Bar",
+      "venue_url": "https://www.wwoz.org/organizations/banks-street-bar",
+      "event_url": "https://www.wwoz.org/events/1414011",
+      "date_text": "Tuesday, December 8",
+      "time_text": "7:00pm",
+      "start": "2026-12-08T19:00:00+00:00",
+      "description": "Venue: Banks Street Bar | Date: Tuesday, December 8 | Time: 7:00pm"
+    },
+    {
+      "id": "f3738fa0ed4c97c7bc290cdd06992b0bd72ccf17",
+      "source": "wwoz",
+      "title": "The-Super-Most-Fantastic-Blues-N-Such-Jam",
+      "venue": "Caf\u00e9 Negril",
+      "venue_url": "https://www.wwoz.org/organizations/cafe-negril",
+      "event_url": "https://www.wwoz.org/events/1419806",
+      "date_text": "Tuesday, December 8",
+      "time_text": "7:00pm",
+      "start": "2026-12-08T19:00:00+00:00",
+      "description": "Venue: Caf\u00e9 Negril | Date: Tuesday, December 8 | Time: 7:00pm"
+    },
+    {
+      "id": "8c7cd54dbf5ef6113071ec79bc79bb3feb929248",
+      "source": "wwoz",
+      "title": "The \"Randy\" WhatSons",
+      "venue": "Favela Chic",
+      "venue_url": "https://www.wwoz.org/organizations/favela-chic",
+      "event_url": "https://www.wwoz.org/events/1414706",
+      "date_text": "Tuesday, December 8",
+      "time_text": "7:00pm",
+      "start": "2026-12-08T19:00:00+00:00",
+      "description": "Venue: Favela Chic | Date: Tuesday, December 8 | Time: 7:00pm"
+    },
+    {
+      "id": "762d048f2fe4e38769e5f8d024a33da0fbbee637",
+      "source": "wwoz",
+      "title": "The Silver Lining Serenaders",
+      "venue": "Salon Salon",
+      "venue_url": "https://www.wwoz.org/organizations/salon-salon",
+      "event_url": "https://www.wwoz.org/events/1411261",
+      "date_text": "Tuesday, December 8",
+      "time_text": "7:00pm",
+      "start": "2026-12-08T19:00:00+00:00",
+      "description": "Venue: Salon Salon | Date: Tuesday, December 8 | Time: 7:00pm"
+    },
+    {
+      "id": "a4b05c44bd666f1461b3bb5577d9cc3bca845e2f",
+      "source": "wwoz",
+      "title": "The Amina Scott Quartet",
+      "venue": "Snug Harbor",
+      "venue_url": "https://www.wwoz.org/organizations/snug-harbor",
+      "event_url": "https://www.wwoz.org/events/1420131",
+      "date_text": "Tuesday, December 8",
+      "time_text": "7:00pm",
+      "start": "2026-12-08T19:00:00+00:00",
+      "description": "Venue: Snug Harbor | Date: Tuesday, December 8 | Time: 7:00pm"
+    },
+    {
+      "id": "5e5382c58435b024ee74a367bcbaeb64b59ab26e",
+      "source": "wwoz",
+      "title": "Dave Ferrato",
+      "venue": "Tropical Isle Original",
+      "venue_url": "https://www.wwoz.org/organizations/tropical-isle-original",
+      "event_url": "https://www.wwoz.org/events/1421131",
+      "date_text": "Tuesday, December 8",
+      "time_text": "7:00pm",
+      "start": "2026-12-08T19:00:00+00:00",
+      "description": "Venue: Tropical Isle Original | Date: Tuesday, December 8 | Time: 7:00pm"
+    },
+    {
       "id": "nola-show-52497",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -1082,6 +794,42 @@
       "description": "Venue: Salon Salon | Starts: 2026-12-08T19:00:00-06:00"
     },
     {
+      "id": "18043350555d30648f222ab605a0bffb9c307ea6",
+      "source": "wwoz",
+      "title": "Square Dance NOLA with the Clover Valley Boys",
+      "venue": "Church at Hotel Peter & Paul, The",
+      "venue_url": "https://www.wwoz.org/organizations/church-hotel-peter-paul",
+      "event_url": "https://www.wwoz.org/events/1410376",
+      "date_text": "Tuesday, December 8",
+      "time_text": "7:30pm",
+      "start": "2026-12-08T19:30:00+00:00",
+      "description": "Venue: Church at Hotel Peter & Paul, The | Date: Tuesday, December 8 | Time: 7:30pm"
+    },
+    {
+      "id": "e461463f636677ab713d58c8a190280bd043697e",
+      "source": "wwoz",
+      "title": "The Sam Lobley Trio",
+      "venue": "Jazz Playhouse",
+      "venue_url": "https://www.wwoz.org/organizations/jazz-playhouse",
+      "event_url": "https://www.wwoz.org/events/1413501",
+      "date_text": "Tuesday, December 8",
+      "time_text": "7:30pm",
+      "start": "2026-12-08T19:30:00+00:00",
+      "description": "Venue: Jazz Playhouse | Date: Tuesday, December 8 | Time: 7:30pm"
+    },
+    {
+      "id": "5aadbabb7876b16fe93313364478247e2016784f",
+      "source": "wwoz",
+      "title": "Preservation All-Stars ft. Aur\u00e9lien Barnes",
+      "venue": "Preservation Hall",
+      "venue_url": "https://www.wwoz.org/organizations/preservation-hall",
+      "event_url": "https://www.wwoz.org/events/1416051",
+      "date_text": "Tuesday, December 8",
+      "time_text": "7:30pm",
+      "start": "2026-12-08T19:30:00+00:00",
+      "description": "Venue: Preservation Hall | Date: Tuesday, December 8 | Time: 7:30pm"
+    },
+    {
       "id": "nola-show-59154",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -1089,6 +837,138 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-08T19:30:00-06:00",
       "description": "Venue: The Jazz Playhouse at the Royal Sonesta | Starts: 2026-12-08T19:30:00-06:00"
+    },
+    {
+      "id": "0bc0fe33891596545b2c62407994332737df18bf",
+      "source": "wwoz",
+      "title": "Dave Hammer",
+      "venue": "21st Amendment",
+      "venue_url": "https://www.wwoz.org/organizations/21st-amendment",
+      "event_url": "https://www.wwoz.org/events/1418791",
+      "date_text": "Tuesday, December 8",
+      "time_text": "8:00pm",
+      "start": "2026-12-08T20:00:00+00:00",
+      "description": "Venue: 21st Amendment | Date: Tuesday, December 8 | Time: 8:00pm"
+    },
+    {
+      "id": "9867824fcf55a6786c878b9c756a96ef3effb53d",
+      "source": "wwoz",
+      "title": "Double Bird ft. Peter Harris, Ashlin Parker, Pedro Segundo & David Torkanowsky",
+      "venue": "Bayou Bar at the Pontchartrain",
+      "venue_url": "https://www.wwoz.org/organizations/bayou-bar-pontchartrain",
+      "event_url": "https://www.wwoz.org/events/1418086",
+      "date_text": "Tuesday, December 8",
+      "time_text": "8:00pm",
+      "start": "2026-12-08T20:00:00+00:00",
+      "description": "Venue: Bayou Bar at the Pontchartrain | Date: Tuesday, December 8 | Time: 8:00pm"
+    },
+    {
+      "id": "339165aa0c6b5ad1e592c7c65e17368a9bff1df3",
+      "source": "wwoz",
+      "title": "Shawan Rice",
+      "venue": "Bourbon O Bar at The Bourbon Orleans Hotel",
+      "venue_url": "https://www.wwoz.org/organizations/bourbon-o-bar-bourbon-orleans-hotel",
+      "event_url": "https://www.wwoz.org/events/1421596",
+      "date_text": "Tuesday, December 8",
+      "time_text": "8:00pm",
+      "start": "2026-12-08T20:00:00+00:00",
+      "description": "Venue: Bourbon O Bar at The Bourbon Orleans Hotel | Date: Tuesday, December 8 | Time: 8:00pm"
+    },
+    {
+      "id": "3d63619ec36a7bfd79768b7da40cefaad44f7ced",
+      "source": "wwoz",
+      "title": "Naomie April",
+      "venue": "Carousel Bar & Lounge at Hotel Monteleone",
+      "venue_url": "https://www.wwoz.org/organizations/carousel-bar-lounge-hotel-monteleone",
+      "event_url": "https://www.wwoz.org/events/1413156",
+      "date_text": "Tuesday, December 8",
+      "time_text": "8:00pm",
+      "start": "2026-12-08T20:00:00+00:00",
+      "description": "Venue: Carousel Bar & Lounge at Hotel Monteleone | Date: Tuesday, December 8 | Time: 8:00pm"
+    },
+    {
+      "id": "4fde20d788b7c01842a2c04d90ce44e5047c9d3d",
+      "source": "wwoz",
+      "title": "Amigo the Devil (Solo Show) with Nate Bergman",
+      "venue": "Chickie Wah Wah",
+      "venue_url": "https://www.wwoz.org/organizations/chickie-wah-wah",
+      "event_url": "https://www.wwoz.org/events/1406801",
+      "date_text": "Tuesday, December 8",
+      "time_text": "8:00pm",
+      "start": "2026-12-08T20:00:00+00:00",
+      "description": "Venue: Chickie Wah Wah | Date: Tuesday, December 8 | Time: 8:00pm"
+    },
+    {
+      "id": "2ae18c1dae7f099a9f78d0e93933a29198997cda",
+      "source": "wwoz",
+      "title": "Fritzel's All Star Band with Jamil Sharif",
+      "venue": "Fritzel's Jazz Club",
+      "venue_url": "https://www.wwoz.org/organizations/fritzels-jazz-club",
+      "event_url": "https://www.wwoz.org/events/1418331",
+      "date_text": "Tuesday, December 8",
+      "time_text": "8:00pm",
+      "start": "2026-12-08T20:00:00+00:00",
+      "description": "Venue: Fritzel's Jazz Club | Date: Tuesday, December 8 | Time: 8:00pm"
+    },
+    {
+      "id": "1f599913f0173adc1b50e40df407813c575d0b8f",
+      "source": "wwoz",
+      "title": "WAMM ft. Brad Walker, Joe Ashlar, Martin Masakowski & Stanton Moore",
+      "venue": "Gasa Gasa",
+      "venue_url": "https://www.wwoz.org/organizations/gasa-gasa",
+      "event_url": "https://www.wwoz.org/events/1417156",
+      "date_text": "Tuesday, December 8",
+      "time_text": "8:00pm",
+      "start": "2026-12-08T20:00:00+00:00",
+      "description": "Venue: Gasa Gasa | Date: Tuesday, December 8 | Time: 8:00pm"
+    },
+    {
+      "id": "1300180acd92739d38730abd3af023a4e4f14f07",
+      "source": "wwoz",
+      "title": "Leroy Jones & The Home Team",
+      "venue": "Mahogany Jazz Hall",
+      "venue_url": "https://www.wwoz.org/organizations/mahogany-jazz-hall",
+      "event_url": "https://www.wwoz.org/events/1417941",
+      "date_text": "Tuesday, December 8",
+      "time_text": "8:00pm",
+      "start": "2026-12-08T20:00:00+00:00",
+      "description": "Venue: Mahogany Jazz Hall | Date: Tuesday, December 8 | Time: 8:00pm"
+    },
+    {
+      "id": "364afecb31d1100db915aeee6e83c8c7ac9911b7",
+      "source": "wwoz",
+      "title": "Danny Rubio & the Catahoula Music Company",
+      "venue": "Maison Bourbon Jazz Club",
+      "venue_url": "https://www.wwoz.org/organizations/maison-bourbon-jazz-club",
+      "event_url": "https://www.wwoz.org/events/1404551",
+      "date_text": "Tuesday, December 8",
+      "time_text": "8:00pm",
+      "start": "2026-12-08T20:00:00+00:00",
+      "description": "Venue: Maison Bourbon Jazz Club | Date: Tuesday, December 8 | Time: 8:00pm"
+    },
+    {
+      "id": "45e971daa0d23f0b8d6dc2ee515be4bca494da86",
+      "source": "wwoz",
+      "title": "Very Good Tuesday",
+      "venue": "Maple Leaf",
+      "venue_url": "https://www.wwoz.org/organizations/maple-leaf",
+      "event_url": "https://www.wwoz.org/events/1418666",
+      "date_text": "Tuesday, December 8",
+      "time_text": "8:00pm",
+      "start": "2026-12-08T20:00:00+00:00",
+      "description": "Venue: Maple Leaf | Date: Tuesday, December 8 | Time: 8:00pm"
+    },
+    {
+      "id": "765002987602b6bea06e2dd781b2f3b290fdbe9c",
+      "source": "wwoz",
+      "title": "Big Easy Stompers Line Dancing & Lessons",
+      "venue": "Okay Bar",
+      "venue_url": "https://www.wwoz.org/organizations/okay-bar",
+      "event_url": "https://www.wwoz.org/events/1404906",
+      "date_text": "Tuesday, December 8",
+      "time_text": "8:00pm",
+      "start": "2026-12-08T20:00:00+00:00",
+      "description": "Venue: Okay Bar | Date: Tuesday, December 8 | Time: 8:00pm"
     },
     {
       "id": "nola-show-59851",
@@ -1163,6 +1043,18 @@
       "description": "Venue: 21st Amendment Bar at La Louisiane | Starts: 2026-12-08T20:00:00-06:00"
     },
     {
+      "id": "86a9a11f8c9f877743448437a0cbcb106c41e2c5",
+      "source": "wwoz",
+      "title": "Tom Hook",
+      "venue": "Dos Jefes",
+      "venue_url": "https://www.wwoz.org/organizations/dos-jefes",
+      "event_url": "https://www.wwoz.org/events/1417001",
+      "date_text": "Tuesday, December 8",
+      "time_text": "8:30pm",
+      "start": "2026-12-08T20:30:00+00:00",
+      "description": "Venue: Dos Jefes | Date: Tuesday, December 8 | Time: 8:30pm"
+    },
+    {
       "id": "nola-show-63401",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -1179,6 +1071,66 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-08T20:30:00-06:00",
       "description": "Venue: Dos Jefes | Starts: 2026-12-08T20:30:00-06:00"
+    },
+    {
+      "id": "db139dbf3489d2ca48a7636de29e093c3f645f86",
+      "source": "wwoz",
+      "title": "Preservation All-Stars ft. Aur\u00e9lien Barnes",
+      "venue": "Preservation Hall",
+      "venue_url": "https://www.wwoz.org/organizations/preservation-hall",
+      "event_url": "https://www.wwoz.org/events/1416056",
+      "date_text": "Tuesday, December 8",
+      "time_text": "8:45pm",
+      "start": "2026-12-08T20:45:00+00:00",
+      "description": "Venue: Preservation Hall | Date: Tuesday, December 8 | Time: 8:45pm"
+    },
+    {
+      "id": "d935225f5b673c511f54046437eb993054dfd76c",
+      "source": "wwoz",
+      "title": "Caitie B. & The Hand Me Downs",
+      "venue": "Bamboula's",
+      "venue_url": "https://www.wwoz.org/organizations/bamboulas",
+      "event_url": "https://www.wwoz.org/events/1415121",
+      "date_text": "Tuesday, December 8",
+      "time_text": "9:00pm",
+      "start": "2026-12-08T21:00:00+00:00",
+      "description": "Venue: Bamboula's | Date: Tuesday, December 8 | Time: 9:00pm"
+    },
+    {
+      "id": "4dfbbaa3713e7e8b12615e0e0ec4c1e8b05a8140",
+      "source": "wwoz",
+      "title": "Bruisey's Bottoms Up Open Mic",
+      "venue": "BJ's Lounge",
+      "venue_url": "https://www.wwoz.org/organizations/bjs-lounge",
+      "event_url": "https://www.wwoz.org/events/1417471",
+      "date_text": "Tuesday, December 8",
+      "time_text": "9:00pm",
+      "start": "2026-12-08T21:00:00+00:00",
+      "description": "Venue: BJ's Lounge | Date: Tuesday, December 8 | Time: 9:00pm"
+    },
+    {
+      "id": "48e7c23fc097a2870bd158762e18cd1a8f5ae340",
+      "source": "wwoz",
+      "title": "Bras Band Brass Band",
+      "venue": "d.b.a.",
+      "venue_url": "https://www.wwoz.org/organizations/dba",
+      "event_url": "https://www.wwoz.org/events/1420671",
+      "date_text": "Tuesday, December 8",
+      "time_text": "9:00pm",
+      "start": "2026-12-08T21:00:00+00:00",
+      "description": "Venue: d.b.a. | Date: Tuesday, December 8 | Time: 9:00pm"
+    },
+    {
+      "id": "88cae2456df043be0c93c4bb7faed53b36eafcd3",
+      "source": "wwoz",
+      "title": "The Amina Scott Quartet",
+      "venue": "Snug Harbor",
+      "venue_url": "https://www.wwoz.org/organizations/snug-harbor",
+      "event_url": "https://www.wwoz.org/events/1420136",
+      "date_text": "Tuesday, December 8",
+      "time_text": "9:00pm",
+      "start": "2026-12-08T21:00:00+00:00",
+      "description": "Venue: Snug Harbor | Date: Tuesday, December 8 | Time: 9:00pm"
     },
     {
       "id": "nola-show-58498",
@@ -1215,6 +1167,42 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-08T21:00:00-06:00",
       "description": "Venue: Holy Diver | Starts: 2026-12-08T21:00:00-06:00"
+    },
+    {
+      "id": "c5439d3d3b3ec0dff7ec27b9323b58f1a1534f4f",
+      "source": "wwoz",
+      "title": "Double Bird ft. Peter Harris, Ashlin Parker, Pedro Segundo & David Torkanowsky",
+      "venue": "Bayou Bar at the Pontchartrain",
+      "venue_url": "https://www.wwoz.org/organizations/bayou-bar-pontchartrain",
+      "event_url": "https://www.wwoz.org/events/1418081",
+      "date_text": "Tuesday, December 8",
+      "time_text": "10:00pm",
+      "start": "2026-12-08T22:00:00+00:00",
+      "description": "Venue: Bayou Bar at the Pontchartrain | Date: Tuesday, December 8 | Time: 10:00pm"
+    },
+    {
+      "id": "35d2e14ff28251f0ae17fad9c23f44a94fdf68c7",
+      "source": "wwoz",
+      "title": "Rebirth Brass Band",
+      "venue": "Rabbit Hole, The",
+      "venue_url": "https://www.wwoz.org/organizations/rabbit-hole",
+      "event_url": "https://www.wwoz.org/events/1389461",
+      "date_text": "Tuesday, December 8",
+      "time_text": "10:00pm",
+      "start": "2026-12-08T22:00:00+00:00",
+      "description": "Venue: Rabbit Hole, The | Date: Tuesday, December 8 | Time: 10:00pm"
+    },
+    {
+      "id": "c579ff227ab9da6907fddd81921360bf3d7544f2",
+      "source": "wwoz",
+      "title": "Cuttin' Up with the Youngbloods",
+      "venue": "Vaughan's Lounge",
+      "venue_url": "https://www.wwoz.org/organizations/vaughans-lounge",
+      "event_url": "https://www.wwoz.org/events/1407811",
+      "date_text": "Tuesday, December 8",
+      "time_text": "10:00pm",
+      "start": "2026-12-08T22:00:00+00:00",
+      "description": "Venue: Vaughan's Lounge | Date: Tuesday, December 8 | Time: 10:00pm"
     },
     {
       "id": "nola-show-58975",
@@ -1577,7 +1565,7 @@
       "description": "Venue: Cafe Istanbul | Starts: 2026-12-09T22:00:00-06:00"
     },
     {
-      "id": "nola-show-62325",
+      "id": "nola-show-62326",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
       "venue": "Apple Barrel",
@@ -1671,20 +1659,20 @@
       "description": "Venue: Bourbon O Bar | Starts: 2026-12-10T16:00:00-06:00"
     },
     {
-      "id": "offbeat-event-4897921",
+      "id": "offbeat-event-4708616",
       "source": "offbeat",
-      "title": "Comedy Gumbeaux is one of New Orleans longest running comedy shows.",
-      "venue": "The Howlin' Wolf",
+      "title": "The magic is in the Gumbo. The bar will supply the booze, Flav and Kasia provide you 7 minutes to show us your stuff. Poets, Musicians, Comedians, Magicians and whatever you can think of within legal ",
+      "venue": "Poor Boys",
       "start": "2026-12-10T16:00:00.000-07:00",
       "end": null,
       "categories": [
         "Comedy"
       ],
-      "moreinfo": "",
-      "ticket_url": "www.thehowlinwolf.com",
-      "event_url": "https://calendar.offbeat.com/calendars/all-events/4897921",
-      "description": "Venue: The Howlin' Wolf\nStarts: 2026-12-10T16:00:00.000-07:00\nCategories: Comedy\nTickets: www.thehowlinwolf.com\n\nNow celebrating 16 years at the Howlin Wolf.  It is the Premier comedy show in the city. Comedy Gumbeaux Comedy Gumbeaux is considered a pro/am show. Is divided into three segments. The first segment is called the rising stars where those who are new to comedy or new to Comedy Gumbeaux get to perform their best three minute sets. Then the pros take over this is where season vets, touring comics and some national and even international comedians hit the stage. The third and final segment is for our drop ins. Anyone who may arrive a little late that would like to drop in and do sometime. You don\u2019t wanna miss the fun.",
-      "pubDate": "Thu, 03 Sep 2026 15:36:55 -0600"
+      "moreinfo": "https://www.facebook.com/share/14T5Mey6Nit/",
+      "ticket_url": "https://www.eventbrite.com/e/gumbolaya-the-magic-mic-tickets-1980178041828?aff=ebdsshcopyurl&utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=listing&utm-source=cp",
+      "event_url": "https://calendar.offbeat.com/calendars/all-events/4708616",
+      "description": "Venue: Poor Boys\nStarts: 2026-12-10T16:00:00.000-07:00\nCategories: Comedy\nMore info: https://www.facebook.com/share/14T5Mey6Nit/\nTickets: https://www.eventbrite.com/e/gumbolaya-the-magic-mic-tickets-1980178041828?aff=ebdsshcopyurl&utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=listing&utm-source=cp\n\nThe magic is in the Gumbo. The bar will supply the booze, Flav and Kasia provide you 7 minutes to show us your stuff. Poets, Musicians, Comedians, Magicians and whatever you can think of within legal limits welcome to bring your flavor! Sometimes there's prizes, sometimes there's positive surprises in the mix. There's always fun! It's free, but buy 2 drinks dammit! Pull up, turn up, laugh and savor the flavor of the authentic New Orleans experience! Sign up at 9 start at 9:30.\u00a0See less",
+      "pubDate": "Sat, 14 Mar 2026 09:55:17 -0600"
     },
     {
       "id": "nola-show-61888",
@@ -1777,20 +1765,20 @@
       "description": "Venue: Paulie's | Starts: 2026-12-10T18:00:00-06:00"
     },
     {
-      "id": "offbeat-event-4708616",
+      "id": "offbeat-event-4897921",
       "source": "offbeat",
-      "title": "The magic is in the Gumbo. The bar will supply the booze, Flav and Kasia provide you 7 minutes to show us your stuff. Poets, Musicians, Comedians, Magicians and whatever you can think of within legal ",
-      "venue": "Poor Boys",
+      "title": "Comedy Gumbeaux is one of New Orleans longest running comedy shows.",
+      "venue": "The Howlin' Wolf",
       "start": "2026-12-10T18:00:00.000-05:00",
       "end": null,
       "categories": [
         "Comedy"
       ],
-      "moreinfo": "https://www.facebook.com/share/14T5Mey6Nit/",
-      "ticket_url": "https://www.eventbrite.com/e/gumbolaya-the-magic-mic-tickets-1980178041828?aff=ebdsshcopyurl&utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=listing&utm-source=cp",
-      "event_url": "https://calendar.offbeat.com/calendars/all-events/4708616",
-      "description": "Venue: Poor Boys\nStarts: 2026-12-10T18:00:00.000-05:00\nCategories: Comedy\nMore info: https://www.facebook.com/share/14T5Mey6Nit/\nTickets: https://www.eventbrite.com/e/gumbolaya-the-magic-mic-tickets-1980178041828?aff=ebdsshcopyurl&utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=listing&utm-source=cp\n\nThe magic is in the Gumbo. The bar will supply the booze, Flav and Kasia provide you 7 minutes to show us your stuff. Poets, Musicians, Comedians, Magicians and whatever you can think of within legal limits welcome to bring your flavor! Sometimes there's prizes, sometimes there's positive surprises in the mix. There's always fun! It's free, but buy 2 drinks dammit! Pull up, turn up, laugh and savor the flavor of the authentic New Orleans experience! Sign up at 9 start at 9:30.\u00a0See less",
-      "pubDate": "Sat, 14 Mar 2026 11:55:17 -0400"
+      "moreinfo": "",
+      "ticket_url": "www.thehowlinwolf.com",
+      "event_url": "https://calendar.offbeat.com/calendars/all-events/4897921",
+      "description": "Venue: The Howlin' Wolf\nStarts: 2026-12-10T18:00:00.000-05:00\nCategories: Comedy\nTickets: www.thehowlinwolf.com\n\nNow celebrating 16 years at the Howlin Wolf.  It is the Premier comedy show in the city. Comedy Gumbeaux Comedy Gumbeaux is considered a pro/am show. Is divided into three segments. The first segment is called the rising stars where those who are new to comedy or new to Comedy Gumbeaux get to perform their best three minute sets. Then the pros take over this is where season vets, touring comics and some national and even international comedians hit the stage. The third and final segment is for our drop ins. Anyone who may arrive a little late that would like to drop in and do sometime. You don\u2019t wanna miss the fun.",
+      "pubDate": "Thu, 03 Sep 2026 17:36:55 -0400"
     },
     {
       "id": "nola-show-62683",
@@ -1865,6 +1853,15 @@
       "description": "Venue: The Tigermen Den | Starts: 2026-12-10T19:00:00-06:00"
     },
     {
+      "id": "nola-show-63837",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "BMac's",
+      "event_url": "https://nola.show/",
+      "start": "2026-12-10T19:00:00-06:00",
+      "description": "Venue: BMac's | Starts: 2026-12-10T19:00:00-06:00"
+    },
+    {
       "id": "nola-show-63238",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -1890,28 +1887,6 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-10T19:00:00-06:00",
       "description": "Venue: Salon Salon | Starts: 2026-12-10T19:00:00-06:00"
-    },
-    {
-      "id": "offbeat-event-4924045",
-      "source": "offbeat",
-      "title": "Grammy Award-Winning Irvin Mayfield's Music Church\n",
-      "venue": "Blue Nile",
-      "start": "2026-12-10T19:00:00.000-08:00",
-      "end": null,
-      "categories": [
-        "Music - Cajun, Zydeco",
-        "Music - R&B, Funk, Brass Band, MG Indian",
-        "Music - Rock, Pop, Roots, Cover",
-        "Music - Classical",
-        "Music - Jazz & Blues",
-        "Music - Acoustic, Songwriter, Ethnic",
-        "Music - Other"
-      ],
-      "moreinfo": "https://www.bluenilelive.com/",
-      "ticket_url": "https://www.showpass.com/2x-grammy-award-winning-irvin-mayfields-music-church-with-special-guests-9pm-show-3/",
-      "event_url": "https://calendar.offbeat.com/calendars/all-events/4924045",
-      "description": "Venue: Blue Nile\nStarts: 2026-12-10T19:00:00.000-08:00\nCategories: Music - Cajun, Zydeco, Music - R&B, Funk, Brass Band, MG Indian, Music - Rock, Pop, Roots, Cover, Music - Classical, Music - Jazz & Blues, Music - Acoustic, Songwriter, Ethnic, Music - Other\nMore info: https://www.bluenilelive.com/\nTickets: https://www.showpass.com/2x-grammy-award-winning-irvin-mayfields-music-church-with-special-guests-9pm-show-3/\n\nIrvin Mayfield is a Billboard and two-time Grammy Award- winning artist, composer, and producer. His 30+ record discography and published written works keynote three decades of world-tours, recorded performances, and collaborations with distinguished artists such as Stevie Wonder, Bob Weir, Frank Ocean, Aaron Neville, Wynton Marsalis, and Trombone Shorty.\n\nA humanist born, raised, and presently residing in New Orleans, LA, Mayfield espouses a daily practice of constant reimagination in his community. His upcoming recording and live performance projects engage global thought leadership edging on the frontiers of art, media, technology and beauty.\n\n9PM\n\nSpecial Guests announced weekly.\n\nReserved Seating $25",
-      "pubDate": "Tue, 03 Nov 2026 05:23:14 -0800"
     },
     {
       "id": "nola-show-63285",
@@ -2112,6 +2087,28 @@
       "description": "Venue: Saturn Bar | Starts: 2026-12-10T22:00:00-06:00"
     },
     {
+      "id": "offbeat-event-4924045",
+      "source": "offbeat",
+      "title": "Grammy Award-Winning Irvin Mayfield's Music Church\n",
+      "venue": "Blue Nile",
+      "start": "2026-12-10T22:00:00.000-05:00",
+      "end": null,
+      "categories": [
+        "Music - Cajun, Zydeco",
+        "Music - R&B, Funk, Brass Band, MG Indian",
+        "Music - Rock, Pop, Roots, Cover",
+        "Music - Classical",
+        "Music - Jazz & Blues",
+        "Music - Acoustic, Songwriter, Ethnic",
+        "Music - Other"
+      ],
+      "moreinfo": "https://www.bluenilelive.com/",
+      "ticket_url": "https://www.showpass.com/2x-grammy-award-winning-irvin-mayfields-music-church-with-special-guests-9pm-show-3/",
+      "event_url": "https://calendar.offbeat.com/calendars/all-events/4924045",
+      "description": "Venue: Blue Nile\nStarts: 2026-12-10T22:00:00.000-05:00\nCategories: Music - Cajun, Zydeco, Music - R&B, Funk, Brass Band, MG Indian, Music - Rock, Pop, Roots, Cover, Music - Classical, Music - Jazz & Blues, Music - Acoustic, Songwriter, Ethnic, Music - Other\nMore info: https://www.bluenilelive.com/\nTickets: https://www.showpass.com/2x-grammy-award-winning-irvin-mayfields-music-church-with-special-guests-9pm-show-3/\n\nIrvin Mayfield is a Billboard and two-time Grammy Award- winning artist, composer, and producer. His 30+ record discography and published written works keynote three decades of world-tours, recorded performances, and collaborations with distinguished artists such as Stevie Wonder, Bob Weir, Frank Ocean, Aaron Neville, Wynton Marsalis, and Trombone Shorty.\n\nA humanist born, raised, and presently residing in New Orleans, LA, Mayfield espouses a daily practice of constant reimagination in his community. His upcoming recording and live performance projects engage global thought leadership edging on the frontiers of art, media, technology and beauty.\n\n9PM\n\nSpecial Guests announced weekly.\n\nReserved Seating $25",
+      "pubDate": "Tue, 03 Nov 2026 08:23:14 -0500"
+    },
+    {
       "id": "nola-show-58167",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -2128,6 +2125,15 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-10T23:00:00-06:00",
       "description": "Venue: Le Bon Temps Roule | Starts: 2026-12-10T23:00:00-06:00"
+    },
+    {
+      "id": "nola-show-63819",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Poor Boys",
+      "event_url": "https://nola.show/",
+      "start": "2026-12-10T23:00:00-06:00",
+      "description": "Venue: Poor Boys | Starts: 2026-12-10T23:00:00-06:00"
     },
     {
       "id": "nola-show-60957",
@@ -2535,28 +2541,6 @@
       "description": "Venue: Double Dealer | Starts: 2026-12-11T21:00:00-06:00"
     },
     {
-      "id": "offbeat-event-4930482",
-      "source": "offbeat",
-      "title": "Blue Nile presents Kermit Ruffins and the BBQ Swingers",
-      "venue": "Blue Nile",
-      "start": "2026-12-11T21:00:00.000-07:00",
-      "end": null,
-      "categories": [
-        "Music - Cajun, Zydeco",
-        "Music - R&B, Funk, Brass Band, MG Indian",
-        "Music - Rock, Pop, Roots, Cover",
-        "Music - Classical",
-        "Music - Jazz & Blues",
-        "Music - Acoustic, Songwriter, Ethnic",
-        "Music - Other"
-      ],
-      "moreinfo": "https://www.bluenilelive.com/",
-      "ticket_url": "https://www.bluenilelive.com/",
-      "event_url": "https://calendar.offbeat.com/calendars/all-events/4930482",
-      "description": "Venue: Blue Nile\nStarts: 2026-12-11T21:00:00.000-07:00\nCategories: Music - Cajun, Zydeco, Music - R&B, Funk, Brass Band, MG Indian, Music - Rock, Pop, Roots, Cover, Music - Classical, Music - Jazz & Blues, Music - Acoustic, Songwriter, Ethnic, Music - Other\nMore info: https://www.bluenilelive.com/\nTickets: https://www.bluenilelive.com/\n\n\"WE PARTYIN'!\" \n\nAdvance Tickets & Reserved Seating bluenilelive.com\n\nKermit Ruffins needs only two words to hype a New Orleans barroom for one of his weekly shows, and this, his personal slogan, sums up what this Big Easy ambassador is all about.\n\nFrom playing himself in the HBO Series Treme, to barbecuing outside his bar, Kermit\u2019s Treme Mother-inLaw Lounge, to sitting in with Jon Batiste and Stay Human on The Late Show with Stephen Colbert, the trumpeter/vocalist keeps himself busy when he isn\u2019t on stage doing what he does best\u2014entertaining and sharing his love of life with the world. He personifies the laid-back vibe of New Orleans.\n\nAll sales are final and refunds are only allowed in limited circumstances such as canceled events. If your event is canceled, postponed, rescheduled, or moved, we will attempt to contact you to update you on the status of the event, and inform you of any refund, credit, or exchange procedures.\n\nAll shows are for ages 21 and up. Valid ID required upon entry.",
-      "pubDate": "Fri, 20 Nov 2026 10:28:44 -0700"
-    },
-    {
       "id": "nola-show-63554",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -2618,6 +2602,28 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-11T23:00:00-06:00",
       "description": "Venue: Le Bon Temps Roule | Starts: 2026-12-11T23:00:00-06:00"
+    },
+    {
+      "id": "offbeat-event-4930482",
+      "source": "offbeat",
+      "title": "Blue Nile presents Kermit Ruffins and the BBQ Swingers",
+      "venue": "Blue Nile",
+      "start": "2026-12-11T23:00:00.000-05:00",
+      "end": null,
+      "categories": [
+        "Music - Cajun, Zydeco",
+        "Music - R&B, Funk, Brass Band, MG Indian",
+        "Music - Rock, Pop, Roots, Cover",
+        "Music - Classical",
+        "Music - Jazz & Blues",
+        "Music - Acoustic, Songwriter, Ethnic",
+        "Music - Other"
+      ],
+      "moreinfo": "https://www.bluenilelive.com/",
+      "ticket_url": "https://www.bluenilelive.com/",
+      "event_url": "https://calendar.offbeat.com/calendars/all-events/4930482",
+      "description": "Venue: Blue Nile\nStarts: 2026-12-11T23:00:00.000-05:00\nCategories: Music - Cajun, Zydeco, Music - R&B, Funk, Brass Band, MG Indian, Music - Rock, Pop, Roots, Cover, Music - Classical, Music - Jazz & Blues, Music - Acoustic, Songwriter, Ethnic, Music - Other\nMore info: https://www.bluenilelive.com/\nTickets: https://www.bluenilelive.com/\n\n\"WE PARTYIN'!\" \n\nAdvance Tickets & Reserved Seating bluenilelive.com\n\nKermit Ruffins needs only two words to hype a New Orleans barroom for one of his weekly shows, and this, his personal slogan, sums up what this Big Easy ambassador is all about.\n\nFrom playing himself in the HBO Series Treme, to barbecuing outside his bar, Kermit\u2019s Treme Mother-inLaw Lounge, to sitting in with Jon Batiste and Stay Human on The Late Show with Stephen Colbert, the trumpeter/vocalist keeps himself busy when he isn\u2019t on stage doing what he does best\u2014entertaining and sharing his love of life with the world. He personifies the laid-back vibe of New Orleans.\n\nAll sales are final and refunds are only allowed in limited circumstances such as canceled events. If your event is canceled, postponed, rescheduled, or moved, we will attempt to contact you to update you on the status of the event, and inform you of any refund, credit, or exchange procedures.\n\nAll shows are for ages 21 and up. Valid ID required upon entry.",
+      "pubDate": "Fri, 20 Nov 2026 12:28:44 -0500"
     },
     {
       "id": "nola-show-60955",
@@ -2836,26 +2842,13 @@
       "description": "Venue: Apple Barrel | Starts: 2026-12-12T18:00:00-06:00"
     },
     {
-      "id": "offbeat-event-4932286",
-      "source": "offbeat",
-      "title": "New Orleans sons, Norman and Rickey Caesar, are products of a long musical legacy, the undisputed keepers of the uptown funk. They make it do what it do.",
-      "venue": "Blue Nile",
-      "start": "2026-12-12T18:30:00.000-07:00",
-      "end": null,
-      "categories": [
-        "Music - Cajun, Zydeco",
-        "Music - R&B, Funk, Brass Band, MG Indian",
-        "Music - Rock, Pop, Roots, Cover",
-        "Music - Classical",
-        "Music - Jazz & Blues",
-        "Music - Acoustic, Songwriter, Ethnic",
-        "Music - Other"
-      ],
-      "moreinfo": "https://www.bluenilelive.com/",
-      "ticket_url": "",
-      "event_url": "https://calendar.offbeat.com/calendars/all-events/4932286",
-      "description": "Venue: Blue Nile\nStarts: 2026-12-12T18:30:00.000-07:00\nCategories: Music - Cajun, Zydeco, Music - R&B, Funk, Brass Band, MG Indian, Music - Rock, Pop, Roots, Cover, Music - Classical, Music - Jazz & Blues, Music - Acoustic, Songwriter, Ethnic, Music - Other\nMore info: https://www.bluenilelive.com/\n\nAGES 21+   FREE ADMISSION WITH VALID I.D.\u00a0& DRINK PURCHASES.\n\nDOORS 7PM.",
-      "pubDate": "Sat, 28 Nov 2026 13:51:31 -0700"
+      "id": "nola-show-63838",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "BMac's",
+      "event_url": "https://nola.show/",
+      "start": "2026-12-12T18:00:00-06:00",
+      "description": "Venue: BMac's | Starts: 2026-12-12T18:00:00-06:00"
     },
     {
       "id": "nola-show-62442",
@@ -3002,6 +2995,28 @@
       "description": "Venue: May Baily's Place @ Dauphine Orleans Hotel | Starts: 2026-12-12T20:30:00-06:00"
     },
     {
+      "id": "offbeat-event-4932286",
+      "source": "offbeat",
+      "title": "New Orleans sons, Norman and Rickey Caesar, are products of a long musical legacy, the undisputed keepers of the uptown funk. They make it do what it do.",
+      "venue": "Blue Nile",
+      "start": "2026-12-12T20:30:00.000-05:00",
+      "end": null,
+      "categories": [
+        "Music - Cajun, Zydeco",
+        "Music - R&B, Funk, Brass Band, MG Indian",
+        "Music - Rock, Pop, Roots, Cover",
+        "Music - Classical",
+        "Music - Jazz & Blues",
+        "Music - Acoustic, Songwriter, Ethnic",
+        "Music - Other"
+      ],
+      "moreinfo": "https://www.bluenilelive.com/",
+      "ticket_url": "",
+      "event_url": "https://calendar.offbeat.com/calendars/all-events/4932286",
+      "description": "Venue: Blue Nile\nStarts: 2026-12-12T20:30:00.000-05:00\nCategories: Music - Cajun, Zydeco, Music - R&B, Funk, Brass Band, MG Indian, Music - Rock, Pop, Roots, Cover, Music - Classical, Music - Jazz & Blues, Music - Acoustic, Songwriter, Ethnic, Music - Other\nMore info: https://www.bluenilelive.com/\n\nAGES 21+   FREE ADMISSION WITH VALID I.D.\u00a0& DRINK PURCHASES.\n\nDOORS 7PM.",
+      "pubDate": "Sat, 28 Nov 2026 15:51:31 -0500"
+    },
+    {
       "id": "nola-show-63291",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -3101,28 +3116,6 @@
       "description": "Venue: Three Maries Jazz Club @ Omni Royal Orleans | Starts: 2026-12-12T21:00:00-06:00"
     },
     {
-      "id": "offbeat-event-4932310",
-      "source": "offbeat",
-      "title": "AFROBEATS ON FRENCHMEN\n",
-      "venue": "Blue Nile",
-      "start": "2026-12-12T21:00:00.000-07:00",
-      "end": null,
-      "categories": [
-        "Music - Cajun, Zydeco",
-        "Music - R&B, Funk, Brass Band, MG Indian",
-        "Music - Rock, Pop, Roots, Cover",
-        "Music - Classical",
-        "Music - Jazz & Blues",
-        "Music - Acoustic, Songwriter, Ethnic",
-        "Music - Other"
-      ],
-      "moreinfo": "https://www.bluenilelive.com/",
-      "ticket_url": "",
-      "event_url": "https://calendar.offbeat.com/calendars/all-events/4932310",
-      "description": "Venue: Blue Nile\nStarts: 2026-12-12T21:00:00.000-07:00\nCategories: Music - Cajun, Zydeco, Music - R&B, Funk, Brass Band, MG Indian, Music - Rock, Pop, Roots, Cover, Music - Classical, Music - Jazz & Blues, Music - Acoustic, Songwriter, Ethnic, Music - Other\nMore info: https://www.bluenilelive.com/\n\nBlue Nile presents Afrobeat NOLA with DJ Ojay & Kodjo the Mojo\n\nAGES 21+. FREE ADMISSION WITH VALID I.D. & Drink Purchases.",
-      "pubDate": "Sat, 28 Nov 2026 13:58:11 -0700"
-    },
-    {
       "id": "nola-show-58499",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -3139,6 +3132,15 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-12T22:00:00-06:00",
       "description": "Venue: The Rabbit Hole | Starts: 2026-12-12T22:00:00-06:00"
+    },
+    {
+      "id": "nola-show-63820",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Poor Boys",
+      "event_url": "https://nola.show/",
+      "start": "2026-12-12T22:00:00-06:00",
+      "description": "Venue: Poor Boys | Starts: 2026-12-12T22:00:00-06:00"
     },
     {
       "id": "nola-show-62351",
@@ -3175,6 +3177,28 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-12T22:00:00-06:00",
       "description": "Venue: Hide/Seek | Starts: 2026-12-12T22:00:00-06:00"
+    },
+    {
+      "id": "offbeat-event-4932310",
+      "source": "offbeat",
+      "title": "AFROBEATS ON FRENCHMEN\n",
+      "venue": "Blue Nile",
+      "start": "2026-12-12T22:00:00.000-06:00",
+      "end": null,
+      "categories": [
+        "Music - Cajun, Zydeco",
+        "Music - R&B, Funk, Brass Band, MG Indian",
+        "Music - Rock, Pop, Roots, Cover",
+        "Music - Classical",
+        "Music - Jazz & Blues",
+        "Music - Acoustic, Songwriter, Ethnic",
+        "Music - Other"
+      ],
+      "moreinfo": "https://www.bluenilelive.com/",
+      "ticket_url": "",
+      "event_url": "https://calendar.offbeat.com/calendars/all-events/4932310",
+      "description": "Venue: Blue Nile\nStarts: 2026-12-12T22:00:00.000-06:00\nCategories: Music - Cajun, Zydeco, Music - R&B, Funk, Brass Band, MG Indian, Music - Rock, Pop, Roots, Cover, Music - Classical, Music - Jazz & Blues, Music - Acoustic, Songwriter, Ethnic, Music - Other\nMore info: https://www.bluenilelive.com/\n\nBlue Nile presents Afrobeat NOLA with DJ Ojay & Kodjo the Mojo\n\nAGES 21+. FREE ADMISSION WITH VALID I.D. & Drink Purchases.",
+      "pubDate": "Sat, 28 Nov 2026 14:58:11 -0600"
     },
     {
       "id": "nola-show-63807",
@@ -3820,6 +3844,15 @@
       "description": "Venue: Dos Jefes | Starts: 2026-12-14T20:30:00-06:00"
     },
     {
+      "id": "nola-show-63816",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "St Roch Tavern",
+      "event_url": "https://nola.show/",
+      "start": "2026-12-14T21:00:00-06:00",
+      "description": "Venue: St Roch Tavern | Starts: 2026-12-14T21:00:00-06:00"
+    },
+    {
       "id": "nola-show-57060",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -4189,20 +4222,6 @@
       "description": "Venue: Preservation Hall | Starts: 2026-12-16T17:00:00-06:00"
     },
     {
-      "id": "offbeat-event-4544323",
-      "source": "offbeat",
-      "title": "Bingo like you've never played before! Full of bad jokes, Strip Tease, AND prizes Lefty Lucy\u2019s Burlesque Bingo is a whirlwind of wholesome good times blended with the cheeky sass of Burlesque!",
-      "venue": "The AllWays Lounge & Cabaret",
-      "start": "2026-12-16T17:30:00.000-07:00",
-      "end": null,
-      "categories": [],
-      "moreinfo": "burlesquebingonola.eventbrite.com",
-      "ticket_url": "www.burlesquebingonola.eventbrite.com",
-      "event_url": "https://calendar.offbeat.com/calendars/all-events/4544323",
-      "description": "Venue: The AllWays Lounge & Cabaret\nStarts: 2026-12-16T17:30:00.000-07:00\nMore info: burlesquebingonola.eventbrite.com\nTickets: www.burlesquebingonola.eventbrite.com\n\nLEFTY LUCY\u2019S BURLESQUE BINGO features 3 rounds of Bingo with PRIZES EVERY ROUND \u2014 including a New Orleans Gift Set with a free shot, PLUS Lefty Lucy dances to a song the winner selects!\n\nGRAND FINALE PRIZE from GLAM JAM plus gifts from local pop-ups!\n\nBut wait\u2014there's more! \n\n#EATLOCAL with a New Orleans/Korean Fusion pop-up from NOLA SNACK BAE offering delicious and unique dishes while you play!\n\nThis ain\u2019t your Grandma\u2019s Bingo \u2014\n\nbut Grandma will love it!",
-      "pubDate": "Mon, 11 May 2026 15:37:22 -0600"
-    },
-    {
       "id": "nola-show-60622",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -4273,6 +4292,20 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-16T18:30:00-06:00",
       "description": "Venue: Allways Lounge & Cabaret | Starts: 2026-12-16T18:30:00-06:00"
+    },
+    {
+      "id": "offbeat-event-4544323",
+      "source": "offbeat",
+      "title": "Bingo like you've never played before! Full of bad jokes, Strip Tease, AND prizes Lefty Lucy\u2019s Burlesque Bingo is a whirlwind of wholesome good times blended with the cheeky sass of Burlesque!",
+      "venue": "The AllWays Lounge & Cabaret",
+      "start": "2026-12-16T18:30:00.000-06:00",
+      "end": null,
+      "categories": [],
+      "moreinfo": "burlesquebingonola.eventbrite.com",
+      "ticket_url": "www.burlesquebingonola.eventbrite.com",
+      "event_url": "https://calendar.offbeat.com/calendars/all-events/4544323",
+      "description": "Venue: The AllWays Lounge & Cabaret\nStarts: 2026-12-16T18:30:00.000-06:00\nMore info: burlesquebingonola.eventbrite.com\nTickets: www.burlesquebingonola.eventbrite.com\n\nLEFTY LUCY\u2019S BURLESQUE BINGO features 3 rounds of Bingo with PRIZES EVERY ROUND \u2014 including a New Orleans Gift Set with a free shot, PLUS Lefty Lucy dances to a song the winner selects!\n\nGRAND FINALE PRIZE from GLAM JAM plus gifts from local pop-ups!\n\nBut wait\u2014there's more! \n\n#EATLOCAL with a New Orleans/Korean Fusion pop-up from NOLA SNACK BAE offering delicious and unique dishes while you play!\n\nThis ain\u2019t your Grandma\u2019s Bingo \u2014\n\nbut Grandma will love it!",
+      "pubDate": "Mon, 11 May 2026 16:37:22 -0500"
     },
     {
       "id": "nola-show-63407",
@@ -4402,28 +4435,6 @@
       "pubDate": "Mon, 09 Nov 2026 09:05:14 -0600"
     },
     {
-      "id": "offbeat-event-4932255",
-      "source": "offbeat",
-      "title": "Blue Nile presents Kota Dosa\n\n",
-      "venue": "Blue Nile",
-      "start": "2026-12-16T20:00:00.000-07:00",
-      "end": null,
-      "categories": [
-        "Music - Cajun, Zydeco",
-        "Music - R&B, Funk, Brass Band, MG Indian",
-        "Music - Rock, Pop, Roots, Cover",
-        "Music - Classical",
-        "Music - Jazz & Blues",
-        "Music - Acoustic, Songwriter, Ethnic",
-        "Music - Other"
-      ],
-      "moreinfo": "https://www.bluenilelive.com/",
-      "ticket_url": "",
-      "event_url": "https://calendar.offbeat.com/calendars/all-events/4932255",
-      "description": "Venue: Blue Nile\nStarts: 2026-12-16T20:00:00.000-07:00\nCategories: Music - Cajun, Zydeco, Music - R&B, Funk, Brass Band, MG Indian, Music - Rock, Pop, Roots, Cover, Music - Classical, Music - Jazz & Blues, Music - Acoustic, Songwriter, Ethnic, Music - Other\nMore info: https://www.bluenilelive.com/\n\nKota Dosa is a creative music collective known for blending blues, funk, psychedelic rock, and jazz, with roots in New York, New Orleans, and Oregon. Led by brothers Jesse Jake and Cody Luke, the band features powerful vocals, guitar solos, and a notable horn section. They perform original music alongside influential covers and are recognized for their high-energy, genre-bending live shows.\u00a0\u00a0\n\nAGES 21+. FREE ADMISSION WITH VALID I.D.",
-      "pubDate": "Sat, 28 Nov 2026 13:34:46 -0700"
-    },
-    {
       "id": "nola-show-62094",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -4485,6 +4496,28 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-16T21:00:00-06:00",
       "description": "Venue: Double Dealer | Starts: 2026-12-16T21:00:00-06:00"
+    },
+    {
+      "id": "offbeat-event-4932255",
+      "source": "offbeat",
+      "title": "Blue Nile presents Kota Dosa\n\n",
+      "venue": "Blue Nile",
+      "start": "2026-12-16T21:00:00.000-06:00",
+      "end": null,
+      "categories": [
+        "Music - Cajun, Zydeco",
+        "Music - R&B, Funk, Brass Band, MG Indian",
+        "Music - Rock, Pop, Roots, Cover",
+        "Music - Classical",
+        "Music - Jazz & Blues",
+        "Music - Acoustic, Songwriter, Ethnic",
+        "Music - Other"
+      ],
+      "moreinfo": "https://www.bluenilelive.com/",
+      "ticket_url": "",
+      "event_url": "https://calendar.offbeat.com/calendars/all-events/4932255",
+      "description": "Venue: Blue Nile\nStarts: 2026-12-16T21:00:00.000-06:00\nCategories: Music - Cajun, Zydeco, Music - R&B, Funk, Brass Band, MG Indian, Music - Rock, Pop, Roots, Cover, Music - Classical, Music - Jazz & Blues, Music - Acoustic, Songwriter, Ethnic, Music - Other\nMore info: https://www.bluenilelive.com/\n\nKota Dosa is a creative music collective known for blending blues, funk, psychedelic rock, and jazz, with roots in New York, New Orleans, and Oregon. Led by brothers Jesse Jake and Cody Luke, the band features powerful vocals, guitar solos, and a notable horn section. They perform original music alongside influential covers and are recognized for their high-energy, genre-bending live shows.\u00a0\u00a0\n\nAGES 21+. FREE ADMISSION WITH VALID I.D.",
+      "pubDate": "Sat, 28 Nov 2026 14:34:46 -0600"
     },
     {
       "id": "nola-show-63751",
@@ -4557,22 +4590,6 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-17T16:00:00-06:00",
       "description": "Venue: Bourbon O Bar | Starts: 2026-12-17T16:00:00-06:00"
-    },
-    {
-      "id": "offbeat-event-4897905",
-      "source": "offbeat",
-      "title": "Comedy Gumbeaux is one of New Orleans longest running comedy shows.",
-      "venue": "The Howlin' Wolf",
-      "start": "2026-12-17T16:00:00.000-07:00",
-      "end": null,
-      "categories": [
-        "Comedy"
-      ],
-      "moreinfo": "",
-      "ticket_url": "www.thehowlinwolf.com",
-      "event_url": "https://calendar.offbeat.com/calendars/all-events/4897905",
-      "description": "Venue: The Howlin' Wolf\nStarts: 2026-12-17T16:00:00.000-07:00\nCategories: Comedy\nTickets: www.thehowlinwolf.com\n\nNow celebrating 16 years at the Howlin Wolf.  It is the Premier comedy show in the city. Comedy Gumbeaux Comedy Gumbeaux is considered a pro/am show. Is divided into three segments. The first segment is called the rising stars where those who are new to comedy or new to Comedy Gumbeaux get to perform their best three minute sets. Then the pros take over this is where season vets, touring comics and some national and even international comedians hit the stage. The third and final segment is for our drop ins. Anyone who may arrive a little late that would like to drop in and do sometime. You don\u2019t wanna miss the fun.",
-      "pubDate": "Thu, 03 Sep 2026 15:36:47 -0600"
     },
     {
       "id": "nola-show-61920",
@@ -4652,6 +4669,22 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-17T18:00:00-06:00",
       "description": "Venue: Paulie's | Starts: 2026-12-17T18:00:00-06:00"
+    },
+    {
+      "id": "offbeat-event-4897905",
+      "source": "offbeat",
+      "title": "Comedy Gumbeaux is one of New Orleans longest running comedy shows.",
+      "venue": "The Howlin' Wolf",
+      "start": "2026-12-17T18:00:00.000-05:00",
+      "end": null,
+      "categories": [
+        "Comedy"
+      ],
+      "moreinfo": "",
+      "ticket_url": "www.thehowlinwolf.com",
+      "event_url": "https://calendar.offbeat.com/calendars/all-events/4897905",
+      "description": "Venue: The Howlin' Wolf\nStarts: 2026-12-17T18:00:00.000-05:00\nCategories: Comedy\nTickets: www.thehowlinwolf.com\n\nNow celebrating 16 years at the Howlin Wolf.  It is the Premier comedy show in the city. Comedy Gumbeaux Comedy Gumbeaux is considered a pro/am show. Is divided into three segments. The first segment is called the rising stars where those who are new to comedy or new to Comedy Gumbeaux get to perform their best three minute sets. Then the pros take over this is where season vets, touring comics and some national and even international comedians hit the stage. The third and final segment is for our drop ins. Anyone who may arrive a little late that would like to drop in and do sometime. You don\u2019t wanna miss the fun.",
+      "pubDate": "Thu, 03 Sep 2026 17:36:47 -0400"
     },
     {
       "id": "nola-show-62684",
@@ -5342,25 +5375,6 @@
       "description": "Venue: Brutto Americano | Starts: 2026-12-18T20:00:00-06:00"
     },
     {
-      "id": "offbeat-event-4708620",
-      "source": "offbeat",
-      "title": "A monthly spectacle featuring the biggest and best from New Orleans' finest entertainers and special guests from around the world including circus acts, Burlesque Dancers, Magic, and sideshow stunts!",
-      "venue": "The AllWays Lounge & Cabaret",
-      "start": "2026-12-18T20:00:00.000-06:00",
-      "end": "2026-12-18T21:30:00.000-06:00",
-      "categories": [
-        "New Orleans & Louisiana Culture",
-        "Arts: Museums, Galleries, Film, Books",
-        "Theater, Stage & Dance",
-        "Events - Miscellaneous"
-      ],
-      "moreinfo": "bigdamnshow.eventbrite.com",
-      "ticket_url": "bigdamnshow.eventbrite.com",
-      "event_url": "https://calendar.offbeat.com/calendars/all-events/4708620",
-      "description": "Venue: The AllWays Lounge & Cabaret\nStarts: 2026-12-18T20:00:00.000-06:00\nEnds: 2026-12-18T21:30:00.000-06:00\nCategories: New Orleans & Louisiana Culture, Arts: Museums, Galleries, Film, Books, Theater, Stage & Dance, Events - Miscellaneous\nMore info: bigdamnshow.eventbrite.com\nTickets: bigdamnshow.eventbrite.com\n\nThe Big Damn Show began as a One Night Only event that, by popular demand, is now a monthly revue show.  The show is hosted and produced by JuJu and Odd Corey, a magic and sideshow duo specializing in hilariously strange and bizarre magic and dangerous stunts like fire eating and sword swallowing.  Every month features multiple special guests ranging from knife throwers to burlesque dancers and drag performers.",
-      "pubDate": "Fri, 08 May 2026 12:51:12 -0500"
-    },
-    {
       "id": "nola-show-61759",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -5451,29 +5465,26 @@
       "description": "Venue: Club Switch | Starts: 2026-12-18T21:00:00-06:00"
     },
     {
-      "id": "offbeat-event-4932300",
+      "id": "offbeat-event-4708620",
       "source": "offbeat",
-      "title": "Blue Nile presents The Next Level Band \n\n",
-      "venue": "Blue Nile",
-      "start": "2026-12-18T21:00:00.000-07:00",
-      "end": null,
+      "title": "A monthly spectacle featuring the biggest and best from New Orleans' finest entertainers and special guests from around the world including circus acts, Burlesque Dancers, Magic, and sideshow stunts!",
+      "venue": "The AllWays Lounge & Cabaret",
+      "start": "2026-12-18T21:00:00.000-05:00",
+      "end": "2026-12-18T22:30:00.000-05:00",
       "categories": [
-        "Music - Cajun, Zydeco",
-        "Music - R&B, Funk, Brass Band, MG Indian",
-        "Music - Rock, Pop, Roots, Cover",
-        "Music - Classical",
-        "Music - Jazz & Blues",
-        "Music - Acoustic, Songwriter, Ethnic",
-        "Music - Other"
+        "New Orleans & Louisiana Culture",
+        "Arts: Museums, Galleries, Film, Books",
+        "Theater, Stage & Dance",
+        "Events - Miscellaneous"
       ],
-      "moreinfo": "https://www.bluenilelive.com",
-      "ticket_url": "",
-      "event_url": "https://calendar.offbeat.com/calendars/all-events/4932300",
-      "description": "Venue: Blue Nile\nStarts: 2026-12-18T21:00:00.000-07:00\nCategories: Music - Cajun, Zydeco, Music - R&B, Funk, Brass Band, MG Indian, Music - Rock, Pop, Roots, Cover, Music - Classical, Music - Jazz & Blues, Music - Acoustic, Songwriter, Ethnic, Music - Other\nMore info: https://www.bluenilelive.com\n\nBADDEST BAND in NOLA!\n\nAges 21+. FREE ADMISSION with Valid I.D.",
-      "pubDate": "Sat, 28 Nov 2026 13:56:45 -0700"
+      "moreinfo": "bigdamnshow.eventbrite.com",
+      "ticket_url": "bigdamnshow.eventbrite.com",
+      "event_url": "https://calendar.offbeat.com/calendars/all-events/4708620",
+      "description": "Venue: The AllWays Lounge & Cabaret\nStarts: 2026-12-18T21:00:00.000-05:00\nEnds: 2026-12-18T22:30:00.000-05:00\nCategories: New Orleans & Louisiana Culture, Arts: Museums, Galleries, Film, Books, Theater, Stage & Dance, Events - Miscellaneous\nMore info: bigdamnshow.eventbrite.com\nTickets: bigdamnshow.eventbrite.com\n\nThe Big Damn Show began as a One Night Only event that, by popular demand, is now a monthly revue show.  The show is hosted and produced by JuJu and Odd Corey, a magic and sideshow duo specializing in hilariously strange and bizarre magic and dangerous stunts like fire eating and sword swallowing.  Every month features multiple special guests ranging from knife throwers to burlesque dancers and drag performers.",
+      "pubDate": "Fri, 08 May 2026 13:51:12 -0400"
     },
     {
-      "id": "nola-show-62767",
+      "id": "nola-show-61767",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
       "venue": "Blue Nile",
@@ -5525,6 +5536,28 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-18T22:00:00-06:00",
       "description": "Venue: Fish Pot Studios | Starts: 2026-12-18T22:00:00-06:00"
+    },
+    {
+      "id": "offbeat-event-4932300",
+      "source": "offbeat",
+      "title": "Blue Nile presents The Next Level Band \n\n",
+      "venue": "Blue Nile",
+      "start": "2026-12-18T22:00:00.000-06:00",
+      "end": null,
+      "categories": [
+        "Music - Cajun, Zydeco",
+        "Music - R&B, Funk, Brass Band, MG Indian",
+        "Music - Rock, Pop, Roots, Cover",
+        "Music - Classical",
+        "Music - Jazz & Blues",
+        "Music - Acoustic, Songwriter, Ethnic",
+        "Music - Other"
+      ],
+      "moreinfo": "https://www.bluenilelive.com",
+      "ticket_url": "",
+      "event_url": "https://calendar.offbeat.com/calendars/all-events/4932300",
+      "description": "Venue: Blue Nile\nStarts: 2026-12-18T22:00:00.000-06:00\nCategories: Music - Cajun, Zydeco, Music - R&B, Funk, Brass Band, MG Indian, Music - Rock, Pop, Roots, Cover, Music - Classical, Music - Jazz & Blues, Music - Acoustic, Songwriter, Ethnic, Music - Other\nMore info: https://www.bluenilelive.com\n\nBADDEST BAND in NOLA!\n\nAges 21+. FREE ADMISSION with Valid I.D.",
+      "pubDate": "Sat, 28 Nov 2026 14:56:45 -0600"
     },
     {
       "id": "nola-show-63650",
@@ -6555,7 +6588,7 @@
       "description": "Venue: New Orleans Jazz Museum | Starts: 2026-12-21T18:00:00-06:00"
     },
     {
-      "id": "nola-show-62957",
+      "id": "nola-show-62956",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
       "venue": "Apple Barrel",
@@ -6715,6 +6748,15 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-21T21:00:00-06:00",
       "description": "Venue: BJ's Lounge | Starts: 2026-12-21T21:00:00-06:00"
+    },
+    {
+      "id": "nola-show-63817",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "St Roch Tavern",
+      "event_url": "https://nola.show/",
+      "start": "2026-12-21T21:00:00-06:00",
+      "description": "Venue: St Roch Tavern | Starts: 2026-12-21T21:00:00-06:00"
     },
     {
       "id": "nola-show-57453",
@@ -7293,22 +7335,6 @@
       "description": "Venue: Allways Lounge & Cabaret | Starts: 2026-12-24T15:30:00-06:00"
     },
     {
-      "id": "offbeat-event-4708621",
-      "source": "offbeat",
-      "title": "The magic is in the Gumbo. The bar will supply the booze, Flav and Kasia provide you 7 minutes to show us your stuff. Poets, Musicians, Comedians, Magicians and whatever you can think of within legal ",
-      "venue": "Poor Boys",
-      "start": "2026-12-24T16:00:00.000-07:00",
-      "end": null,
-      "categories": [
-        "Comedy"
-      ],
-      "moreinfo": "https://www.facebook.com/share/14T5Mey6Nit/",
-      "ticket_url": "https://www.eventbrite.com/e/gumbolaya-the-magic-mic-tickets-1980178041828?aff=ebdsshcopyurl&utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=listing&utm-source=cp",
-      "event_url": "https://calendar.offbeat.com/calendars/all-events/4708621",
-      "description": "Venue: Poor Boys\nStarts: 2026-12-24T16:00:00.000-07:00\nCategories: Comedy\nMore info: https://www.facebook.com/share/14T5Mey6Nit/\nTickets: https://www.eventbrite.com/e/gumbolaya-the-magic-mic-tickets-1980178041828?aff=ebdsshcopyurl&utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=listing&utm-source=cp\n\nThe magic is in the Gumbo. The bar will supply the booze, Flav and Kasia provide you 7 minutes to show us your stuff. Poets, Musicians, Comedians, Magicians and whatever you can think of within legal limits welcome to bring your flavor! Sometimes there's prizes, sometimes there's positive surprises in the mix. There's always fun! It's free, but buy 2 drinks dammit! Pull up, turn up, laugh and savor the flavor of the authentic New Orleans experience! Sign up at 9 start at 9:30.\u00a0See less",
-      "pubDate": "Sat, 14 Mar 2026 09:55:17 -0600"
-    },
-    {
       "id": "nola-show-63708",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -7316,6 +7342,22 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-24T17:00:00-06:00",
       "description": "Venue: 30/90 | Starts: 2026-12-24T17:00:00-06:00"
+    },
+    {
+      "id": "offbeat-event-4708621",
+      "source": "offbeat",
+      "title": "The magic is in the Gumbo. The bar will supply the booze, Flav and Kasia provide you 7 minutes to show us your stuff. Poets, Musicians, Comedians, Magicians and whatever you can think of within legal ",
+      "venue": "Poor Boys",
+      "start": "2026-12-24T17:00:00.000-06:00",
+      "end": null,
+      "categories": [
+        "Comedy"
+      ],
+      "moreinfo": "https://www.facebook.com/share/14T5Mey6Nit/",
+      "ticket_url": "https://www.eventbrite.com/e/gumbolaya-the-magic-mic-tickets-1980178041828?aff=ebdsshcopyurl&utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=listing&utm-source=cp",
+      "event_url": "https://calendar.offbeat.com/calendars/all-events/4708621",
+      "description": "Venue: Poor Boys\nStarts: 2026-12-24T17:00:00.000-06:00\nCategories: Comedy\nMore info: https://www.facebook.com/share/14T5Mey6Nit/\nTickets: https://www.eventbrite.com/e/gumbolaya-the-magic-mic-tickets-1980178041828?aff=ebdsshcopyurl&utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=listing&utm-source=cp\n\nThe magic is in the Gumbo. The bar will supply the booze, Flav and Kasia provide you 7 minutes to show us your stuff. Poets, Musicians, Comedians, Magicians and whatever you can think of within legal limits welcome to bring your flavor! Sometimes there's prizes, sometimes there's positive surprises in the mix. There's always fun! It's free, but buy 2 drinks dammit! Pull up, turn up, laugh and savor the flavor of the authentic New Orleans experience! Sign up at 9 start at 9:30.\u00a0See less",
+      "pubDate": "Sat, 14 Mar 2026 10:55:17 -0500"
     },
     {
       "id": "nola-show-63457",
@@ -7754,6 +7796,28 @@
       "description": "Venue: Three Maries Jazz Club @ Omni Royal Orleans | Starts: 2026-12-26T18:00:00-06:00"
     },
     {
+      "id": "offbeat-event-4932318",
+      "source": "offbeat",
+      "title": "AFROBEATS ON FRENCHMEN\n",
+      "venue": "Blue Nile",
+      "start": "2026-12-26T18:00:00.000-10:00",
+      "end": null,
+      "categories": [
+        "Music - Cajun, Zydeco",
+        "Music - R&B, Funk, Brass Band, MG Indian",
+        "Music - Rock, Pop, Roots, Cover",
+        "Music - Classical",
+        "Music - Jazz & Blues",
+        "Music - Acoustic, Songwriter, Ethnic",
+        "Music - Other"
+      ],
+      "moreinfo": "https://www.bluenilelive.com/",
+      "ticket_url": "",
+      "event_url": "https://calendar.offbeat.com/calendars/all-events/4932318",
+      "description": "Venue: Blue Nile\nStarts: 2026-12-26T18:00:00.000-10:00\nCategories: Music - Cajun, Zydeco, Music - R&B, Funk, Brass Band, MG Indian, Music - Rock, Pop, Roots, Cover, Music - Classical, Music - Jazz & Blues, Music - Acoustic, Songwriter, Ethnic, Music - Other\nMore info: https://www.bluenilelive.com/\n\nBlue Nile presents Afrobeat NOLA with DJ Ojay & Kodjo the Mojo\n\nAGES 21+. FREE ADMISSION WITH VALID I.D. & Drink Purchases.",
+      "pubDate": "Sat, 28 Nov 2026 10:58:12 -1000"
+    },
+    {
       "id": "nola-show-53552",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -7788,28 +7852,6 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-26T19:30:00-06:00",
       "description": "Venue: Three Muses | Starts: 2026-12-26T19:30:00-06:00"
-    },
-    {
-      "id": "offbeat-event-4932289",
-      "source": "offbeat",
-      "title": "New Orleans sons, Norman and Rickey Caesar, are products of a long musical legacy, the undisputed keepers of the uptown funk. They make it do what it do.",
-      "venue": "Blue Nile",
-      "start": "2026-12-26T19:30:00.000-06:00",
-      "end": null,
-      "categories": [
-        "Music - Cajun, Zydeco",
-        "Music - R&B, Funk, Brass Band, MG Indian",
-        "Music - Rock, Pop, Roots, Cover",
-        "Music - Classical",
-        "Music - Jazz & Blues",
-        "Music - Acoustic, Songwriter, Ethnic",
-        "Music - Other"
-      ],
-      "moreinfo": "https://www.bluenilelive.com/",
-      "ticket_url": "",
-      "event_url": "https://calendar.offbeat.com/calendars/all-events/4932289",
-      "description": "Venue: Blue Nile\nStarts: 2026-12-26T19:30:00.000-06:00\nCategories: Music - Cajun, Zydeco, Music - R&B, Funk, Brass Band, MG Indian, Music - Rock, Pop, Roots, Cover, Music - Classical, Music - Jazz & Blues, Music - Acoustic, Songwriter, Ethnic, Music - Other\nMore info: https://www.bluenilelive.com/\n\nAGES 21+   FREE ADMISSION WITH VALID I.D.\u00a0& DRINK PURCHASES.\n\nDOORS 7PM.",
-      "pubDate": "Sat, 28 Nov 2026 14:51:31 -0600"
     },
     {
       "id": "nola-show-62985",
@@ -7893,6 +7935,28 @@
       "description": "Venue: May Baily's Place @ Dauphine Orleans Hotel | Starts: 2026-12-26T20:30:00-06:00"
     },
     {
+      "id": "offbeat-event-4932289",
+      "source": "offbeat",
+      "title": "New Orleans sons, Norman and Rickey Caesar, are products of a long musical legacy, the undisputed keepers of the uptown funk. They make it do what it do.",
+      "venue": "Blue Nile",
+      "start": "2026-12-26T20:30:00.000-05:00",
+      "end": null,
+      "categories": [
+        "Music - Cajun, Zydeco",
+        "Music - R&B, Funk, Brass Band, MG Indian",
+        "Music - Rock, Pop, Roots, Cover",
+        "Music - Classical",
+        "Music - Jazz & Blues",
+        "Music - Acoustic, Songwriter, Ethnic",
+        "Music - Other"
+      ],
+      "moreinfo": "https://www.bluenilelive.com/",
+      "ticket_url": "",
+      "event_url": "https://calendar.offbeat.com/calendars/all-events/4932289",
+      "description": "Venue: Blue Nile\nStarts: 2026-12-26T20:30:00.000-05:00\nCategories: Music - Cajun, Zydeco, Music - R&B, Funk, Brass Band, MG Indian, Music - Rock, Pop, Roots, Cover, Music - Classical, Music - Jazz & Blues, Music - Acoustic, Songwriter, Ethnic, Music - Other\nMore info: https://www.bluenilelive.com/\n\nAGES 21+   FREE ADMISSION WITH VALID I.D.\u00a0& DRINK PURCHASES.\n\nDOORS 7PM.",
+      "pubDate": "Sat, 28 Nov 2026 15:51:31 -0500"
+    },
+    {
       "id": "nola-show-61821",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -7938,28 +8002,6 @@
       "description": "Venue: Double Dealer | Starts: 2026-12-26T21:00:00-06:00"
     },
     {
-      "id": "offbeat-event-4932318",
-      "source": "offbeat",
-      "title": "AFROBEATS ON FRENCHMEN\n",
-      "venue": "Blue Nile",
-      "start": "2026-12-26T21:00:00.000-07:00",
-      "end": null,
-      "categories": [
-        "Music - Cajun, Zydeco",
-        "Music - R&B, Funk, Brass Band, MG Indian",
-        "Music - Rock, Pop, Roots, Cover",
-        "Music - Classical",
-        "Music - Jazz & Blues",
-        "Music - Acoustic, Songwriter, Ethnic",
-        "Music - Other"
-      ],
-      "moreinfo": "https://www.bluenilelive.com/",
-      "ticket_url": "",
-      "event_url": "https://calendar.offbeat.com/calendars/all-events/4932318",
-      "description": "Venue: Blue Nile\nStarts: 2026-12-26T21:00:00.000-07:00\nCategories: Music - Cajun, Zydeco, Music - R&B, Funk, Brass Band, MG Indian, Music - Rock, Pop, Roots, Cover, Music - Classical, Music - Jazz & Blues, Music - Acoustic, Songwriter, Ethnic, Music - Other\nMore info: https://www.bluenilelive.com/\n\nBlue Nile presents Afrobeat NOLA with DJ Ojay & Kodjo the Mojo\n\nAGES 21+. FREE ADMISSION WITH VALID I.D. & Drink Purchases.",
-      "pubDate": "Sat, 28 Nov 2026 13:58:12 -0700"
-    },
-    {
       "id": "nola-show-63030",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -7967,6 +8009,15 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-26T22:00:00-06:00",
       "description": "Venue: The Rabbit Hole | Starts: 2026-12-26T22:00:00-06:00"
+    },
+    {
+      "id": "nola-show-63821",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Poor Boys",
+      "event_url": "https://nola.show/",
+      "start": "2026-12-26T22:00:00-06:00",
+      "description": "Venue: Poor Boys | Starts: 2026-12-26T22:00:00-06:00"
     },
     {
       "id": "nola-show-57882",
@@ -8131,6 +8182,28 @@
       "description": "Venue: Cafe Istanbul | Starts: 2026-12-27T19:00:00-06:00"
     },
     {
+      "id": "offbeat-event-4932051",
+      "source": "offbeat",
+      "title": "New Orleans Funk/Hip-Hop Stage Brass Band",
+      "venue": "Blue Nile",
+      "start": "2026-12-27T19:00:00.000-08:00",
+      "end": null,
+      "categories": [
+        "Music - Cajun, Zydeco",
+        "Music - R&B, Funk, Brass Band, MG Indian",
+        "Music - Rock, Pop, Roots, Cover",
+        "Music - Classical",
+        "Music - Jazz & Blues",
+        "Music - Acoustic, Songwriter, Ethnic",
+        "Music - Other"
+      ],
+      "moreinfo": "https://www.bluenilelive.com",
+      "ticket_url": "",
+      "event_url": "https://calendar.offbeat.com/calendars/all-events/4932051",
+      "description": "Venue: Blue Nile\nStarts: 2026-12-27T19:00:00.000-08:00\nCategories: Music - Cajun, Zydeco, Music - R&B, Funk, Brass Band, MG Indian, Music - Rock, Pop, Roots, Cover, Music - Classical, Music - Jazz & Blues, Music - Acoustic, Songwriter, Ethnic, Music - Other\nMore info: https://www.bluenilelive.com\n\nAGES 21+   FREE ADMISSION WITH VALID I.D.\u00a0& DRINK PURCHASES.",
+      "pubDate": "Fri, 27 Nov 2026 07:08:19 -0800"
+    },
+    {
       "id": "nola-show-62270",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -8183,28 +8256,6 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-27T20:00:00-06:00",
       "description": "Venue: Bourbon O Bar | Starts: 2026-12-27T20:00:00-06:00"
-    },
-    {
-      "id": "offbeat-event-4932051",
-      "source": "offbeat",
-      "title": "New Orleans Funk/Hip-Hop Stage Brass Band",
-      "venue": "Blue Nile",
-      "start": "2026-12-27T20:00:00.000-07:00",
-      "end": null,
-      "categories": [
-        "Music - Cajun, Zydeco",
-        "Music - R&B, Funk, Brass Band, MG Indian",
-        "Music - Rock, Pop, Roots, Cover",
-        "Music - Classical",
-        "Music - Jazz & Blues",
-        "Music - Acoustic, Songwriter, Ethnic",
-        "Music - Other"
-      ],
-      "moreinfo": "https://www.bluenilelive.com",
-      "ticket_url": "",
-      "event_url": "https://calendar.offbeat.com/calendars/all-events/4932051",
-      "description": "Venue: Blue Nile\nStarts: 2026-12-27T20:00:00.000-07:00\nCategories: Music - Cajun, Zydeco, Music - R&B, Funk, Brass Band, MG Indian, Music - Rock, Pop, Roots, Cover, Music - Classical, Music - Jazz & Blues, Music - Acoustic, Songwriter, Ethnic, Music - Other\nMore info: https://www.bluenilelive.com\n\nAGES 21+   FREE ADMISSION WITH VALID I.D.\u00a0& DRINK PURCHASES.",
-      "pubDate": "Fri, 27 Nov 2026 08:08:19 -0700"
     },
     {
       "id": "nola-show-61458",
@@ -8448,6 +8499,15 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-28T21:00:00-06:00",
       "description": "Venue: BJ's Lounge | Starts: 2026-12-28T21:00:00-06:00"
+    },
+    {
+      "id": "nola-show-63818",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "St Roch Tavern",
+      "event_url": "https://nola.show/",
+      "start": "2026-12-28T21:00:00-06:00",
+      "description": "Venue: St Roch Tavern | Starts: 2026-12-28T21:00:00-06:00"
     },
     {
       "id": "nola-show-58257",
@@ -8720,20 +8780,6 @@
       "description": "Venue: Bourbon O Bar | Starts: 2026-12-30T16:00:00-06:00"
     },
     {
-      "id": "offbeat-event-4544322",
-      "source": "offbeat",
-      "title": "Bingo like you've never played before! Full of bad jokes, Strip Tease, AND prizes Lefty Lucy\u2019s Burlesque Bingo is a whirlwind of wholesome good times blended with the cheeky sass of Burlesque!",
-      "venue": "The AllWays Lounge & Cabaret",
-      "start": "2026-12-30T17:30:00.000-07:00",
-      "end": null,
-      "categories": [],
-      "moreinfo": "burlesquebingonola.eventbrite.com",
-      "ticket_url": "www.burlesquebingonola.eventbrite.com",
-      "event_url": "https://calendar.offbeat.com/calendars/all-events/4544322",
-      "description": "Venue: The AllWays Lounge & Cabaret\nStarts: 2026-12-30T17:30:00.000-07:00\nMore info: burlesquebingonola.eventbrite.com\nTickets: www.burlesquebingonola.eventbrite.com\n\nLEFTY LUCY\u2019S BURLESQUE BINGO features 3 rounds of Bingo with PRIZES EVERY ROUND \u2014 including a New Orleans Gift Set with a free shot, PLUS Lefty Lucy dances to a song the winner selects!\n\nGRAND FINALE PRIZE from GLAM JAM plus gifts from local pop-ups!\n\nBut wait\u2014there's more! \n\n#EATLOCAL with a New Orleans/Korean Fusion pop-up from NOLA SNACK BAE offering delicious and unique dishes while you play!\n\nThis ain\u2019t your Grandma\u2019s Bingo \u2014\n\nbut Grandma will love it!",
-      "pubDate": "Mon, 11 May 2026 15:37:20 -0600"
-    },
-    {
       "id": "nola-show-61777",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -8804,6 +8850,20 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-30T18:30:00-06:00",
       "description": "Venue: Allways Lounge & Cabaret | Starts: 2026-12-30T18:30:00-06:00"
+    },
+    {
+      "id": "offbeat-event-4544322",
+      "source": "offbeat",
+      "title": "Bingo like you've never played before! Full of bad jokes, Strip Tease, AND prizes Lefty Lucy\u2019s Burlesque Bingo is a whirlwind of wholesome good times blended with the cheeky sass of Burlesque!",
+      "venue": "The AllWays Lounge & Cabaret",
+      "start": "2026-12-30T18:30:00.000-06:00",
+      "end": null,
+      "categories": [],
+      "moreinfo": "burlesquebingonola.eventbrite.com",
+      "ticket_url": "www.burlesquebingonola.eventbrite.com",
+      "event_url": "https://calendar.offbeat.com/calendars/all-events/4544322",
+      "description": "Venue: The AllWays Lounge & Cabaret\nStarts: 2026-12-30T18:30:00.000-06:00\nMore info: burlesquebingonola.eventbrite.com\nTickets: www.burlesquebingonola.eventbrite.com\n\nLEFTY LUCY\u2019S BURLESQUE BINGO features 3 rounds of Bingo with PRIZES EVERY ROUND \u2014 including a New Orleans Gift Set with a free shot, PLUS Lefty Lucy dances to a song the winner selects!\n\nGRAND FINALE PRIZE from GLAM JAM plus gifts from local pop-ups!\n\nBut wait\u2014there's more! \n\n#EATLOCAL with a New Orleans/Korean Fusion pop-up from NOLA SNACK BAE offering delicious and unique dishes while you play!\n\nThis ain\u2019t your Grandma\u2019s Bingo \u2014\n\nbut Grandma will love it!",
+      "pubDate": "Mon, 11 May 2026 16:37:20 -0500"
     },
     {
       "id": "nola-show-62680",
@@ -8905,22 +8965,6 @@
       "description": "Venue: 21st Amendment Bar at La Louisiane | Starts: 2026-12-30T20:00:00-06:00"
     },
     {
-      "id": "offbeat-event-4597919",
-      "source": "offbeat",
-      "title": "Laughing Jack's Presents: \"Humpday HiJenks\" Comedy Open Mic at One More Pie in the French Quarter where the French Market meets Jackson Square. Hosted By: Jackie Jenkins Jr.",
-      "venue": "One More Pie",
-      "start": "2026-12-30T20:00:00.000-07:00",
-      "end": "2026-12-30T22:00:00.000-07:00",
-      "categories": [
-        "Comedy"
-      ],
-      "moreinfo": "Laughin Jack's Productions, LLC Presents: Humpday HiJenks - 504Comedy https://share.google/nqbblGCq5hJS4cPjZ",
-      "ticket_url": "",
-      "event_url": "https://calendar.offbeat.com/calendars/all-events/4597919",
-      "description": "Venue: One More Pie\nStarts: 2026-12-30T20:00:00.000-07:00\nEnds: 2026-12-30T22:00:00.000-07:00\nCategories: Comedy\nMore info: Laughin Jack's Productions, LLC Presents: Humpday HiJenks - 504Comedy https://share.google/nqbblGCq5hJS4cPjZ\n\nReady to get over that midweek slump? Laughing Jack's Presents: \"Humpday HiJenks\" is the perfect way to do it! Join us at One More Pie in the French Quarter where the French Market meets Jackson Square for an Open Mic comedy show, hosted by the hilarious Jackie Jenkins Jr. Grab a seat, enjoy half-off pizza specials, and get ready for a night of laughs.",
-      "pubDate": "Tue, 21 Oct 2025 13:03:53 -0600"
-    },
-    {
       "id": "nola-show-60544",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -8997,6 +9041,22 @@
       "description": "Venue: Cafe Istanbul | Starts: 2026-12-30T22:00:00-06:00"
     },
     {
+      "id": "offbeat-event-4597919",
+      "source": "offbeat",
+      "title": "Laughing Jack's Presents: \"Humpday HiJenks\" Comedy Open Mic at One More Pie in the French Quarter where the French Market meets Jackson Square. Hosted By: Jackie Jenkins Jr.",
+      "venue": "One More Pie",
+      "start": "2026-12-30T22:00:00.000-05:00",
+      "end": "2026-12-31T00:00:00.000-05:00",
+      "categories": [
+        "Comedy"
+      ],
+      "moreinfo": "Laughin Jack's Productions, LLC Presents: Humpday HiJenks - 504Comedy https://share.google/nqbblGCq5hJS4cPjZ",
+      "ticket_url": "",
+      "event_url": "https://calendar.offbeat.com/calendars/all-events/4597919",
+      "description": "Venue: One More Pie\nStarts: 2026-12-30T22:00:00.000-05:00\nEnds: 2026-12-31T00:00:00.000-05:00\nCategories: Comedy\nMore info: Laughin Jack's Productions, LLC Presents: Humpday HiJenks - 504Comedy https://share.google/nqbblGCq5hJS4cPjZ\n\nReady to get over that midweek slump? Laughing Jack's Presents: \"Humpday HiJenks\" is the perfect way to do it! Join us at One More Pie in the French Quarter where the French Market meets Jackson Square for an Open Mic comedy show, hosted by the hilarious Jackie Jenkins Jr. Grab a seat, enjoy half-off pizza specials, and get ready for a night of laughs.",
+      "pubDate": "Tue, 21 Oct 2025 15:03:53 -0400"
+    },
+    {
       "id": "nola-show-58476",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -9031,22 +9091,6 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-31T15:00:00-06:00",
       "description": "Venue: 21st Amendment Bar at La Louisiane | Starts: 2026-12-31T15:00:00-06:00"
-    },
-    {
-      "id": "offbeat-event-4708607",
-      "source": "offbeat",
-      "title": "The magic is in the Gumbo. The bar will supply the booze, Flav and Kasia provide you 7 minutes to show us your stuff. Poets, Musicians, Comedians, Magicians and whatever you can think of within legal ",
-      "venue": "Poor Boys",
-      "start": "2026-12-31T15:00:00.000-08:00",
-      "end": null,
-      "categories": [
-        "Comedy"
-      ],
-      "moreinfo": "https://www.facebook.com/share/14T5Mey6Nit/",
-      "ticket_url": "https://www.eventbrite.com/e/gumbolaya-the-magic-mic-tickets-1980178041828?aff=ebdsshcopyurl&utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=listing&utm-source=cp",
-      "event_url": "https://calendar.offbeat.com/calendars/all-events/4708607",
-      "description": "Venue: Poor Boys\nStarts: 2026-12-31T15:00:00.000-08:00\nCategories: Comedy\nMore info: https://www.facebook.com/share/14T5Mey6Nit/\nTickets: https://www.eventbrite.com/e/gumbolaya-the-magic-mic-tickets-1980178041828?aff=ebdsshcopyurl&utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=listing&utm-source=cp\n\nThe magic is in the Gumbo. The bar will supply the booze, Flav and Kasia provide you 7 minutes to show us your stuff. Poets, Musicians, Comedians, Magicians and whatever you can think of within legal limits welcome to bring your flavor! Sometimes there's prizes, sometimes there's positive surprises in the mix. There's always fun! It's free, but buy 2 drinks dammit! Pull up, turn up, laugh and savor the flavor of the authentic New Orleans experience! Sign up at 9 start at 9:30.\u00a0See less",
-      "pubDate": "Sat, 14 Mar 2026 08:55:14 -0700"
     },
     {
       "id": "nola-show-62823",
@@ -9117,6 +9161,22 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-31T18:00:00-06:00",
       "description": "Venue: House of Blues Foundation Room | Starts: 2026-12-31T18:00:00-06:00"
+    },
+    {
+      "id": "offbeat-event-4708607",
+      "source": "offbeat",
+      "title": "The magic is in the Gumbo. The bar will supply the booze, Flav and Kasia provide you 7 minutes to show us your stuff. Poets, Musicians, Comedians, Magicians and whatever you can think of within legal ",
+      "venue": "Poor Boys",
+      "start": "2026-12-31T18:00:00.000-05:00",
+      "end": null,
+      "categories": [
+        "Comedy"
+      ],
+      "moreinfo": "https://www.facebook.com/share/14T5Mey6Nit/",
+      "ticket_url": "https://www.eventbrite.com/e/gumbolaya-the-magic-mic-tickets-1980178041828?aff=ebdsshcopyurl&utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=listing&utm-source=cp",
+      "event_url": "https://calendar.offbeat.com/calendars/all-events/4708607",
+      "description": "Venue: Poor Boys\nStarts: 2026-12-31T18:00:00.000-05:00\nCategories: Comedy\nMore info: https://www.facebook.com/share/14T5Mey6Nit/\nTickets: https://www.eventbrite.com/e/gumbolaya-the-magic-mic-tickets-1980178041828?aff=ebdsshcopyurl&utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=listing&utm-source=cp\n\nThe magic is in the Gumbo. The bar will supply the booze, Flav and Kasia provide you 7 minutes to show us your stuff. Poets, Musicians, Comedians, Magicians and whatever you can think of within legal limits welcome to bring your flavor! Sometimes there's prizes, sometimes there's positive surprises in the mix. There's always fun! It's free, but buy 2 drinks dammit! Pull up, turn up, laugh and savor the flavor of the authentic New Orleans experience! Sign up at 9 start at 9:30.\u00a0See less",
+      "pubDate": "Sat, 14 Mar 2026 11:55:14 -0400"
     },
     {
       "id": "nola-show-63762",
@@ -9218,6 +9278,28 @@
       "description": "Venue: May Baily's Place @ Dauphine Orleans Hotel | Starts: 2026-12-31T20:00:00-06:00"
     },
     {
+      "id": "offbeat-event-4923318",
+      "source": "offbeat",
+      "title": "\u201cWe Partyin\u2019!\u201d on NEW YEAR'S EVE!",
+      "venue": "Blue Nile",
+      "start": "2026-12-31T20:00:00.000-08:00",
+      "end": null,
+      "categories": [
+        "Music - Cajun, Zydeco",
+        "Music - R&B, Funk, Brass Band, MG Indian",
+        "Music - Rock, Pop, Roots, Cover",
+        "Music - Classical",
+        "Music - Jazz & Blues",
+        "Music - Acoustic, Songwriter, Ethnic",
+        "Music - Other"
+      ],
+      "moreinfo": "https://www.showpass.com/kermit-ruffins-nye-blue-nile-frenchmen/",
+      "ticket_url": "https://www.showpass.com/kermit-ruffins-nye-blue-nile-frenchmen/",
+      "event_url": "https://calendar.offbeat.com/calendars/all-events/4923318",
+      "description": "Venue: Blue Nile\nStarts: 2026-12-31T20:00:00.000-08:00\nCategories: Music - Cajun, Zydeco, Music - R&B, Funk, Brass Band, MG Indian, Music - Rock, Pop, Roots, Cover, Music - Classical, Music - Jazz & Blues, Music - Acoustic, Songwriter, Ethnic, Music - Other\nMore info: https://www.showpass.com/kermit-ruffins-nye-blue-nile-frenchmen/\nTickets: https://www.showpass.com/kermit-ruffins-nye-blue-nile-frenchmen/\n\nKermit Ruffins needs only two words to hype a New Orleans barroom for one of his weekly shows, and this, his personal slogan, sums up what this Big Easy ambassador is all about. From playing himself in the HBO Series Treme, to barbecuing outside his bar, Kermit\u2019s Treme Mother-inLaw Lounge, to sitting in with Jon Batiste and Stay Human on The Late Show with Stephen Colbert, the trumpeter/vocalist keeps himself busy when he isn\u2019t on stage doing what he does best\u2014entertaining and sharing his love of life with the world. He personifies the laid-back vibe of New Orleans.\n\nAdvance tickets $35\n\nReserved Seating $50\u00a0\n\n*Please note that reserved seating is family-style.\u00a0You may purchase all tickets at your table\u00a0for a more intimate experience.",
+      "pubDate": "Mon, 02 Nov 2026 05:53:38 -0800"
+    },
+    {
       "id": "nola-show-56410",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -9315,28 +9397,6 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-31T21:00:00-06:00",
       "description": "Venue: Hide/Seek | Starts: 2026-12-31T21:00:00-06:00"
-    },
-    {
-      "id": "offbeat-event-4923318",
-      "source": "offbeat",
-      "title": "\u201cWe Partyin\u2019!\u201d on NEW YEAR'S EVE!",
-      "venue": "Blue Nile",
-      "start": "2026-12-31T21:00:00.000-07:00",
-      "end": null,
-      "categories": [
-        "Music - Cajun, Zydeco",
-        "Music - R&B, Funk, Brass Band, MG Indian",
-        "Music - Rock, Pop, Roots, Cover",
-        "Music - Classical",
-        "Music - Jazz & Blues",
-        "Music - Acoustic, Songwriter, Ethnic",
-        "Music - Other"
-      ],
-      "moreinfo": "https://www.showpass.com/kermit-ruffins-nye-blue-nile-frenchmen/",
-      "ticket_url": "https://www.showpass.com/kermit-ruffins-nye-blue-nile-frenchmen/",
-      "event_url": "https://calendar.offbeat.com/calendars/all-events/4923318",
-      "description": "Venue: Blue Nile\nStarts: 2026-12-31T21:00:00.000-07:00\nCategories: Music - Cajun, Zydeco, Music - R&B, Funk, Brass Band, MG Indian, Music - Rock, Pop, Roots, Cover, Music - Classical, Music - Jazz & Blues, Music - Acoustic, Songwriter, Ethnic, Music - Other\nMore info: https://www.showpass.com/kermit-ruffins-nye-blue-nile-frenchmen/\nTickets: https://www.showpass.com/kermit-ruffins-nye-blue-nile-frenchmen/\n\nKermit Ruffins needs only two words to hype a New Orleans barroom for one of his weekly shows, and this, his personal slogan, sums up what this Big Easy ambassador is all about. From playing himself in the HBO Series Treme, to barbecuing outside his bar, Kermit\u2019s Treme Mother-inLaw Lounge, to sitting in with Jon Batiste and Stay Human on The Late Show with Stephen Colbert, the trumpeter/vocalist keeps himself busy when he isn\u2019t on stage doing what he does best\u2014entertaining and sharing his love of life with the world. He personifies the laid-back vibe of New Orleans.\n\nAdvance tickets $35\n\nReserved Seating $50\u00a0\n\n*Please note that reserved seating is family-style.\u00a0You may purchase all tickets at your table\u00a0for a more intimate experience.",
-      "pubDate": "Mon, 02 Nov 2026 06:53:38 -0700"
     },
     {
       "id": "nola-show-61145",
@@ -9879,6 +9939,15 @@
       "description": "Venue: Dos Jefes | Starts: 2027-01-04T20:30:00-06:00"
     },
     {
+      "id": "nola-show-63822",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Vaughan's Lounge",
+      "event_url": "https://nola.show/",
+      "start": "2027-01-05T11:30:00-06:00",
+      "description": "Venue: Vaughan's Lounge | Starts: 2027-01-05T11:30:00-06:00"
+    },
+    {
       "id": "nola-show-58941",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -10014,6 +10083,15 @@
       "description": "Venue: New Marigny Theatre | Starts: 2027-01-06T18:00:00-06:00"
     },
     {
+      "id": "nola-show-63832",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Vaughan's Lounge",
+      "event_url": "https://nola.show/",
+      "start": "2027-01-06T20:00:00-06:00",
+      "description": "Venue: Vaughan's Lounge | Starts: 2027-01-06T20:00:00-06:00"
+    },
+    {
       "id": "nola-show-63705",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -10077,22 +10155,6 @@
       "description": "Venue: Spotted Cat Music Club | Starts: 2027-01-07T14:00:00-06:00"
     },
     {
-      "id": "offbeat-event-4897919",
-      "source": "offbeat",
-      "title": "Comedy Gumbeaux is one of New Orleans longest running comedy shows.",
-      "venue": "The Howlin' Wolf",
-      "start": "2027-01-07T15:00:00.000-08:00",
-      "end": null,
-      "categories": [
-        "Comedy"
-      ],
-      "moreinfo": "",
-      "ticket_url": "www.thehowlinwolf.com",
-      "event_url": "https://calendar.offbeat.com/calendars/all-events/4897919",
-      "description": "Venue: The Howlin' Wolf\nStarts: 2027-01-07T15:00:00.000-08:00\nCategories: Comedy\nTickets: www.thehowlinwolf.com\n\nNow celebrating 16 years at the Howlin Wolf.  It is the Premier comedy show in the city. Comedy Gumbeaux Comedy Gumbeaux is considered a pro/am show. Is divided into three segments. The first segment is called the rising stars where those who are new to comedy or new to Comedy Gumbeaux get to perform their best three minute sets. Then the pros take over this is where season vets, touring comics and some national and even international comedians hit the stage. The third and final segment is for our drop ins. Anyone who may arrive a little late that would like to drop in and do sometime. You don\u2019t wanna miss the fun.",
-      "pubDate": "Thu, 03 Sep 2026 14:36:54 -0700"
-    },
-    {
       "id": "nola-show-62824",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -10100,6 +10162,22 @@
       "event_url": "https://nola.show/",
       "start": "2027-01-07T15:30:00-06:00",
       "description": "Venue: Allways Lounge & Cabaret | Starts: 2027-01-07T15:30:00-06:00"
+    },
+    {
+      "id": "offbeat-event-4897919",
+      "source": "offbeat",
+      "title": "Comedy Gumbeaux is one of New Orleans longest running comedy shows.",
+      "venue": "The Howlin' Wolf",
+      "start": "2027-01-07T17:00:00.000-06:00",
+      "end": null,
+      "categories": [
+        "Comedy"
+      ],
+      "moreinfo": "",
+      "ticket_url": "www.thehowlinwolf.com",
+      "event_url": "https://calendar.offbeat.com/calendars/all-events/4897919",
+      "description": "Venue: The Howlin' Wolf\nStarts: 2027-01-07T17:00:00.000-06:00\nCategories: Comedy\nTickets: www.thehowlinwolf.com\n\nNow celebrating 16 years at the Howlin Wolf.  It is the Premier comedy show in the city. Comedy Gumbeaux Comedy Gumbeaux is considered a pro/am show. Is divided into three segments. The first segment is called the rising stars where those who are new to comedy or new to Comedy Gumbeaux get to perform their best three minute sets. Then the pros take over this is where season vets, touring comics and some national and even international comedians hit the stage. The third and final segment is for our drop ins. Anyone who may arrive a little late that would like to drop in and do sometime. You don\u2019t wanna miss the fun.",
+      "pubDate": "Thu, 03 Sep 2026 16:36:54 -0500"
     },
     {
       "id": "nola-show-63483",
@@ -10190,6 +10268,15 @@
       "event_url": "https://nola.show/",
       "start": "2027-01-07T21:00:00-06:00",
       "description": "Venue: Twelve Mile Limit | Starts: 2027-01-07T21:00:00-06:00"
+    },
+    {
+      "id": "nola-show-63827",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Vaughan's Lounge",
+      "event_url": "https://nola.show/",
+      "start": "2027-01-07T22:30:00-06:00",
+      "description": "Venue: Vaughan's Lounge | Starts: 2027-01-07T22:30:00-06:00"
     },
     {
       "id": "nola-show-60971",
@@ -10759,6 +10846,15 @@
       "description": "Venue: Saturn Bar | Starts: 2027-01-12T21:00:00-06:00"
     },
     {
+      "id": "nola-show-63823",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Vaughan's Lounge",
+      "event_url": "https://nola.show/",
+      "start": "2027-01-12T22:00:00-06:00",
+      "description": "Venue: Vaughan's Lounge | Starts: 2027-01-12T22:00:00-06:00"
+    },
+    {
       "id": "nola-show-59361",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -10829,6 +10925,15 @@
       "event_url": "https://nola.show/",
       "start": "2027-01-13T19:00:00-06:00",
       "description": "Venue: Southport Hall | Starts: 2027-01-13T19:00:00-06:00"
+    },
+    {
+      "id": "nola-show-63833",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Vaughan's Lounge",
+      "event_url": "https://nola.show/",
+      "start": "2027-01-13T20:00:00-06:00",
+      "description": "Venue: Vaughan's Lounge | Starts: 2027-01-13T20:00:00-06:00"
     },
     {
       "id": "nola-show-59561",
@@ -10937,6 +11042,15 @@
       "event_url": "https://nola.show/",
       "start": "2027-01-14T21:00:00-06:00",
       "description": "Venue: Twelve Mile Limit | Starts: 2027-01-14T21:00:00-06:00"
+    },
+    {
+      "id": "nola-show-63828",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Vaughan's Lounge",
+      "event_url": "https://nola.show/",
+      "start": "2027-01-14T22:30:00-06:00",
+      "description": "Venue: Vaughan's Lounge | Starts: 2027-01-14T22:30:00-06:00"
     },
     {
       "id": "nola-show-63811",
@@ -11407,6 +11521,15 @@
       "description": "Venue: Gasa Gasa | Starts: 2027-01-19T21:00:00-06:00"
     },
     {
+      "id": "nola-show-63824",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Vaughan's Lounge",
+      "event_url": "https://nola.show/",
+      "start": "2027-01-19T22:00:00-06:00",
+      "description": "Venue: Vaughan's Lounge | Starts: 2027-01-19T22:00:00-06:00"
+    },
+    {
       "id": "nola-show-59915",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -11459,6 +11582,15 @@
       "event_url": "https://nola.show/",
       "start": "2027-01-20T20:00:00-06:00",
       "description": "Venue: Chickie Wah Wah | Starts: 2027-01-20T20:00:00-06:00"
+    },
+    {
+      "id": "nola-show-63834",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Vaughan's Lounge",
+      "event_url": "https://nola.show/",
+      "start": "2027-01-20T20:00:00-06:00",
+      "description": "Venue: Vaughan's Lounge | Starts: 2027-01-20T20:00:00-06:00"
     },
     {
       "id": "nola-show-63799",
@@ -11585,6 +11717,15 @@
       "event_url": "https://nola.show/",
       "start": "2027-01-21T21:00:00-06:00",
       "description": "Venue: Twelve Mile Limit | Starts: 2027-01-21T21:00:00-06:00"
+    },
+    {
+      "id": "nola-show-63829",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Vaughan's Lounge",
+      "event_url": "https://nola.show/",
+      "start": "2027-01-21T22:30:00-06:00",
+      "description": "Venue: Vaughan's Lounge | Starts: 2027-01-21T22:30:00-06:00"
     },
     {
       "id": "nola-show-61140",
@@ -12010,6 +12151,15 @@
       "description": "Venue: Saturn Bar | Starts: 2027-01-26T21:00:00-06:00"
     },
     {
+      "id": "nola-show-63825",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Vaughan's Lounge",
+      "event_url": "https://nola.show/",
+      "start": "2027-01-26T22:00:00-06:00",
+      "description": "Venue: Vaughan's Lounge | Starts: 2027-01-26T22:00:00-06:00"
+    },
+    {
       "id": "nola-show-60519",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -12044,6 +12194,15 @@
       "event_url": "https://nola.show/",
       "start": "2027-01-27T19:00:00-06:00",
       "description": "Venue: Allways Lounge & Cabaret | Starts: 2027-01-27T19:00:00-06:00"
+    },
+    {
+      "id": "nola-show-63835",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Vaughan's Lounge",
+      "event_url": "https://nola.show/",
+      "start": "2027-01-27T20:00:00-06:00",
+      "description": "Venue: Vaughan's Lounge | Starts: 2027-01-27T20:00:00-06:00"
     },
     {
       "id": "nola-show-60619",
@@ -12154,6 +12313,15 @@
       "description": "Venue: Twelve Mile Limit | Starts: 2027-01-28T21:00:00-06:00"
     },
     {
+      "id": "nola-show-63830",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Vaughan's Lounge",
+      "event_url": "https://nola.show/",
+      "start": "2027-01-28T22:30:00-06:00",
+      "description": "Venue: Vaughan's Lounge | Starts: 2027-01-28T22:30:00-06:00"
+    },
+    {
       "id": "nola-show-60961",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -12253,7 +12421,7 @@
       "description": "Venue: Ohm Lounge | Starts: 2027-01-29T22:00:00-06:00"
     },
     {
-      "id": "nola-show-62027",
+      "id": "nola-show-62900",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
       "venue": "The Crypt",
@@ -12451,6 +12619,15 @@
       "description": "Venue: Siberia | Starts: 2027-02-02T21:00:00-06:00"
     },
     {
+      "id": "nola-show-63826",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Vaughan's Lounge",
+      "event_url": "https://nola.show/",
+      "start": "2027-02-02T22:00:00-06:00",
+      "description": "Venue: Vaughan's Lounge | Starts: 2027-02-02T22:00:00-06:00"
+    },
+    {
       "id": "nola-show-61211",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -12485,6 +12662,15 @@
       "event_url": "https://nola.show/",
       "start": "2027-02-03T19:30:00-06:00",
       "description": "Venue: The Jazz & Blues Market | Starts: 2027-02-03T19:30:00-06:00"
+    },
+    {
+      "id": "nola-show-63836",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Vaughan's Lounge",
+      "event_url": "https://nola.show/",
+      "start": "2027-02-03T20:00:00-06:00",
+      "description": "Venue: Vaughan's Lounge | Starts: 2027-02-03T20:00:00-06:00"
     },
     {
       "id": "nola-show-57069",
@@ -12539,6 +12725,15 @@
       "event_url": "https://nola.show/",
       "start": "2027-02-04T22:00:00-06:00",
       "description": "Venue: Tipitina's | Starts: 2027-02-04T22:00:00-06:00"
+    },
+    {
+      "id": "nola-show-63831",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Vaughan's Lounge",
+      "event_url": "https://nola.show/",
+      "start": "2027-02-04T22:30:00-06:00",
+      "description": "Venue: Vaughan's Lounge | Starts: 2027-02-04T22:30:00-06:00"
     },
     {
       "id": "nola-show-60979",
@@ -13166,7 +13361,7 @@
       "source": "offbeat",
       "title": "The second show in our 2026-27 Performances for Young Audiences series. ",
       "venue": "Starlight",
-      "start": "2027-02-20T10:00:00.000-07:00",
+      "start": "2027-02-20T11:00:00.000-06:00",
       "end": null,
       "categories": [
         "New Orleans & Louisiana Culture",
@@ -13177,8 +13372,8 @@
       "moreinfo": "https://tickets.kcstarlight.com/invisible-boy/5419",
       "ticket_url": "https://tickets.kcstarlight.com/invisible-boy/5419",
       "event_url": "https://calendar.offbeat.com/calendars/all-events/4932949",
-      "description": "Venue: Starlight\nStarts: 2027-02-20T10:00:00.000-07:00\nCategories: New Orleans & Louisiana Culture, Arts: Museums, Galleries, Film, Books, Theater, Stage & Dance, Events - Miscellaneous\nMore info: https://tickets.kcstarlight.com/invisible-boy/5419\nTickets: https://tickets.kcstarlight.com/invisible-boy/5419\n\nPublic performances of The Invisible Boy are on Saturday, February 20 at 11 a.m. & 2 p.m. Runtime for the show is 1 hour.\n\nThe Invisible Boy is appropriate for families with children ages 5-9 but can be enjoyed by everyone. Tickets are $15 (+$2.10 fees) per person. All attendees must have a ticket.\n\nMeet Brian. No one notices him. No one includes him. He just feels invisible. But everything suddenly changes when a new student named Justin arrives. A bit of creativity helps form a new friendship, unleashing Brian\u2019s lively personality and vivid imagination. This high-spirited musical, complete with fun songs and heartfelt humor, will help us all discover the possibilities that begin with a simple act of kindness.\n\nPerformances for Young Audiences at Starlight are brought to you by Children's Mercy with support from PNC.",
-      "pubDate": "Tue, 01 Dec 2026 13:35:12 -0700"
+      "description": "Venue: Starlight\nStarts: 2027-02-20T11:00:00.000-06:00\nCategories: New Orleans & Louisiana Culture, Arts: Museums, Galleries, Film, Books, Theater, Stage & Dance, Events - Miscellaneous\nMore info: https://tickets.kcstarlight.com/invisible-boy/5419\nTickets: https://tickets.kcstarlight.com/invisible-boy/5419\n\nPublic performances of The Invisible Boy are on Saturday, February 20 at 11 a.m. & 2 p.m. Runtime for the show is 1 hour.\n\nThe Invisible Boy is appropriate for families with children ages 5-9 but can be enjoyed by everyone. Tickets are $15 (+$2.10 fees) per person. All attendees must have a ticket.\n\nMeet Brian. No one notices him. No one includes him. He just feels invisible. But everything suddenly changes when a new student named Justin arrives. A bit of creativity helps form a new friendship, unleashing Brian\u2019s lively personality and vivid imagination. This high-spirited musical, complete with fun songs and heartfelt humor, will help us all discover the possibilities that begin with a simple act of kindness.\n\nPerformances for Young Audiences at Starlight are brought to you by Children's Mercy with support from PNC.",
+      "pubDate": "Tue, 01 Dec 2026 14:35:12 -0600"
     },
     {
       "id": "offbeat-event-4932950",
@@ -14374,7 +14569,7 @@
       "source": "offbeat",
       "title": "The third and final show of our 2026-27 Performances for Young Audiences Series! ",
       "venue": "Starlight",
-      "start": "2027-04-03T09:00:00.000-07:00",
+      "start": "2027-04-03T10:00:00.000-06:00",
       "end": null,
       "categories": [
         "New Orleans & Louisiana Culture",
@@ -14385,8 +14580,8 @@
       "moreinfo": "https://tickets.kcstarlight.com/gruffalo/5426",
       "ticket_url": "https://tickets.kcstarlight.com/gruffalo/5426",
       "event_url": "https://calendar.offbeat.com/calendars/all-events/4932943",
-      "description": "Venue: Starlight\nStarts: 2027-04-03T09:00:00.000-07:00\nCategories: New Orleans & Louisiana Culture, Arts: Museums, Galleries, Film, Books, Theater, Stage & Dance, Events - Miscellaneous\nMore info: https://tickets.kcstarlight.com/gruffalo/5426\nTickets: https://tickets.kcstarlight.com/gruffalo/5426\n\nPublic performances for The Gruffalo are on Saturday, April 3 at 11 a.m. & 2 p.m. Runtime for the show is 1 hour.\n\nThe Gruffalo is appropriate for families with children ages 5-9 but can be enjoyed by everyone. Tickets are $15 (+$2.10 fees) per person. All attendees must have a ticket.\n\nOn a daring adventure in search of hazelnuts, Mouse meets the cunning Fox, the eccentric old Owl and the high-spirited Snake. Will the story of the scary Gruffalo save Mouse from ending up as dinner for these hungry woodland creatures? After all, there\u2019s no such thing as a Gruffalo\u2013is there?\n\nSongs, laughs and mischievous fun for children aged 3 and up and their grown-ups, from Tall Stories, creators of imaginative storytelling theatre, where everything is possible.\n\nPerformances for Young Audiences at Starlight are brought to you by Children's Mercy with support from PNC.",
-      "pubDate": "Tue, 01 Dec 2026 12:33:23 -0800"
+      "description": "Venue: Starlight\nStarts: 2027-04-03T10:00:00.000-06:00\nCategories: New Orleans & Louisiana Culture, Arts: Museums, Galleries, Film, Books, Theater, Stage & Dance, Events - Miscellaneous\nMore info: https://tickets.kcstarlight.com/gruffalo/5426\nTickets: https://tickets.kcstarlight.com/gruffalo/5426\n\nPublic performances for The Gruffalo are on Saturday, April 3 at 11 a.m. & 2 p.m. Runtime for the show is 1 hour.\n\nThe Gruffalo is appropriate for families with children ages 5-9 but can be enjoyed by everyone. Tickets are $15 (+$2.10 fees) per person. All attendees must have a ticket.\n\nOn a daring adventure in search of hazelnuts, Mouse meets the cunning Fox, the eccentric old Owl and the high-spirited Snake. Will the story of the scary Gruffalo save Mouse from ending up as dinner for these hungry woodland creatures? After all, there\u2019s no such thing as a Gruffalo\u2013is there?\n\nSongs, laughs and mischievous fun for children aged 3 and up and their grown-ups, from Tall Stories, creators of imaginative storytelling theatre, where everything is possible.\n\nPerformances for Young Audiences at Starlight are brought to you by Children's Mercy with support from PNC.",
+      "pubDate": "Tue, 01 Dec 2026 13:33:23 -0700"
     },
     {
       "id": "offbeat-event-4932944",
@@ -15492,7 +15687,7 @@
       "source": "offbeat",
       "title": "Russell Dickerson with Lauren Alaina and Blake Proehl will play Starlight on July 16, 2027!",
       "venue": "Starlight",
-      "start": "2027-07-16T19:00:00.000-05:00",
+      "start": "2027-07-16T17:00:00.000-07:00",
       "end": null,
       "categories": [
         "Music - Cajun, Zydeco",
@@ -15506,8 +15701,8 @@
       "moreinfo": "https://tickets.kcstarlight.com/russell-dickerson",
       "ticket_url": "https://tickets.kcstarlight.com/russell-dickerson",
       "event_url": "https://calendar.offbeat.com/calendars/all-events/4932938",
-      "description": "Venue: Starlight\nStarts: 2027-07-16T19:00:00.000-05:00\nCategories: Music - Cajun, Zydeco, Music - R&B, Funk, Brass Band, MG Indian, Music - Rock, Pop, Roots, Cover, Music - Classical, Music - Jazz & Blues, Music - Acoustic, Songwriter, Ethnic, Music - Other\nMore info: https://tickets.kcstarlight.com/russell-dickerson\nTickets: https://tickets.kcstarlight.com/russell-dickerson\n\nTickets go on sale at kcstarlight.com Friday, December 4 at 10 a.m.\n\nRussell Dickerson brings his chart-topping hits \u201cYours,\u201d \u201cBlue Tacoma,\u201d and \u201cGod Gave Me a Girl,\u201d to Starlight.\n\nGet ready for an energetic mix of modern country, catchy melodies and heartfelt storytelling.\n\nThis event is a part of the Capitol Federal concert series",
-      "pubDate": "Tue, 01 Dec 2026 14:20:52 -0600"
+      "description": "Venue: Starlight\nStarts: 2027-07-16T17:00:00.000-07:00\nCategories: Music - Cajun, Zydeco, Music - R&B, Funk, Brass Band, MG Indian, Music - Rock, Pop, Roots, Cover, Music - Classical, Music - Jazz & Blues, Music - Acoustic, Songwriter, Ethnic, Music - Other\nMore info: https://tickets.kcstarlight.com/russell-dickerson\nTickets: https://tickets.kcstarlight.com/russell-dickerson\n\nTickets go on sale at kcstarlight.com Friday, December 4 at 10 a.m.\n\nRussell Dickerson brings his chart-topping hits \u201cYours,\u201d \u201cBlue Tacoma,\u201d and \u201cGod Gave Me a Girl,\u201d to Starlight.\n\nGet ready for an energetic mix of modern country, catchy melodies and heartfelt storytelling.\n\nThis event is a part of the Capitol Federal concert series",
+      "pubDate": "Tue, 01 Dec 2026 12:20:52 -0800"
     },
     {
       "id": "nola-show-61454",
