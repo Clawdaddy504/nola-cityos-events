@@ -1,6 +1,6 @@
 {
-  "count": 1611,
-  "generated_at": "2026-12-15T02:47:49.170988+00:00",
+  "count": 1615,
+  "generated_at": "2026-12-15T10:48:23.927969+00:00",
   "source_health": [
     {
       "source": "https://clawdaddy504.github.io/wwoz-livewire-rss/events.json",
@@ -15,379 +15,10 @@
     {
       "source": "https://nola.show/events.json",
       "status": "ok",
-      "count": 1533
+      "count": 1537
     }
   ],
   "events": [
-    {
-      "id": "nola-show-60954",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "New Orleans Jazz Museum",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T09:00:00-06:00",
-      "description": "Venue: New Orleans Jazz Museum | Starts: 2026-12-13T09:00:00-06:00"
-    },
-    {
-      "id": "nola-show-60469",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Public Service Bar @ NOPSI Hotel",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T10:00:00-06:00",
-      "description": "Venue: Public Service Bar @ NOPSI Hotel | Starts: 2026-12-13T10:00:00-06:00"
-    },
-    {
-      "id": "nola-show-61268",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Buffa's",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T11:00:00-06:00",
-      "description": "Venue: Buffa's | Starts: 2026-12-13T11:00:00-06:00"
-    },
-    {
-      "id": "nola-show-64112",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "The Tigermen Den",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T11:00:00-06:00",
-      "description": "Venue: The Tigermen Den | Starts: 2026-12-13T11:00:00-06:00"
-    },
-    {
-      "id": "nola-show-63332",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Bamboula's",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T11:00:00-06:00",
-      "description": "Venue: Bamboula's | Starts: 2026-12-13T11:00:00-06:00"
-    },
-    {
-      "id": "nola-show-61497",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Cafe Negril",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T12:00:00-06:00",
-      "description": "Venue: Cafe Negril | Starts: 2026-12-13T12:00:00-06:00"
-    },
-    {
-      "id": "nola-show-61718",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Bacchanal",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T13:00:00-06:00",
-      "description": "Venue: Bacchanal | Starts: 2026-12-13T13:00:00-06:00"
-    },
-    {
-      "id": "nola-show-62581",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Spotted Cat Music Club",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T14:00:00-06:00",
-      "description": "Venue: Spotted Cat Music Club | Starts: 2026-12-13T14:00:00-06:00"
-    },
-    {
-      "id": "nola-show-63729",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Music Box Village",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T14:00:00-06:00",
-      "description": "Venue: Music Box Village | Starts: 2026-12-13T14:00:00-06:00"
-    },
-    {
-      "id": "nola-show-61902",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Preservation Hall",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T14:30:00-06:00",
-      "description": "Venue: Preservation Hall | Starts: 2026-12-13T14:30:00-06:00"
-    },
-    {
-      "id": "nola-show-62400",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Mahogany Jazz Hall",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T14:30:00-06:00",
-      "description": "Venue: Mahogany Jazz Hall | Starts: 2026-12-13T14:30:00-06:00"
-    },
-    {
-      "id": "nola-show-61697",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "30/90",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T15:00:00-06:00",
-      "description": "Venue: 30/90 | Starts: 2026-12-13T15:00:00-06:00"
-    },
-    {
-      "id": "nola-show-64010",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Okay Bar",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T15:00:00-06:00",
-      "description": "Venue: Okay Bar | Starts: 2026-12-13T15:00:00-06:00"
-    },
-    {
-      "id": "nola-show-62846",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Balcony Music Club (BMC)",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T15:00:00-06:00",
-      "description": "Venue: Balcony Music Club (BMC) | Starts: 2026-12-13T15:00:00-06:00"
-    },
-    {
-      "id": "nola-show-63500",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "21st Amendment Bar at La Louisiane",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T15:00:00-06:00",
-      "description": "Venue: 21st Amendment Bar at La Louisiane | Starts: 2026-12-13T15:00:00-06:00"
-    },
-    {
-      "id": "nola-show-63999",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "St. Mary's Assumption Church",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T15:00:00-06:00",
-      "description": "Venue: St. Mary's Assumption Church | Starts: 2026-12-13T15:00:00-06:00"
-    },
-    {
-      "id": "nola-show-62133",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Snug Harbor Jazz Bistro",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T16:00:00-06:00",
-      "description": "Venue: Snug Harbor Jazz Bistro | Starts: 2026-12-13T16:00:00-06:00"
-    },
-    {
-      "id": "nola-show-52430",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Tuff Break Losers' Lounge",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T16:00:00-06:00",
-      "description": "Venue: Tuff Break Losers' Lounge | Starts: 2026-12-13T16:00:00-06:00"
-    },
-    {
-      "id": "nola-show-59618",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Allways Lounge & Cabaret",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T17:00:00-06:00",
-      "description": "Venue: Allways Lounge & Cabaret | Starts: 2026-12-13T17:00:00-06:00"
-    },
-    {
-      "id": "nola-show-60605",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Tipitina's",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T17:15:00-06:00",
-      "description": "Venue: Tipitina's | Starts: 2026-12-13T17:15:00-06:00"
-    },
-    {
-      "id": "nola-show-62504",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "d.b.a.",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T17:30:00-06:00",
-      "description": "Venue: d.b.a. | Starts: 2026-12-13T17:30:00-06:00"
-    },
-    {
-      "id": "nola-show-64005",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "BJ's Lounge",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T18:00:00-06:00",
-      "description": "Venue: BJ's Lounge | Starts: 2026-12-13T18:00:00-06:00"
-    },
-    {
-      "id": "nola-show-62869",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Maison",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T18:00:00-06:00",
-      "description": "Venue: Maison | Starts: 2026-12-13T18:00:00-06:00"
-    },
-    {
-      "id": "nola-show-62333",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Apple Barrel",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T18:00:00-06:00",
-      "description": "Venue: Apple Barrel | Starts: 2026-12-13T18:00:00-06:00"
-    },
-    {
-      "id": "nola-show-55192",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Fillmore New Orleans",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T19:00:00-06:00",
-      "description": "Venue: Fillmore New Orleans | Starts: 2026-12-13T19:00:00-06:00"
-    },
-    {
-      "id": "nola-show-58188",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Silky Satin Lounge",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T19:00:00-06:00",
-      "description": "Venue: Silky Satin Lounge | Starts: 2026-12-13T19:00:00-06:00"
-    },
-    {
-      "id": "nola-show-64115",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "4533 New Orleans St",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T19:00:00-06:00",
-      "description": "Venue: 4533 New Orleans St | Starts: 2026-12-13T19:00:00-06:00"
-    },
-    {
-      "id": "nola-show-62667",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Siberia",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T19:30:00-06:00",
-      "description": "Venue: Siberia | Starts: 2026-12-13T19:30:00-06:00"
-    },
-    {
-      "id": "nola-show-63694",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Carrollton Station",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T19:30:00-06:00",
-      "description": "Venue: Carrollton Station | Starts: 2026-12-13T19:30:00-06:00"
-    },
-    {
-      "id": "nola-show-63565",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Three Muses",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T19:30:00-06:00",
-      "description": "Venue: Three Muses | Starts: 2026-12-13T19:30:00-06:00"
-    },
-    {
-      "id": "nola-show-58956",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "The Jazz & Blues Market",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T19:30:00-06:00",
-      "description": "Venue: The Jazz & Blues Market | Starts: 2026-12-13T19:30:00-06:00"
-    },
-    {
-      "id": "nola-show-63456",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Anna's",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T19:30:00-06:00",
-      "description": "Venue: Anna's | Starts: 2026-12-13T19:30:00-06:00"
-    },
-    {
-      "id": "nola-show-59989",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "The Jazz Playhouse at the Royal Sonesta",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T19:30:00-06:00",
-      "description": "Venue: The Jazz Playhouse at the Royal Sonesta | Starts: 2026-12-13T19:30:00-06:00"
-    },
-    {
-      "id": "nola-show-63404",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Maple Leaf Bar",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T20:00:00-06:00",
-      "description": "Venue: Maple Leaf Bar | Starts: 2026-12-13T20:00:00-06:00"
-    },
-    {
-      "id": "nola-show-63781",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Cafe Istanbul",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T20:00:00-06:00",
-      "description": "Venue: Cafe Istanbul | Starts: 2026-12-13T20:00:00-06:00"
-    },
-    {
-      "id": "nola-show-62685",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Dos Jefes",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T20:00:00-06:00",
-      "description": "Venue: Dos Jefes | Starts: 2026-12-13T20:00:00-06:00"
-    },
-    {
-      "id": "nola-show-61146",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Saturn Bar",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T21:00:00-06:00",
-      "description": "Venue: Saturn Bar | Starts: 2026-12-13T21:00:00-06:00"
-    },
-    {
-      "id": "nola-show-62764",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Blue Nile",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T21:00:00-06:00",
-      "description": "Venue: Blue Nile | Starts: 2026-12-13T21:00:00-06:00"
-    },
-    {
-      "id": "nola-show-63721",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Gasa Gasa",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T21:00:00-06:00",
-      "description": "Venue: Gasa Gasa | Starts: 2026-12-13T21:00:00-06:00"
-    },
-    {
-      "id": "nola-show-52050",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "The Howlin' Wolf",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T22:30:00-06:00",
-      "description": "Venue: The Howlin' Wolf | Starts: 2026-12-13T22:30:00-06:00"
-    },
-    {
-      "id": "nola-show-63808",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "NOLA Brewing",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-13T22:30:00-06:00",
-      "description": "Venue: NOLA Brewing | Starts: 2026-12-13T22:30:00-06:00"
-    },
     {
       "id": "cca3ecf5e57b302a0f67b46028f19bb366a7c8fb",
       "source": "wwoz",
@@ -1703,15 +1334,6 @@
       "description": "Venue: Paulie's | Starts: 2026-12-16T18:00:00-06:00"
     },
     {
-      "id": "nola-show-63201",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Cafe Negril",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-16T18:15:00-06:00",
-      "description": "Venue: Cafe Negril | Starts: 2026-12-16T18:15:00-06:00"
-    },
-    {
       "id": "nola-show-52876",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -1760,6 +1382,24 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-16T19:00:00-06:00",
       "description": "Venue: Dew Drop Inn | Starts: 2026-12-16T19:00:00-06:00"
+    },
+    {
+      "id": "nola-show-64193",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Buffa's",
+      "event_url": "https://nola.show/",
+      "start": "2026-12-16T19:00:00-06:00",
+      "description": "Venue: Buffa's | Starts: 2026-12-16T19:00:00-06:00"
+    },
+    {
+      "id": "nola-show-63202",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Cafe Negril",
+      "event_url": "https://nola.show/",
+      "start": "2026-12-16T19:30:00-06:00",
+      "description": "Venue: Cafe Negril | Starts: 2026-12-16T19:30:00-06:00"
     },
     {
       "id": "nola-show-60023",
@@ -1896,6 +1536,15 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-16T21:00:00-06:00",
       "description": "Venue: Blue Nile | Starts: 2026-12-16T21:00:00-06:00"
+    },
+    {
+      "id": "nola-show-64197",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "The Rabbit Hole",
+      "event_url": "https://nola.show/",
+      "start": "2026-12-16T21:00:00-06:00",
+      "description": "Venue: The Rabbit Hole | Starts: 2026-12-16T21:00:00-06:00"
     },
     {
       "id": "nola-show-62797",
@@ -2366,15 +2015,6 @@
       "description": "Venue: Saturn Bar | Starts: 2026-12-17T21:00:00-06:00"
     },
     {
-      "id": "nola-show-60538",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Blue Nile",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-17T21:00:00-06:00",
-      "description": "Venue: Blue Nile | Starts: 2026-12-17T21:00:00-06:00"
-    },
-    {
       "id": "nola-show-62512",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -2382,15 +2022,6 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-17T21:00:00-06:00",
       "description": "Venue: d.b.a. | Starts: 2026-12-17T21:00:00-06:00"
-    },
-    {
-      "id": "nola-show-64102",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "The Rabbit Hole",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-17T21:00:00-06:00",
-      "description": "Venue: The Rabbit Hole | Starts: 2026-12-17T21:00:00-06:00"
     },
     {
       "id": "nola-show-63542",
@@ -2494,6 +2125,15 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-17T23:00:00-06:00",
       "description": "Venue: Le Bon Temps Roule | Starts: 2026-12-17T23:00:00-06:00"
+    },
+    {
+      "id": "nola-show-62766",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Blue Nile",
+      "event_url": "https://nola.show/",
+      "start": "2026-12-17T23:00:00-06:00",
+      "description": "Venue: Blue Nile | Starts: 2026-12-17T23:00:00-06:00"
     },
     {
       "id": "nola-show-63348",
@@ -2983,6 +2623,15 @@
       "description": "Venue: Jimmy's Music Club | Starts: 2026-12-18T21:00:00-06:00"
     },
     {
+      "id": "nola-show-64224",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Rock N Bowl",
+      "event_url": "https://nola.show/",
+      "start": "2026-12-18T21:30:00-06:00",
+      "description": "Venue: Rock N Bowl | Starts: 2026-12-18T21:30:00-06:00"
+    },
+    {
       "id": "nola-show-63982",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -2992,7 +2641,7 @@
       "description": "Venue: Santos Bar | Starts: 2026-12-18T22:00:00-06:00"
     },
     {
-      "id": "nola-show-61767",
+      "id": "nola-show-62767",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
       "venue": "Blue Nile",
@@ -3008,15 +2657,6 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-18T22:00:00-06:00",
       "description": "Venue: The Rabbit Hole | Starts: 2026-12-18T22:00:00-06:00"
-    },
-    {
-      "id": "nola-show-62701",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Rock N Bowl",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-18T22:00:00-06:00",
-      "description": "Venue: Rock N Bowl | Starts: 2026-12-18T22:00:00-06:00"
     },
     {
       "id": "nola-show-57183",
@@ -4222,15 +3862,6 @@
       "description": "Venue: Neutral Ground Coffeehouse | Starts: 2026-12-21T18:30:00-06:00"
     },
     {
-      "id": "nola-show-64047",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Maple Leaf Bar",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-21T19:00:00-06:00",
-      "description": "Venue: Maple Leaf Bar | Starts: 2026-12-21T19:00:00-06:00"
-    },
-    {
       "id": "nola-show-63074",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -4274,6 +3905,15 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-21T19:00:00-06:00",
       "description": "Venue: Buffa's | Starts: 2026-12-21T19:00:00-06:00"
+    },
+    {
+      "id": "nola-show-64219",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "NOLA Brewing",
+      "event_url": "https://nola.show/",
+      "start": "2026-12-21T19:00:00-06:00",
+      "description": "Venue: NOLA Brewing | Starts: 2026-12-21T19:00:00-06:00"
     },
     {
       "id": "nola-show-63956",
@@ -4969,7 +4609,7 @@
       "description": "Venue: Cafe Istanbul | Starts: 2026-12-23T22:00:00-06:00"
     },
     {
-      "id": "nola-show-62960",
+      "id": "nola-show-62961",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
       "venue": "Apple Barrel",
@@ -5363,6 +5003,15 @@
       "description": "Venue: Dos Jefes | Starts: 2026-12-25T20:30:00-06:00"
     },
     {
+      "id": "nola-show-64216",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Maple Leaf Bar",
+      "event_url": "https://nola.show/",
+      "start": "2026-12-25T21:00:00-06:00",
+      "description": "Venue: Maple Leaf Bar | Starts: 2026-12-25T21:00:00-06:00"
+    },
+    {
       "id": "nola-show-64024",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -5628,6 +5277,15 @@
       "description": "Venue: Allways Lounge & Cabaret | Starts: 2026-12-26T19:00:00-06:00"
     },
     {
+      "id": "nola-show-64220",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "NOLA Brewing",
+      "event_url": "https://nola.show/",
+      "start": "2026-12-26T19:00:00-06:00",
+      "description": "Venue: NOLA Brewing | Starts: 2026-12-26T19:00:00-06:00"
+    },
+    {
       "id": "nola-show-62918",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -5839,6 +5497,15 @@
       "description": "Venue: Poor Boys | Starts: 2026-12-26T22:00:00-06:00"
     },
     {
+      "id": "nola-show-64188",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Arora",
+      "event_url": "https://nola.show/",
+      "start": "2026-12-26T22:00:00-06:00",
+      "description": "Venue: Arora | Starts: 2026-12-26T22:00:00-06:00"
+    },
+    {
       "id": "nola-show-57882",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -5864,6 +5531,15 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-26T23:00:00-06:00",
       "description": "Venue: Maple Leaf Bar | Starts: 2026-12-26T23:00:00-06:00"
+    },
+    {
+      "id": "nola-show-64221",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Republic NOLA",
+      "event_url": "https://nola.show/",
+      "start": "2026-12-26T23:00:00-06:00",
+      "description": "Venue: Republic NOLA | Starts: 2026-12-26T23:00:00-06:00"
     },
     {
       "id": "nola-show-63676",
@@ -6342,6 +6018,15 @@
       "description": "Venue: Three Muses | Starts: 2026-12-28T20:00:00-06:00"
     },
     {
+      "id": "nola-show-64217",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Maison",
+      "event_url": "https://nola.show/",
+      "start": "2026-12-28T20:00:00-06:00",
+      "description": "Venue: Maison | Starts: 2026-12-28T20:00:00-06:00"
+    },
+    {
       "id": "nola-show-63638",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -6723,15 +6408,6 @@
       "event_url": "https://nola.show/",
       "start": "2026-12-30T18:00:00-06:00",
       "description": "Venue: Mahogany Jazz Hall | Starts: 2026-12-30T18:00:00-06:00"
-    },
-    {
-      "id": "nola-show-59733",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Mayfield's 208",
-      "event_url": "https://nola.show/",
-      "start": "2026-12-30T18:00:00-06:00",
-      "description": "Venue: Mayfield's 208 | Starts: 2026-12-30T18:00:00-06:00"
     },
     {
       "id": "nola-show-63736",
@@ -7573,6 +7249,15 @@
       "description": "Venue: Snug Harbor Jazz Bistro | Starts: 2027-01-01T19:00:00-06:00"
     },
     {
+      "id": "nola-show-64194",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Hi-Ho Lounge",
+      "event_url": "https://nola.show/",
+      "start": "2027-01-01T20:00:00-06:00",
+      "description": "Venue: Hi-Ho Lounge | Starts: 2027-01-01T20:00:00-06:00"
+    },
+    {
       "id": "nola-show-62215",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -7762,6 +7447,15 @@
       "description": "Venue: Siberia | Starts: 2027-01-02T21:00:00-06:00"
     },
     {
+      "id": "nola-show-64195",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Hi-Ho Lounge",
+      "event_url": "https://nola.show/",
+      "start": "2027-01-02T21:00:00-06:00",
+      "description": "Venue: Hi-Ho Lounge | Starts: 2027-01-02T21:00:00-06:00"
+    },
+    {
       "id": "nola-show-63549",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -7796,6 +7490,15 @@
       "event_url": "https://nola.show/",
       "start": "2027-01-02T21:00:00-06:00",
       "description": "Venue: Double Dealer | Starts: 2027-01-02T21:00:00-06:00"
+    },
+    {
+      "id": "nola-show-64198",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "The Rabbit Hole",
+      "event_url": "https://nola.show/",
+      "start": "2027-01-02T22:00:00-06:00",
+      "description": "Venue: The Rabbit Hole | Starts: 2027-01-02T22:00:00-06:00"
     },
     {
       "id": "nola-show-58534",
@@ -8084,6 +7787,15 @@
       "event_url": "https://nola.show/",
       "start": "2027-01-05T21:00:00-06:00",
       "description": "Venue: Saturn Bar | Starts: 2027-01-05T21:00:00-06:00"
+    },
+    {
+      "id": "nola-show-64199",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "The Rabbit Hole",
+      "event_url": "https://nola.show/",
+      "start": "2027-01-05T21:00:00-06:00",
+      "description": "Venue: The Rabbit Hole | Starts: 2027-01-05T21:00:00-06:00"
     },
     {
       "id": "nola-show-62620",
@@ -9065,6 +8777,15 @@
       "description": "Venue: 30/90 | Starts: 2027-01-12T21:00:00-06:00"
     },
     {
+      "id": "nola-show-64200",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "The Rabbit Hole",
+      "event_url": "https://nola.show/",
+      "start": "2027-01-12T21:00:00-06:00",
+      "description": "Venue: The Rabbit Hole | Starts: 2027-01-12T21:00:00-06:00"
+    },
+    {
       "id": "nola-show-63823",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -9875,6 +9596,15 @@
       "description": "Venue: 30/90 | Starts: 2027-01-19T21:00:00-06:00"
     },
     {
+      "id": "nola-show-64201",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "The Rabbit Hole",
+      "event_url": "https://nola.show/",
+      "start": "2027-01-19T21:00:00-06:00",
+      "description": "Venue: The Rabbit Hole | Starts: 2027-01-19T21:00:00-06:00"
+    },
+    {
       "id": "nola-show-62052",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -10478,6 +10208,15 @@
       "description": "Venue: Allways Lounge & Cabaret | Starts: 2027-01-24T13:00:00-06:00"
     },
     {
+      "id": "nola-show-64225",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Southport Hall",
+      "event_url": "https://nola.show/",
+      "start": "2027-01-24T13:00:00-06:00",
+      "description": "Venue: Southport Hall | Starts: 2027-01-24T13:00:00-06:00"
+    },
+    {
       "id": "nola-show-62650",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -10719,6 +10458,15 @@
       "event_url": "https://nola.show/",
       "start": "2027-01-26T21:00:00-06:00",
       "description": "Venue: 30/90 | Starts: 2027-01-26T21:00:00-06:00"
+    },
+    {
+      "id": "nola-show-64202",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "The Rabbit Hole",
+      "event_url": "https://nola.show/",
+      "start": "2027-01-26T21:00:00-06:00",
+      "description": "Venue: The Rabbit Hole | Starts: 2027-01-26T21:00:00-06:00"
     },
     {
       "id": "nola-show-63825",
@@ -11288,6 +11036,15 @@
       "description": "Venue: Siberia | Starts: 2027-02-02T21:00:00-06:00"
     },
     {
+      "id": "nola-show-64203",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "The Rabbit Hole",
+      "event_url": "https://nola.show/",
+      "start": "2027-02-02T21:00:00-06:00",
+      "description": "Venue: The Rabbit Hole | Starts: 2027-02-02T21:00:00-06:00"
+    },
+    {
       "id": "nola-show-63826",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -11639,6 +11396,15 @@
       "description": "Venue: Allways Lounge & Cabaret | Starts: 2027-02-08T19:00:00-06:00"
     },
     {
+      "id": "nola-show-64196",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Hi-Ho Lounge",
+      "event_url": "https://nola.show/",
+      "start": "2027-02-08T19:00:00-06:00",
+      "description": "Venue: Hi-Ho Lounge | Starts: 2027-02-08T19:00:00-06:00"
+    },
+    {
       "id": "nola-show-60910",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -11682,6 +11448,15 @@
       "event_url": "https://nola.show/",
       "start": "2027-02-09T17:00:00-06:00",
       "description": "Venue: New Orleans Jazz Museum | Starts: 2027-02-09T17:00:00-06:00"
+    },
+    {
+      "id": "nola-show-64204",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "The Rabbit Hole",
+      "event_url": "https://nola.show/",
+      "start": "2027-02-09T21:00:00-06:00",
+      "description": "Venue: The Rabbit Hole | Starts: 2027-02-09T21:00:00-06:00"
     },
     {
       "id": "nola-show-62661",
@@ -12015,6 +11790,15 @@
       "event_url": "https://nola.show/",
       "start": "2027-02-16T19:30:00-06:00",
       "description": "Venue: The Jazz Playhouse at the Royal Sonesta | Starts: 2027-02-16T19:30:00-06:00"
+    },
+    {
+      "id": "nola-show-64205",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "The Rabbit Hole",
+      "event_url": "https://nola.show/",
+      "start": "2027-02-16T21:00:00-06:00",
+      "description": "Venue: The Rabbit Hole | Starts: 2027-02-16T21:00:00-06:00"
     },
     {
       "id": "nola-show-63962",
@@ -12370,6 +12154,15 @@
       "description": "Venue: The Jazz Playhouse at the Royal Sonesta | Starts: 2027-02-23T19:30:00-06:00"
     },
     {
+      "id": "nola-show-64206",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "The Rabbit Hole",
+      "event_url": "https://nola.show/",
+      "start": "2027-02-23T21:00:00-06:00",
+      "description": "Venue: The Rabbit Hole | Starts: 2027-02-23T21:00:00-06:00"
+    },
+    {
       "id": "nola-show-63963",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -12640,6 +12433,15 @@
       "description": "Venue: Allways Lounge & Cabaret | Starts: 2027-03-02T19:00:00-06:00"
     },
     {
+      "id": "nola-show-64207",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "The Rabbit Hole",
+      "event_url": "https://nola.show/",
+      "start": "2027-03-02T21:00:00-06:00",
+      "description": "Venue: The Rabbit Hole | Starts: 2027-03-02T21:00:00-06:00"
+    },
+    {
       "id": "nola-show-63964",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -12908,6 +12710,15 @@
       "event_url": "https://nola.show/",
       "start": "2027-03-09T19:30:00-06:00",
       "description": "Venue: Mahalia Jackson Theater for the Performing Arts | Starts: 2027-03-09T19:30:00-06:00"
+    },
+    {
+      "id": "nola-show-64208",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "The Rabbit Hole",
+      "event_url": "https://nola.show/",
+      "start": "2027-03-09T21:00:00-06:00",
+      "description": "Venue: The Rabbit Hole | Starts: 2027-03-09T21:00:00-06:00"
     },
     {
       "id": "nola-show-63965",
@@ -13234,6 +13045,15 @@
       "description": "Venue: Siberia | Starts: 2027-03-16T21:00:00-05:00"
     },
     {
+      "id": "nola-show-64209",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "The Rabbit Hole",
+      "event_url": "https://nola.show/",
+      "start": "2027-03-16T21:00:00-05:00",
+      "description": "Venue: The Rabbit Hole | Starts: 2027-03-16T21:00:00-05:00"
+    },
+    {
       "id": "nola-show-63877",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -13315,6 +13135,15 @@
       "description": "Venue: Fillmore New Orleans | Starts: 2027-03-19T18:00:00-05:00"
     },
     {
+      "id": "nola-show-64163",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Siberia",
+      "event_url": "https://nola.show/",
+      "start": "2027-03-19T21:00:00-05:00",
+      "description": "Venue: Siberia | Starts: 2027-03-19T21:00:00-05:00"
+    },
+    {
       "id": "nola-show-63265",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -13385,6 +13214,15 @@
       "event_url": "https://nola.show/",
       "start": "2027-03-23T19:30:00-05:00",
       "description": "Venue: Allways Lounge & Cabaret | Starts: 2027-03-23T19:30:00-05:00"
+    },
+    {
+      "id": "nola-show-64210",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "The Rabbit Hole",
+      "event_url": "https://nola.show/",
+      "start": "2027-03-23T21:00:00-05:00",
+      "description": "Venue: The Rabbit Hole | Starts: 2027-03-23T21:00:00-05:00"
     },
     {
       "id": "nola-show-62885",
@@ -13547,6 +13385,15 @@
       "event_url": "https://nola.show/",
       "start": "2027-03-30T20:00:00-05:00",
       "description": "Venue: Broadside | Starts: 2027-03-30T20:00:00-05:00"
+    },
+    {
+      "id": "nola-show-64211",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "The Rabbit Hole",
+      "event_url": "https://nola.show/",
+      "start": "2027-03-30T21:00:00-05:00",
+      "description": "Venue: The Rabbit Hole | Starts: 2027-03-30T21:00:00-05:00"
     },
     {
       "id": "nola-show-59979",
@@ -13776,6 +13623,15 @@
       "description": "Venue: The Joy Theater | Starts: 2027-04-06T20:00:00-05:00"
     },
     {
+      "id": "nola-show-64212",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "The Rabbit Hole",
+      "event_url": "https://nola.show/",
+      "start": "2027-04-06T21:00:00-05:00",
+      "description": "Venue: The Rabbit Hole | Starts: 2027-04-06T21:00:00-05:00"
+    },
+    {
       "id": "nola-show-62887",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -13846,6 +13702,15 @@
       "event_url": "https://nola.show/",
       "start": "2027-04-09T20:00:00-05:00",
       "description": "Venue: Gasa Gasa | Starts: 2027-04-09T20:00:00-05:00"
+    },
+    {
+      "id": "nola-show-64162",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "d.b.a.",
+      "event_url": "https://nola.show/",
+      "start": "2027-04-09T22:00:00-05:00",
+      "description": "Venue: d.b.a. | Starts: 2027-04-09T22:00:00-05:00"
     },
     {
       "id": "nola-show-60032",
@@ -13972,6 +13837,15 @@
       "event_url": "https://nola.show/",
       "start": "2027-04-13T21:00:00-05:00",
       "description": "Venue: Siberia | Starts: 2027-04-13T21:00:00-05:00"
+    },
+    {
+      "id": "nola-show-64213",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "The Rabbit Hole",
+      "event_url": "https://nola.show/",
+      "start": "2027-04-13T21:00:00-05:00",
+      "description": "Venue: The Rabbit Hole | Starts: 2027-04-13T21:00:00-05:00"
     },
     {
       "id": "nola-show-62888",
@@ -14118,6 +13992,15 @@
       "description": "Venue: The Joy Theater | Starts: 2027-04-20T20:00:00-05:00"
     },
     {
+      "id": "nola-show-64214",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "The Rabbit Hole",
+      "event_url": "https://nola.show/",
+      "start": "2027-04-20T21:00:00-05:00",
+      "description": "Venue: The Rabbit Hole | Starts: 2027-04-20T21:00:00-05:00"
+    },
+    {
       "id": "nola-show-62889",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -14134,6 +14017,15 @@
       "event_url": "https://nola.show/",
       "start": "2027-04-21T18:30:00-05:00",
       "description": "Venue: Allways Lounge & Cabaret | Starts: 2027-04-21T18:30:00-05:00"
+    },
+    {
+      "id": "nola-show-64179",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Chickie Wah Wah",
+      "event_url": "https://nola.show/",
+      "start": "2027-04-21T20:00:00-05:00",
+      "description": "Venue: Chickie Wah Wah | Starts: 2027-04-21T20:00:00-05:00"
     },
     {
       "id": "nola-show-61142",
@@ -14163,6 +14055,15 @@
       "description": "Venue: Allways Lounge & Cabaret | Starts: 2027-04-22T19:00:00-05:00"
     },
     {
+      "id": "nola-show-64169",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Chickie Wah Wah",
+      "event_url": "https://nola.show/",
+      "start": "2027-04-22T19:30:00-05:00",
+      "description": "Venue: Chickie Wah Wah | Starts: 2027-04-22T19:30:00-05:00"
+    },
+    {
       "id": "nola-show-62202",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -14188,6 +14089,15 @@
       "event_url": "https://nola.show/",
       "start": "2027-04-23T19:00:00-05:00",
       "description": "Venue: Allways Lounge & Cabaret | Starts: 2027-04-23T19:00:00-05:00"
+    },
+    {
+      "id": "nola-show-64168",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Chickie Wah Wah",
+      "event_url": "https://nola.show/",
+      "start": "2027-04-23T20:00:00-05:00",
+      "description": "Venue: Chickie Wah Wah | Starts: 2027-04-23T20:00:00-05:00"
     },
     {
       "id": "nola-show-59750",
@@ -14224,6 +14134,15 @@
       "event_url": "https://nola.show/",
       "start": "2027-04-24T17:00:00-05:00",
       "description": "Venue: Allways Lounge & Cabaret | Starts: 2027-04-24T17:00:00-05:00"
+    },
+    {
+      "id": "nola-show-64178",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Chickie Wah Wah",
+      "event_url": "https://nola.show/",
+      "start": "2027-04-24T20:00:00-05:00",
+      "description": "Venue: Chickie Wah Wah | Starts: 2027-04-24T20:00:00-05:00"
     },
     {
       "id": "nola-show-63938",
@@ -14271,6 +14190,15 @@
       "description": "Venue: Allways Lounge & Cabaret | Starts: 2027-04-25T19:00:00-05:00"
     },
     {
+      "id": "nola-show-64171",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Chickie Wah Wah",
+      "event_url": "https://nola.show/",
+      "start": "2027-04-25T20:00:00-05:00",
+      "description": "Venue: Chickie Wah Wah | Starts: 2027-04-25T20:00:00-05:00"
+    },
+    {
       "id": "nola-show-61330",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -14278,6 +14206,15 @@
       "event_url": "https://nola.show/",
       "start": "2027-04-26T19:00:00-05:00",
       "description": "Venue: Allways Lounge & Cabaret | Starts: 2027-04-26T19:00:00-05:00"
+    },
+    {
+      "id": "nola-show-64181",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Chickie Wah Wah",
+      "event_url": "https://nola.show/",
+      "start": "2027-04-26T20:00:00-05:00",
+      "description": "Venue: Chickie Wah Wah | Starts: 2027-04-26T20:00:00-05:00"
     },
     {
       "id": "nola-show-62074",
@@ -14307,6 +14244,15 @@
       "description": "Venue: Allways Lounge & Cabaret | Starts: 2027-04-27T19:30:00-05:00"
     },
     {
+      "id": "nola-show-64167",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Chickie Wah Wah",
+      "event_url": "https://nola.show/",
+      "start": "2027-04-27T20:00:00-05:00",
+      "description": "Venue: Chickie Wah Wah | Starts: 2027-04-27T20:00:00-05:00"
+    },
+    {
       "id": "nola-show-63031",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -14314,6 +14260,15 @@
       "event_url": "https://nola.show/",
       "start": "2027-04-27T20:00:00-05:00",
       "description": "Venue: The Jazz & Blues Market | Starts: 2027-04-27T20:00:00-05:00"
+    },
+    {
+      "id": "nola-show-64215",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "The Rabbit Hole",
+      "event_url": "https://nola.show/",
+      "start": "2027-04-27T21:00:00-05:00",
+      "description": "Venue: The Rabbit Hole | Starts: 2027-04-27T21:00:00-05:00"
     },
     {
       "id": "nola-show-61190",
@@ -14341,6 +14296,15 @@
       "event_url": "https://nola.show/",
       "start": "2027-04-28T19:00:00-05:00",
       "description": "Venue: Allways Lounge & Cabaret | Starts: 2027-04-28T19:00:00-05:00"
+    },
+    {
+      "id": "nola-show-64176",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Chickie Wah Wah",
+      "event_url": "https://nola.show/",
+      "start": "2027-04-28T20:00:00-05:00",
+      "description": "Venue: Chickie Wah Wah | Starts: 2027-04-28T20:00:00-05:00"
     },
     {
       "id": "nola-show-61505",
@@ -14397,6 +14361,15 @@
       "description": "Venue: Saenger Theater | Starts: 2027-04-29T19:30:00-05:00"
     },
     {
+      "id": "nola-show-64183",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Chickie Wah Wah",
+      "event_url": "https://nola.show/",
+      "start": "2027-04-29T20:00:00-05:00",
+      "description": "Venue: Chickie Wah Wah | Starts: 2027-04-29T20:00:00-05:00"
+    },
+    {
       "id": "nola-show-63048",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -14431,6 +14404,15 @@
       "event_url": "https://nola.show/",
       "start": "2027-04-30T02:00:00-05:00",
       "description": "Venue: d.b.a. | Starts: 2027-04-30T02:00:00-05:00"
+    },
+    {
+      "id": "nola-show-64184",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Chickie Wah Wah",
+      "event_url": "https://nola.show/",
+      "start": "2027-04-30T20:00:00-05:00",
+      "description": "Venue: Chickie Wah Wah | Starts: 2027-04-30T20:00:00-05:00"
     },
     {
       "id": "nola-show-59190",
@@ -14487,6 +14469,15 @@
       "description": "Venue: Allways Lounge & Cabaret | Starts: 2027-05-01T18:00:00-05:00"
     },
     {
+      "id": "nola-show-64186",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Chickie Wah Wah",
+      "event_url": "https://nola.show/",
+      "start": "2027-05-01T20:00:00-05:00",
+      "description": "Venue: Chickie Wah Wah | Starts: 2027-05-01T20:00:00-05:00"
+    },
+    {
       "id": "nola-show-61350",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -14514,15 +14505,6 @@
       "description": "Venue: d.b.a. | Starts: 2027-05-01T22:00:00-05:00"
     },
     {
-      "id": "nola-show-58039",
-      "source": "nola_show",
-      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
-      "venue": "Chickie Wah Wah",
-      "event_url": "https://nola.show/",
-      "start": "2027-05-01T23:15:00-05:00",
-      "description": "Venue: Chickie Wah Wah | Starts: 2027-05-01T23:15:00-05:00"
-    },
-    {
       "id": "nola-show-62234",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
@@ -14530,6 +14512,15 @@
       "event_url": "https://nola.show/",
       "start": "2027-05-02T19:00:00-05:00",
       "description": "Venue: Allways Lounge & Cabaret | Starts: 2027-05-02T19:00:00-05:00"
+    },
+    {
+      "id": "nola-show-64170",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Chickie Wah Wah",
+      "event_url": "https://nola.show/",
+      "start": "2027-05-02T20:00:00-05:00",
+      "description": "Venue: Chickie Wah Wah | Starts: 2027-05-02T20:00:00-05:00"
     },
     {
       "id": "nola-show-61194",
@@ -14548,6 +14539,15 @@
       "event_url": "https://nola.show/",
       "start": "2027-05-03T19:00:00-05:00",
       "description": "Venue: Allways Lounge & Cabaret | Starts: 2027-05-03T19:00:00-05:00"
+    },
+    {
+      "id": "nola-show-64187",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Chickie Wah Wah",
+      "event_url": "https://nola.show/",
+      "start": "2027-05-03T20:00:00-05:00",
+      "description": "Venue: Chickie Wah Wah | Starts: 2027-05-03T20:00:00-05:00"
     },
     {
       "id": "nola-show-63072",
@@ -14694,7 +14694,7 @@
       "description": "Venue: House of Blues | Starts: 2027-05-10T18:00:00-05:00"
     },
     {
-      "id": "nola-show-63566",
+      "id": "nola-show-63567",
       "source": "nola_show",
       "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
       "venue": "Allways Lounge & Cabaret",
@@ -14890,6 +14890,42 @@
       "event_url": "https://nola.show/",
       "start": "2027-05-30T19:00:00-05:00",
       "description": "Venue: The Domino | Starts: 2027-05-30T19:00:00-05:00"
+    },
+    {
+      "id": "nola-show-64222",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Republic NOLA",
+      "event_url": "https://nola.show/",
+      "start": "2027-06-03T20:00:00-05:00",
+      "description": "Venue: Republic NOLA | Starts: 2027-06-03T20:00:00-05:00"
+    },
+    {
+      "id": "nola-show-64189",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Arora",
+      "event_url": "https://nola.show/",
+      "start": "2027-06-03T20:00:00-05:00",
+      "description": "Venue: Arora | Starts: 2027-06-03T20:00:00-05:00"
+    },
+    {
+      "id": "nola-show-64223",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Republic NOLA",
+      "event_url": "https://nola.show/",
+      "start": "2027-06-04T20:00:00-05:00",
+      "description": "Venue: Republic NOLA | Starts: 2027-06-04T20:00:00-05:00"
+    },
+    {
+      "id": "nola-show-64190",
+      "source": "nola_show",
+      "title": "Listings taken from NOLA.Show without permission. Contact info@nola.show",
+      "venue": "Arora",
+      "event_url": "https://nola.show/",
+      "start": "2027-06-04T20:00:00-05:00",
+      "description": "Venue: Arora | Starts: 2027-06-04T20:00:00-05:00"
     },
     {
       "id": "nola-show-56662",
