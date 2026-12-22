@@ -1,11 +1,11 @@
 {
-  "count": 1568,
-  "generated_at": "2026-12-21T22:34:16.261502+00:00",
+  "count": 1569,
+  "generated_at": "2026-12-22T01:01:13.757692+00:00",
   "source_health": [
     {
       "source": "https://clawdaddy504.github.io/wwoz-livewire-rss/events.json",
       "status": "ok",
-      "count": 61
+      "count": 62
     },
     {
       "source": "https://clawdaddy504.github.io/offbeat-calendar-rss/events.json",
@@ -845,6 +845,18 @@
       "description": "Venue: Neutral Ground Coffeehouse | Starts: 2026-12-21T18:30:00-06:00"
     },
     {
+      "id": "c04e72f1abca2db56f7a1889b58c252da63714d3",
+      "source": "wwoz",
+      "title": "Betsy Propane's Smoke Show Cabaret",
+      "venue": "AllWays Lounge",
+      "venue_url": "https://www.wwoz.org/organizations/allways-lounge",
+      "event_url": "https://www.wwoz.org/events/1425956",
+      "date_text": "Monday, December 21",
+      "time_text": "7:00pm",
+      "start": "2026-12-21T19:00:00+00:00",
+      "description": "Venue: AllWays Lounge | Date: Monday, December 21 | Time: 7:00pm"
+    },
+    {
       "id": "2b4268e5266464dcd5b9fd7f2eba3b04ccf5b63a",
       "source": "wwoz",
       "title": "David Doucet",
@@ -971,18 +983,6 @@
       "description": "Venue: Fat Catz | Date: Monday, December 21 | Time: 7:15pm"
     },
     {
-      "id": "c998be3bf7a1efee84cc6101e8da7967c4c9c4b4",
-      "source": "wwoz",
-      "title": "Legacy Jazz Band",
-      "venue": "Favela Chic",
-      "venue_url": "https://www.wwoz.org/organizations/favela-chic",
-      "event_url": "https://www.wwoz.org/events/1423071",
-      "date_text": "Monday, December 21",
-      "time_text": "7:30pm",
-      "start": "2026-12-21T19:30:00+00:00",
-      "description": "Venue: Favela Chic | Date: Monday, December 21 | Time: 7:30pm"
-    },
-    {
       "id": "abb6c26691abf8629f19517290bf0c14a19ae3b9",
       "source": "wwoz",
       "title": "Subterranean Songwriter Night ft. Shawn Bourg + Shawn Gwin + Natasha Sanchez & More!",
@@ -1062,6 +1062,18 @@
       "time_text": "8:00pm",
       "start": "2026-12-21T20:00:00+00:00",
       "description": "Venue: Caf\u00e9 Istanbul | Date: Monday, December 21 | Time: 8:00pm"
+    },
+    {
+      "id": "e9b64ce035f40cb39357a458ed4c68ff0517d01f",
+      "source": "wwoz",
+      "title": "Legacy Jazz Band",
+      "venue": "Favela Chic",
+      "venue_url": "https://www.wwoz.org/organizations/favela-chic",
+      "event_url": "https://www.wwoz.org/events/1423071",
+      "date_text": "Monday, December 21",
+      "time_text": "8:00pm",
+      "start": "2026-12-21T20:00:00+00:00",
+      "description": "Venue: Favela Chic | Date: Monday, December 21 | Time: 8:00pm"
     },
     {
       "id": "6a3520e4d6b79cd8669650b6c2a93b40ed0ac891",
